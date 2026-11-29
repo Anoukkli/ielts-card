@@ -208,7 +208,7 @@ const INTERVALS = [1, 2, 4, 7, 15, 30, 60];
 const DEFAULTS = { quota: 40, spell: false };
 
 /* ---- 错题模块 ---- */
-const ERR_BATCH = 20;      // 每轮最多刷多少道
+const ERR_BATCH = 10;      // 每轮最多刷多少道
 const ERR_GRAD = 2;        // 连续答对几次移出队列
 const ERR_FILL = ['填空题', '摘要填空', '句子完成', '简答题', '图表/流程题', '地图/方位题'];
 // 「最常错」每一格下面的一句对策（来自 taxonomy.md 的「破题动作」）
@@ -879,7 +879,7 @@ function next(ok, isErr){
   ok ? SESSION.right++ : SESSION.wrong++;
   if(!SESSION.practice){
     STAT.total = (STAT.total || 0) + 1;
-    if(!isErr){   // 错题不占背单词的每日配额，免得刷 20 道错题让当天少背 20 个词
+    if(!isErr){   // 错题不占背单词的每日配额，免得刷错题让当天少背词
       if(STAT.doneDay !== dayStr()){ STAT.doneDay = dayStr(); STAT.doneCount = 0; }
       STAT.doneCount = (STAT.doneCount || 0) + 1;
     }
