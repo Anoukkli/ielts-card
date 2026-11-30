@@ -1257,8 +1257,8 @@
         '</button>';
     }).join('');
     appEl().innerHTML = top('词组升级', done + '/' + total) +
-      '<div class="e-intro">每题先给一句<b>平淡但正确</b>的原句，再给三个<b>必须用上</b>的词组。' +
-      '你要做的是把这三处升级，重新组织成一句更像考官写的话——不是凭空造句，也不是逐词翻译。' +
+      '<div class="e-intro">每题先给一句<b>平淡但正确</b>的原句，再给三个<b>必须用上</b>的词组，另加一条<b>中文写作路线</b>。' +
+      '路线只讲这句话往哪走，关键的英文要你自己组织，不是抄。你要做的是把这三处升级，重新写成一句更像考官写的话。' +
       '写完看：三个词组有没有用上、搭配对不对、句子结构顺不顺。</div>' +
       '<button class="e-btn" id="upstart">今天 8 题 · 混合练</button>' +
       '<div class="e-label">或者只练一个主题</div>' +
@@ -1292,12 +1292,21 @@
         '<span class="up-pos">' + esc(n.pos || '') + '</span>' +
         '<span class="up-zh">' + esc(n.zh || '') + '</span></div>';
     }).join('');
+    var planHtml = '';
+    if (it.plan && it.plan.length) {
+      planHtml = '<div class="up-plan">' +
+        '<div class="up-plan-t">这句怎么走 · 先看路，再自己组织</div>' +
+        it.plan.map(function (p, i) {
+          return '<div class="up-step"><b>' + (i + 1) + '</b><span>' + esc(p) + '</span></div>';
+        }).join('') +
+        '</div>';
+    }
     appEl().innerHTML = top('词组升级', (UROUND.i + 1) + '/' + UROUND.ids.length) +
       '<div class="e-card up-card">' +
       '<div class="up-kicker"><span class="up-theme">' + esc(setN) + '</span>' + esc(it.scene || '') + '</div>' +
       '<div class="e-label">原句（平淡，但正确）</div>' +
       '<div class="up-base">' + esc(it.base || '') + '</div>' +
-      '<div class="e-label">把这三处升级，重写成一句</div>' +
+      '<div class="e-label">把这三处升级，重写成一句</div>' + planHtml +
       '<div class="up-needs">' + needs + '</div>' +
       '<textarea class="up-ta" id="upans" rows="4" spellcheck="false" autocapitalize="sentences" placeholder="一句话把三个词组都用上…">' + esc(st.ans || '') + '</textarea>' +
       '<button class="e-btn" id="upcheck">对照参考</button>' +
@@ -1582,6 +1591,11 @@
       '.up-tag{font-size:11px;color:var(--dim);margin-left:auto}',
       '.up-note{font-size:12.5px;line-height:1.7;color:var(--dim);margin-top:4px}',
       '.up-why{font-size:13px;line-height:1.8;color:var(--fg)}',
+      '.up-plan{background:var(--card2);border-radius:12px;padding:11px 12px;margin-bottom:12px}',
+      '.up-plan-t{font-size:10.5px;letter-spacing:.06em;color:var(--dim);margin-bottom:6px}',
+      '.up-step{display:flex;gap:8px;font-size:13px;line-height:1.7;margin-top:6px;align-items:flex-start}',
+      '.up-step span{flex:1;min-width:0}',
+      '.up-step b{color:var(--accent);font-size:11px;min-width:12px;padding-top:2px;font-variant-numeric:tabular-nums}',
       '.up-warn{font-size:12.5px;line-height:1.7;color:var(--dim);background:var(--card2);border-radius:10px;padding:9px 11px;margin-top:12px}',
       '.up-grades{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}'
     ].join('\n');
