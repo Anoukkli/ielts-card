@@ -1006,6 +1006,287 @@
           "why": "as much importance on A as they do on B：第二个 on 不能省，do 代替 place 避免重复动词。这是「两者并重」最工整的一句。"
         }
       ]
+    },
+    {
+      "id": "upx-edu",
+      "n": "教育 · 五角度",
+      "d": "目的论 / 主体论 / 方法论 / 成本公平 / 治理规训",
+      "items": [
+        {
+          "id": "upx-edu1",
+          "scene": "教育 · 目的论（个人回报 / 社会回报）",
+          "base": "Education helps people get good jobs.",
+          "need": [
+            {
+              "w": "works as a filter",
+              "alts": [
+                "work as a filter",
+                "acts as a filter"
+              ],
+              "pos": "v. phr.",
+              "zh": "起筛选作用",
+              "note": "主语是学历或考试，不用人作主语；filter 前不加 a。"
+            },
+            {
+              "w": "treat universities as an investment",
+              "alts": [
+                "treat university as an investment",
+                "treat it as an investment",
+                "see universities as an investment"
+              ],
+              "pos": "v. phr.",
+              "zh": "把大学当作投资",
+              "note": "treat A as B，as 不能换成 like；说整体教育时用 education 作宾语。"
+            },
+            {
+              "w": "lose its value",
+              "alts": [
+                "loses its value",
+                "lose their value",
+                "lose its worth"
+              ],
+              "pos": "v. phr.",
+              "zh": "贬值、失去价值",
+              "note": "物作主语；文凭贬值用 lose its value，不用 become cheap。"
+            }
+          ],
+          "plan": [
+            "起句用 a degree 作主语，说它对雇主起筛选作用",
+            "用 so 接政府的态度，把大学说成一项投资",
+            "用 though 从句收住，说持证的人太多时它会贬值"
+          ],
+          "en": "A degree works as a filter for employers, so governments treat universities as an investment, though it loses its value when too many people hold one.",
+          "zh": "学历对雇主起筛选作用，所以政府把大学当投资，尽管持证的人太多时它会贬值。",
+          "why": "三个词组各占一个谓语位置：主句、so 后面、though 从句。先说作用，再说政府态度，最后让步，一句三层但不散。",
+          "xtra": [
+            {
+              "en": "Graduates earn more and pay more tax, which is why universities are funded as an investment rather than a cost.",
+              "zh": "毕业生收入更高、纳税更多，所以大学被当作投资而不是开支来拨款。"
+            },
+            {
+              "en": "When too many people hold the same qualification, the advantage it once carried disappears.",
+              "zh": "当太多人拿着同一张文凭，它原先带来的优势就消失了。"
+            }
+          ]
+        },
+        {
+          "id": "upx-edu2",
+          "scene": "教育 · 主体论（政府 / 学校 / 学生 / 家长谁决定）",
+          "base": "Parents and schools both decide what children learn.",
+          "need": [
+            {
+              "w": "know their child best",
+              "alts": [
+                "knows their child best",
+                "know their children best"
+              ],
+              "pos": "v. phr.",
+              "zh": "最了解自己的孩子",
+              "note": "best 是副词最高级，前面不加 the；比较时说 better than any official。"
+            },
+            {
+              "w": "belong to schools",
+              "alts": [
+                "belong to school",
+                "belongs to schools"
+              ],
+              "pos": "v. phr.",
+              "zh": "归学校管",
+              "note": "belong to 不用被动，不说 are belonged to。"
+            },
+            {
+              "w": "sit with them",
+              "alts": [
+                "sit with the student",
+                "sit with students"
+              ],
+              "pos": "v. phr.",
+              "zh": "由他们承担",
+              "note": "责任、账单作主语时用 sit with sb，意思是落在某人身上。"
+            }
+          ],
+          "plan": [
+            "先给家长位置，用 yet 转折，说他们也常看不全",
+            "说课程归学校，用 because 补一句老师最懂课堂",
+            "用 once 从句把选择和账单交给成年学生"
+          ],
+          "en": "Parents know their child best, yet decisions about what to teach belong to schools, and once students turn eighteen the bill should sit with them.",
+          "zh": "家长最了解孩子，但教什么该由学校决定，学生满十八岁后账单该由自己承担。",
+          "why": "yet 转折、and 并列、once 从句，三个词组各管一层。权力从家长移到学校，再移到学生，一句写完三方。",
+          "xtra": [
+            {
+              "en": "A parent may choose to teach a child at home, but the state still has to check that the child is learning.",
+              "zh": "家长可以选择在家教孩子，但国家仍要检查孩子有没有学到东西。"
+            },
+            {
+              "en": "No single party should decide what a child learns, since parents, teachers and students each see a different part of it.",
+              "zh": "不该由某一方单独决定孩子学什么，因为家长、老师和学生各自看到的是不同的一面。"
+            }
+          ]
+        },
+        {
+          "id": "upx-edu3",
+          "scene": "教育 · 方法论（教什么 / 怎么教 / 在哪教）",
+          "base": "Schools are trying new ways of teaching.",
+          "need": [
+            {
+              "w": "put a good teacher in front of thousands",
+              "alts": [
+                "puts a good teacher in front of thousands"
+              ],
+              "pos": "v. phr.",
+              "zh": "让好老师面对成千上万人",
+              "note": "put A in front of B 是「让 A 面对 B」；thousands 后面不加 of students 也成立。"
+            },
+            {
+              "w": "stream by ability",
+              "alts": [
+                "streams by ability",
+                "streaming by ability"
+              ],
+              "pos": "v. phr.",
+              "zh": "按能力分层",
+              "note": "stream 在这里是动词；by 表示依据，比 according to 简洁。"
+            },
+            {
+              "w": "open a route into work",
+              "alts": [
+                "opens a route into work",
+                "open a direct route into work",
+                "opens a direct route into work"
+              ],
+              "pos": "v. phr.",
+              "zh": "打开一条就业路",
+              "note": "route into 比 route to 更强调进入某个领域；work 不加 the。"
+            }
+          ],
+          "plan": [
+            "起句用 a school 作主语，说线上课能把好老师送远",
+            "用 and 并列分层，说它也在班里按能力分班",
+            "用 but 转出职业课程，落到直接就业"
+          ],
+          "en": "A school can put a good teacher in front of thousands online and stream by ability in class, but only a vocational course opens a direct route into work.",
+          "zh": "学校可以用线上课让好老师面对成千上万人，也可以在班里按能力分层，但只有职业课程能直接打开就业的门。",
+          "why": "and 并列两种教法，but 转出第三种。三个词组各占一个谓语，前半是方法，后半落到结果，有对比但不堆。",
+          "xtra": [
+            {
+              "en": "Technology can put a good teacher in front of thousands, and it can also leave a class staring at a screen.",
+              "zh": "技术能让一位好老师面对成千上万的学生，也能让一个班整节课盯着屏幕。"
+            },
+            {
+              "en": "Streaming by ability lets the strongest move ahead, while it risks leaving the weakest in a slow room for years.",
+              "zh": "按能力分层能让最强的学生往前走，同时也可能把最弱的学生留在慢班里好几年。"
+            }
+          ]
+        },
+        {
+          "id": "upx-edu4",
+          "scene": "教育 · 成本公平论（谁付费 / 农村 / 数字鸿沟）",
+          "base": "University is expensive for poor families.",
+          "need": [
+            {
+              "w": "ease the burden on",
+              "alts": [
+                "eases the burden on",
+                "relieve the burden on"
+              ],
+              "pos": "v. phr.",
+              "zh": "减轻…的负担",
+              "note": "ease 是动词，不是 easy；介词固定用 on，不用 for。"
+            },
+            {
+              "w": "means-tested support",
+              "alts": [
+                "means tested support"
+              ],
+              "pos": "n. phr.",
+              "zh": "按收入审查的资助",
+              "note": "means 指收入，tested 是被审查；作定语时用连字符。"
+            },
+            {
+              "w": "lose their best teachers to cities",
+              "alts": [
+                "loses its best teachers to cities",
+                "lose its best teachers to cities"
+              ],
+              "pos": "v. phr.",
+              "zh": "好老师流失到城市",
+              "note": "lose A to B 是「A 被 B 吸走」，to 不能换成 by。"
+            }
+          ],
+          "plan": [
+            "起句说免学费减轻贫困家庭的负担",
+            "用 but 转出按收入资助，说钱用得更准",
+            "用 and 把话题推到农村，说师资还在流失"
+          ],
+          "en": "Free places ease the burden on poor families, but means-tested support targets the money better, and rural schools still lose their best teachers to cities.",
+          "zh": "免学费能减轻贫困家庭的负担，但按收入审查的资助把钱用得更准，而农村学校仍在流失最好的老师。",
+          "why": "but 比较两种补贴方式，and 把视线推到农村。三个词组各占一层，先给方案，再比较，再补一个被落下的群体。",
+          "xtra": [
+            {
+              "en": "Free university places ease the burden on poor families, though the money has to come from another part of the budget.",
+              "zh": "大学免学费能减轻贫困家庭的负担，可这笔钱得从预算的其他地方挪出来。"
+            },
+            {
+              "en": "Rural schools lose their best teachers to cities, so the gap widens even when enrolment looks equal.",
+              "zh": "农村学校的好老师流向城市，所以即使入学人数看起来一样，差距还是在拉大。"
+            }
+          ]
+        },
+        {
+          "id": "upx-edu5",
+          "scene": "教育 · 治理规训论（纪律 / 惩戒 / 家庭教育）",
+          "base": "Schools need rules to keep order.",
+          "need": [
+            {
+              "w": "needs rules before it needs lessons",
+              "alts": [
+                "need rules before they need lessons"
+              ],
+              "pos": "v. phr.",
+              "zh": "先有规则才谈上课",
+              "note": "before 连接两个同等结构，前后主语一致时第二个 it 可省。"
+            },
+            {
+              "w": "stop a behaviour for a week",
+              "alts": [
+                "stops a behaviour for a week",
+                "stop the behaviour for a week"
+              ],
+              "pos": "v. phr.",
+              "zh": "把行为压住一星期",
+              "note": "behaviour 在这里指某一种具体行为，可数；for + 时间表示持续。"
+            },
+            {
+              "w": "take the problem out of the classroom",
+              "alts": [
+                "takes the problem out of the classroom"
+              ],
+              "pos": "v. phr.",
+              "zh": "把问题挪出教室",
+              "note": "out of 表示从内部移出；常接 without solving it 收尾。"
+            }
+          ],
+          "plan": [
+            "起句说学校先要规则，才谈得上上课",
+            "用 but 转出体罚，说它只压得住一星期",
+            "用 and 并列停学，说问题只是换了地方"
+          ],
+          "en": "A school needs rules before it needs lessons, but corporal punishment only stops a behaviour for a week and suspension takes the problem out of the classroom without solving it.",
+          "zh": "学校先要有规则才谈得上上课，但体罚只能压住一个行为一星期，停学只是把问题挪出教室，并没有解决。",
+          "why": "but 把「需要规则」和「手段不当」分开，and 并列第二种无效手段。三个词组各占一个谓语，句子从原则走到反例。",
+          "xtra": [
+            {
+              "en": "Corporal punishment may stop a behaviour for a week, but it teaches students that force settles disputes.",
+              "zh": "体罚也许能压住一个行为一星期，但它教会学生用暴力解决分歧。"
+            },
+            {
+              "en": "Suspending a difficult student takes the problem out of the classroom and puts it back on the street.",
+              "zh": "把难管的学生停学，只是把问题从教室挪到了街上。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

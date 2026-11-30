@@ -1215,16 +1215,34 @@
   }
 
   /* ---- 选题：先补上次标「不会」的，再补没做过的，最后是已过关的 ---- */
+  function interleave(list) {
+    var bySet = {}, order = [];
+    list.forEach(function (it) {
+      var s = it._set || '';
+      if (!bySet[s]) { bySet[s] = []; order.push(s); }
+      bySet[s].push(it);
+    });
+    var out = [], k = 0, more = true;
+    while (more) {
+      more = false;
+      order.forEach(function (s) { if (bySet[s][k]) { out.push(bySet[s][k]); more = true; } });
+      k++;
+    }
+    return out;
+  }
   function pickUp(setId) {
     var pool = setId ? ((uSetById(setId) || {}).items || []) : uAll();
     var weak = [], fresh = [], passed = [];
     pool.forEach(function (it) {
+      if (setId) it._set = it._set || setId;
       var st = uState(it.id);
       if (st.grade === 'bad') weak.push(it);
       else if (!st.grade) fresh.push(it);
       else passed.push(it);
     });
-    return weak.concat(fresh).concat(passed).slice(0, UPLAN).map(function (x) { return x.id; });
+    var ordered = interleave(weak).concat(interleave(fresh)).concat(interleave(passed));
+    if (setId) return ordered.map(function (x) { return x.id; });
+    return ordered.slice(0, UPLAN).map(function (x) { return x.id; });
   }
 
   function upDoneCount() {
@@ -1260,7 +1278,7 @@
       '<div class="e-intro">每题先给一句<b>平淡但正确</b>的原句，再给三个<b>必须用上</b>的词组，另加一条<b>中文写作路线</b>。' +
       '路线只讲这句话往哪走，关键的英文要你自己组织，不是抄。你要做的是把这三处升级，重新写成一句更像考官写的话。' +
       '写完看：三个词组有没有用上、搭配对不对、句子结构顺不顺。</div>' +
-      '<button class="e-btn" id="upstart">今天 8 题 · 混合练</button>' +
+      '<button class="e-btn" id="upstart">今天 ' + Math.min(UPLAN, total) + ' 题 · 混合练</button>' +
       '<div class="e-label">或者只练一个主题</div>' +
       rows +
       '<button class="e-link" id="upback">返回二次填空</button>';
@@ -1345,9 +1363,15 @@
       '<span class="up-dot">·</span>词重合 ' + cmp.score + '%</div>' +
       '<div class="e-label">参考升级句</div>' +
       '<div class="up-en">' + uMarkRef(cmp) + '</div>' +
+      (it.zh ? '<div class="up-cn">' + esc(it.zh) + '</div>' : '') +
       '<div class="e-label">三个词组，逐个核对</div>' + rows +
       '<div class="e-label">为什么这样组织</div>' +
       '<div class="up-why">' + esc(it.why || '') + '</div>' +
+      (it.xtra && it.xtra.length ? '<div class="e-label">同一角度，另外 ' + it.xtra.length + ' 种写法</div>' +
+        '<div class="up-alts">' + it.xtra.map(function (x) {
+          return '<div class="up-alt"><div class="up-alt-en">' + esc(x.en || '') + '</div>' +
+            (x.zh ? '<div class="up-alt-zh">' + esc(x.zh) + '</div>' : '') + '</div>';
+        }).join('') + '</div>' : '') +
       (dead ? '<div class="up-warn">还有 ' + dead + ' 个词组没用上。不用重写整句，先想着把缺的那个塞进合适的位置，再读一遍。</div>' : '') +
       '<div class="e-label">这一题你写对了吗</div>' +
       '<div class="up-grades">' +
@@ -1591,6 +1615,11 @@
       '.up-tag{font-size:11px;color:var(--dim);margin-left:auto}',
       '.up-note{font-size:12.5px;line-height:1.7;color:var(--dim);margin-top:4px}',
       '.up-why{font-size:13px;line-height:1.8;color:var(--fg)}',
+      '.up-cn{font-size:13px;line-height:1.75;color:var(--dim);margin:2px 0 10px;padding-left:10px;border-left:2px solid var(--line)}',
+      '.up-alts{display:flex;flex-direction:column;gap:8px;margin-top:8px}',
+      '.up-alt{background:var(--card2);border-radius:10px;padding:9px 11px}',
+      '.up-alt-en{font-size:13px;line-height:1.75;color:var(--fg);overflow-wrap:anywhere}',
+      '.up-alt-zh{font-size:11.5px;line-height:1.65;color:var(--dim);margin-top:3px}',
       '.up-plan{background:var(--card2);border-radius:12px;padding:11px 12px;margin-bottom:12px}',
       '.up-plan-t{font-size:10.5px;letter-spacing:.06em;color:var(--dim);margin-bottom:6px}',
       '.up-step{display:flex;gap:8px;font-size:13px;line-height:1.7;margin-top:6px;align-items:flex-start}',
