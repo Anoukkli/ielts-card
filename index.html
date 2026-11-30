@@ -148,6 +148,9 @@
   .quote{white-space:pre-wrap;}
   .pair{font-size:15px; line-height:1.7;} .pair .arrow{color:var(--accent); font-weight:700;}
   .col.next{color:var(--good);}
+  /* 正面原文定位：完整原句，开卷定位用；关键答案词留在背面标 */
+  .evfront{margin-top:14px; border-top:1px solid var(--line); padding-top:10px;}
+  .evfront .k{font-size:11px; color:var(--dim); letter-spacing:.08em; margin-bottom:5px;}
 
   /* ---------- 错题首页 ---------- */
   .eh h2{font-size:19px; margin:6px 0 16px;}
@@ -208,7 +211,7 @@ const INTERVALS = [1, 2, 4, 7, 15, 30, 60];
 const DEFAULTS = { quota: 40, spell: false };
 
 /* ---- 错题模块 ---- */
-const ERR_BATCH = 20;      // 每轮最多刷多少道
+const ERR_BATCH = 10;      // 每轮最多刷多少道
 const ERR_GRAD = 2;        // 连续答对几次移出队列
 const ERR_FILL = ['填空题', '摘要填空', '句子完成', '简答题', '图表/流程题', '地图/方位题'];
 // 「最常错」每一格下面的一句对策（来自 taxonomy.md 的「破题动作」）
@@ -436,7 +439,7 @@ function home(){
       </button>
     </div>
     <div class="foot">
-      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v34</span>
+      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v36</span>
       <a href="#" id="refresh">刷新</a>
     </div>${STORAGE_OK ? '' : `<div style="margin-top:12px;padding:12px 14px;border-radius:14px;
       background:#3a2a00;color:#ffcf6b;font-size:12px;line-height:1.7">
@@ -765,6 +768,15 @@ function optionMatches(text, letter, ans){
     || (a.includes(t) && t.length >= 8) || (t.includes(a) && a.length >= 8));
 }
 
+function frontEvidence(card){
+  // 阅读是开卷：正面给完整原文定位句，但不在原文上标答案；关键答案词留到背面
+  const ev = String(card.ev || '');
+  if(!ev || ev.indexOf('原文缺失') >= 0) return '';
+  const text = esc(ev).replace(/\*\*/g, '');
+  return `<div class="evfront" data-noflip><div class="k">原文定位句</div>
+          <div class="ex quote">${text}</div></div>`;
+}
+
 function errorSteps(card){
   const L = s => String(s || '').split(/\r?\n/).map(x => x.trim()).filter(Boolean);
   const legacy = !(card.pairs && card.pairs.length || card.sig || card.trap || card.next || card.pre);
@@ -807,6 +819,7 @@ function renderError(card){
             : `<div class="stem sub" style="font-weight:500">这题没存题干。你当时写的是「${esc(card.mine || '空')}」，想想正确答案是什么。</div>`}
           ${opts.length ? `<div class="opts">${opts.map((t, i) =>
             `<button class="opt" data-opt="${i}" data-noflip><span class="ol">${String.fromCharCode(65 + i)}</span><span>${esc(t)}</span></button>`).join('')}</div>` : ''}
+          ${listen ? '' : frontEvidence(card)}
           ${listen ? `<div class="player" data-noflip>
               <button class="pbtn" id="elPlay">▶ 听定位句</button>
               ${card.pre ? `<button class="pbtn" id="elPre">连前一句听</button>` : ''}
@@ -818,7 +831,7 @@ function renderError(card){
               <button class="btn" id="elCheck" style="padding:12px 14px">检查</button>
             </div>
             <div id="fb" class="hint" style="margin-top:10px"></div>` : ''}
-          <div class="hint">${listen ? (dict ? '先听，写出答案，再翻面对照' : '先听再选 · 想好再点翻面') : '遮住答案重做 · 想好再点翻面'}</div>
+          <div class="hint">${listen ? (dict ? '先听，写出答案，再翻面对照' : '先听再选 · 想好再点翻面') : '对着原文重做 · 翻面看答案词标在哪'}</div>
         </div>
         <div class="face back">
           <div class="qid">${esc(card.qid)}</div>
@@ -879,7 +892,7 @@ function next(ok, isErr){
   ok ? SESSION.right++ : SESSION.wrong++;
   if(!SESSION.practice){
     STAT.total = (STAT.total || 0) + 1;
-    if(!isErr){   // 错题不占背单词的每日配额，免得刷 20 道错题让当天少背 20 个词
+    if(!isErr){   // 错题不占背单词的每日配额，免得刷错题让当天少背词
       if(STAT.doneDay !== dayStr()){ STAT.doneDay = dayStr(); STAT.doneCount = 0; }
       STAT.doneCount = (STAT.doneCount || 0) + 1;
     }
