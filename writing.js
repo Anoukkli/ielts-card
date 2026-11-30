@@ -12,7 +12,7 @@
   var TARGET_MIN = 45;
   var LABEL = { g: '语法中译英', t1: '小作文骨架', tr: '主题翻译', rev: '复盘与错句', logic: '大作文逻辑' };
   var META = {
-    g: '8 句 · 约 15 分钟',
+    g: '今日图表句式 8 句 · 18 天一轮 · 约 15 分钟',
     t1: '2 条骨架 · 约 10 分钟',
     tr: '8 句 · 约 20 分钟',
     rev: '整理错句 · 约 5 分钟'
@@ -133,10 +133,48 @@
   }
   function epochDay() { return Math.floor(Date.now() / 864e5); }
 
+  /* 18 天图表计划：按日期推进，不占单词配额 */
+  function chartPlan() { return (DATA && DATA.chartPlan) || null; }
+  function chartDayFor(src) {
+    var plan = chartPlan();
+    if (!plan || !plan.days) return null;
+    return plan.days.filter(function (x) { return x.src === src; })[0] || null;
+  }
+  function chartGuide(t) {
+    var plan = chartPlan();
+    return (plan && plan.charts && plan.charts[t]) || null;
+  }
+  function todayPlan() {
+    var plan = chartPlan();
+    if (!plan || !plan.days || !plan.days.length) return null;
+    var n = plan.days.length;
+    return plan.days[((epochDay() % n) + n) % n];
+  }
+
   function pickItems(k, exclude) {
     var t = today();
     var seed = hashDate(t + k);
     if (k === 'g') {
+      var plan = chartPlan();
+      if (plan && plan.days && plan.days.length) {
+        var tp = todayPlan();
+        var ids = (tp.ids || []).slice();
+        // 先补 1-2 句前几天标了「差一点 / 不会」的，再补同类型的新句
+        var weak = DATA.grammar.filter(function (x) {
+          var st = ST.srs[x.id];
+          return x.day && st && st.s <= 1 && st.d <= t && ids.indexOf(x.id) < 0;
+        });
+        weak.sort(function (a, b) { return (ST.srs[a.id].s || 0) - (ST.srs[b.id].s || 0); });
+        seeded(weak, seed + 5).slice(0, PLAN.g - ids.length).forEach(function (x) { ids.push(x.id); });
+        if (ids.length < PLAN.g) {
+          var same = DATA.grammar.filter(function (x) {
+            return x.day && x.chart === tp.type && ids.indexOf(x.id) < 0;
+          });
+          seeded(same, seed + 13).slice(0, PLAN.g - ids.length).forEach(function (x) { ids.push(x.id); });
+        }
+        return ids.slice(0, PLAN.g);
+      }
+      // 没有图表计划时退回旧题库
       var pool = DATA.grammar;
       var due = [], unseen = [], later = [];
       pool.forEach(function (x) {
@@ -149,7 +187,6 @@
         var sa = ST.srs[a.id].s || 0, sb = ST.srs[b.id].s || 0;
         return sa - sb;
       });
-      // 你自己的原文改写的题（pri）先出，通用题往后排
       var hot = unseen.filter(function (x) { return x.pri; });
       var rest = unseen.filter(function (x) { return !x.pri; });
       var fresh = seeded(hot, seed + 3).concat(seeded(rest, seed + 7));
@@ -452,9 +489,12 @@
       (rows ? '<div class="w-k">今天写的</div>' + rows : '') +
       '<button class="btn primary" id="wbackhome" style="margin-top:22px;justify-content:center">回到今日</button>' +
       '<button class="btn" id="wreviewblock" style="margin-top:10px;width:100%;justify-content:center">复盘这块</button>' +
-      (k === 'tr' ? '<button class="btn" id="wmoretr" style="margin-top:10px;width:100%;justify-content:center">再练一批新句子</button>' : '');
+      (k === 'tr' ? '<button class="btn" id="wmoretr" style="margin-top:10px;width:100%;justify-content:center">再练一批新句子</button>' : '') +
+      (k === 'g' ? '<button class="btn" id="wgclass" style="margin-top:10px;width:100%;justify-content:center">按图表分类练</button>' : '');
     document.getElementById('wbackhome').onclick = renderHub;
     document.getElementById('wreviewblock').onclick = function () { renderBlockReview(k); };
+    var gc = document.getElementById('wgclass');
+    if (gc) gc.onclick = renderGClasses;
     var mt = document.getElementById('wmoretr');
     if (mt) mt.onclick = function () {
       var d = day();
@@ -497,23 +537,95 @@
     return top(LABEL[k] + ' · ' + idx + '/' + total, sub || '');
   }
 
+  /* -------- 语法：分类加练 -------- */
+  function renderGClasses() {
+    var plan = chartPlan();
+    var types = plan && plan.charts ? Object.keys(plan.charts) : [];
+    var rows = types.map(function (t) {
+      var n = DATA.grammar.filter(function (x) { return x.chart === t; }).length;
+      var g = chartGuide(t);
+      return '<button class="w-blk" data-gt="' + esc(t) + '">' +
+        '<div class="w-blk-main"><div class="w-blk-t">' + esc(t) + '</div>' +
+        '<div class="w-blk-s">' + n + ' 句 · ' + esc(g && g.read[0] ? g.read[0] : '') + '</div></div>' +
+        '<div class="w-blk-r">›</div></button>';
+    }).join('');
+    appEl().innerHTML = top('语法中译英 · 分类练', '加练') +
+      '<div class="w-intro">按图表类型抽 6 句，专练同一类图的固定说法。分类练不计入今日四块，随时能回到今日安排。</div>' +
+      rows +
+      '<button class="w-blk" data-gt="__basic"><div class="w-blk-main"><div class="w-blk-t">基础语法（旧题库）</div>' +
+      '<div class="w-blk-s">冠词 / 时态 / 从句 / 非谓语 · 108 句</div></div><div class="w-blk-r">›</div></button>' +
+      '<button class="btn" id="gback" style="width:100%;justify-content:center;margin-top:10px">回到今日安排</button>';
+    bindBack(renderHub);
+    $$('[data-gt]').forEach(function (b) {
+      b.onclick = function () { startGClass(b.getAttribute('data-gt')); };
+    });
+    document.getElementById('gback').onclick = function () { startBlock('g'); };
+    startClock();
+  }
+
+  function startGClass(t) {
+    var pool = DATA.grammar.filter(function (x) {
+      return t === '__basic' ? !x.day : x.chart === t;
+    });
+    if (!pool.length) { toast('这一类还没有题'); return; }
+    var ids = seeded(pool, hashDate(today() + t)).slice(0, 6).map(function (x) { return x.id; });
+    ROUND = { k: 'g', ids: ids, i: 0, step: 0, ans: {}, extra: true, cls: t };
+    renderItem();
+  }
+
+  function renderGClassDone() {
+    var cls = ROUND.cls || '分类练';
+    var rows = ST.logs.filter(function (l) {
+      return l.d === today() && l.block === 'g' && l.cls === cls;
+    }).map(logRow).join('');
+    appEl().innerHTML = top('分类练 · ' + cls, '完成') +
+      '<div class="done" style="flex:none;padding:22px 0 6px">' +
+      '<div class="big">✅</div><h2>这一类今天练完了</h2>' +
+      '<p>分类练是加练，不动今天四块的进度。</p></div>' +
+      (rows ? '<div class="w-k">今天写的</div>' + rows : '') +
+      '<button class="btn primary" id="gclsbackhome" style="margin-top:22px;justify-content:center">回到今日</button>' +
+      '<button class="btn" id="gclsagain" style="margin-top:10px;width:100%;justify-content:center">再练一组</button>';
+    document.getElementById('gclsbackhome').onclick = renderHub;
+    document.getElementById('gclsagain').onclick = renderGClasses;
+    bindBack(renderHub);
+    startClock();
+  }
+
   /* -------- 语法 -------- */
   function renderG() {
     var item = DATA.grammar.filter(function (x) { return x.id === ROUND.ids[ROUND.i]; })[0];
     if (!item) return renderBlockDone('g');
-    var chips = item.hint.split('/').map(function (h) {
+    var chips = String(item.hint || '').split('/').map(function (h) {
       return '<span class="w-chip">' + esc(h.trim()) + '</span>';
     }).join('');
+    var dp = item.src ? chartDayFor(item.src) : null;
+    var cg = chartGuide(item.chart || (dp && dp.type));
+    var brief = '';
+    if (dp && cg) {
+      brief = '<div class="w-brief">' +
+        '<div class="w-brief-h">第 ' + dp.n + '/18 天 · ' + esc(dp.src) + ' · ' + esc(dp.type) +
+        (ROUND.extra ? ' · 分类加练' : '') + '</div>' +
+        '<div class="w-brief-l"><b>这张图怎么读</b>' + esc(dp.focus) + '</div>' +
+        '<div class="w-brief-l"><b>看图三件事</b>' + cg.read.map(function (r) { return esc(r); }).join(' / ') + '</div>' +
+        '<div class="w-brief-l"><b>可搬句型</b>' + cg.moves.slice(0, 4).map(function (m) {
+          return '<span class="w-chip">' + esc(m) + '</span>';
+        }).join('') + '</div>' +
+        '<div class="w-trap">别踩坑：' + esc(cg.trap) + '</div>' +
+        '</div>';
+    }
     appEl().innerHTML =
       head('g', ROUND.i + 1, ROUND.ids.length, item.p) +
+      brief +
       '<div class="w-card">' +
       '<div class="w-kicker">' + (item.src ? esc(item.src) + ' · ' : '') + '盯住：' + esc((item.tags || []).join(' / ')) + '</div>' +
       '<div class="w-zh">' + esc(item.zh) + '</div>' +
       '<div class="w-hint">提示词（不要求顺序一致）' + chips + '</div>' +
       '<textarea class="w-ta" id="wans" rows="3" autocapitalize="sentences" autocorrect="off" spellcheck="false" placeholder="用英文写一遍…"></textarea>' +
       '<button class="btn primary" id="wcheck">对照答案</button>' +
+      '<button class="w-link" id="gclass" style="width:100%;margin-top:12px">按图表分类练 / 回到基础语法</button>' +
       '</div><div id="wpanel"></div>';
     bindBack(renderHub);
+    document.getElementById('gclass').onclick = renderGClasses;
     wireCheck(item, 'g');
     startClock();
   }
@@ -667,14 +779,17 @@
     srsGrade(item.id, g);
     ST.logs.push({
       d: today(), t: Date.now(), block: kind, id: item.id,
-      zh: item.zh, mine: mine, ref: item.en || item.ref, grade: g, score: score
+      zh: item.zh, mine: mine, ref: item.en || item.ref, grade: g, score: score,
+      cls: ROUND.extra ? (ROUND.cls || null) : null
     });
     var d = day();
-    d.done[kind] = (d.done[kind] || 0) + 1;
+    if (!ROUND.extra) d.done[kind] = (d.done[kind] || 0) + 1;
     save();
     ROUND.i++;
-    if (ROUND.i >= ROUND.ids.length) renderBlockDone(kind);
-    else renderItem();
+    if (ROUND.i >= ROUND.ids.length) {
+      if (ROUND.extra) renderGClassDone();
+      else renderBlockDone(kind);
+    } else renderItem();
   }
 
   /* ---------------- 大作文 ---------------- */
@@ -1024,6 +1139,12 @@
       '.w-rule{font-size:13px;line-height:1.7;padding:8px 12px;background:var(--card2);border-radius:10px;margin-bottom:8px}',
       '.w-mine{font-size:13px;line-height:1.7;margin-top:8px}',
       '.w-mine b{color:var(--dim);font-weight:600;font-size:11px;margin-right:8px}',
+      '.w-brief{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin-bottom:12px}',
+      '.w-brief-h{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.03em;margin-bottom:8px}',
+      '.w-brief-l{font-size:12px;line-height:1.7;color:var(--fg);margin-top:5px}',
+      '.w-brief-l b{display:inline-block;color:var(--dim);font-size:11px;font-weight:600;margin-right:8px}',
+      '.w-brief .w-chip{font-size:11px;background:var(--card);border:1px solid var(--line)}',
+      '.w-trap{font-size:11.5px;color:var(--bad);line-height:1.6;margin-top:9px}',
       '.w-empty{font-size:13px;color:var(--dim);padding:26px 0;text-align:center}'
     ].join('\n');
     var st = document.createElement('style');

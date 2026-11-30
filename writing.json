@@ -1,6 +1,6 @@
 {
- "version": 4,
- "generated": "2026-11-01",
+ "version": 5,
+ "generated": "2026-11-30",
  "grammar": [
   {
    "id": "g001",
@@ -1345,6 +1345,1842 @@
    "pri": 1,
    "src": "你的表格练习（11-10）",
    "orig": "It is noticeble that the poverty proportion of children families is higher than average, but couple tended to be better off."
+  },
+  {
+   "id": "cg001",
+   "p": "混合图 · 总述",
+   "zh": "这张表给出了1999年澳大利亚各类贫困家庭的细分情况。",
+   "hint": "give a breakdown of / types of family / in poverty",
+   "en": "The table gives a breakdown of the different types of family who were living in poverty in Australia in 1999.",
+   "why": "give a breakdown of 比 show details 更精确；who were living 紧跟 family 作定语。",
+   "tags": [
+    "混合图",
+    "总述",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "总述"
+  },
+  {
+   "id": "cg002",
+   "p": "混合图 · 分词补充",
+   "zh": "平均而言，所有家庭中有11%处于这种处境，涉及近两百万人。",
+   "hint": "on average / comprising / in this position",
+   "en": "On average, 11% of all households, comprising almost two million people, were in this position.",
+   "why": "comprising 是现在分词补充，主句谓语仍然是 were；别把逗号后的部分写成独立句。",
+   "tags": [
+    "混合图",
+    "分词补充",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "分词补充"
+  },
+  {
+   "id": "cg003",
+   "p": "混合图 · 倍数",
+   "zh": "然而，单亲家庭或独居成年人家庭的贫困人口比例几乎是这一比例的两倍。",
+   "hint": "those consisting of / almost double / this proportion",
+   "en": "However, those consisting of only one parent or a single adult had almost double this proportion of poor people.",
+   "why": "double 直接接名词短语，不加 of；those consisting of 代替 families，避免重复。",
+   "tags": [
+    "混合图",
+    "倍数",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "倍数"
+  },
+  {
+   "id": "cg004",
+   "p": "混合图 · with+数据",
+   "zh": "单亲或独居成人家庭的比例几乎是两倍，分别为21%和19%。",
+   "hint": "with 21% and 19% / respectively",
+   "en": "However, those consisting of only one parent or a single adult had almost double this proportion of poor people, with 21% and 19% respectively.",
+   "why": "with 引出补充数据，respectively 按前文两个群体的顺序一一对应。",
+   "tags": [
+    "混合图",
+    "with+数据",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "with+数据"
+  },
+  {
+   "id": "cg005",
+   "p": "混合图 · 比较级",
+   "zh": "夫妻家庭总体更宽裕，无子女家庭的贫困率低于有子女家庭。",
+   "hint": "better off / lower poverty levels / than those with",
+   "en": "Couples generally tended to be better off, with lower poverty levels for couples without children (7%) than those with children (12%).",
+   "why": "better off = more financially comfortable；with lower...than 把两组数据压进一个比较结构。",
+   "tags": [
+    "混合图",
+    "比较级",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "比较级"
+  },
+  {
+   "id": "cg006",
+   "p": "混合图 · 名词性从句",
+   "zh": "值得注意的是，当时两类有子女的家庭中，贫困比例都高于平均水平。",
+   "hint": "It is noticeable that / a higher than average proportion",
+   "en": "It is noticeable that for both types of household with children, a higher than average proportion were living in poverty at this time.",
+   "why": "It is noticeable that 是总述常用形式主语；higher than average 直接修饰 proportion。",
+   "tags": [
+    "混合图",
+    "名词性从句",
+    "C4T1T1"
+   ],
+   "day": 1,
+   "src": "C4T1T1",
+   "chart": "混合图",
+   "move": "名词性从句"
+  },
+  {
+   "id": "cg007",
+   "p": "柱图 · 总述",
+   "zh": "这张图给出了1999年澳大利亚男女所持不同层次后中学学历的信息。",
+   "hint": "post-school qualifications / in terms of / reached by",
+   "en": "The chart gives information about post-school qualifications in terms of the different levels of further education reached by men and women in Australia in 1999.",
+   "why": "in terms of 限定看问题的角度；reached by 过去分词作后置定语，替代 which were reached by。",
+   "tags": [
+    "柱图",
+    "总述",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "总述"
+  },
+  {
+   "id": "cg008",
+   "p": "柱图 · 最高级",
+   "zh": "我们可以立刻看出，不同教育层次中男女比例存在显著差异。",
+   "hint": "substantial differences / in the proportion of",
+   "en": "We can see immediately that there were substantial differences in the proportion of men and women at different levels.",
+   "why": "substantial 替换 big，语义清楚又不生僻；that 从句接在 see 后面。",
+   "tags": [
+    "柱图",
+    "最高级",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "最高级"
+  },
+  {
+   "id": "cg009",
+   "p": "柱图 · where从句",
+   "zh": "最大的性别差距出现在最低的学历层次，那里90%的技能职业文凭持有者是男性。",
+   "hint": "the biggest gender difference / where 90% of those",
+   "en": "The biggest gender difference is at the lowest post-school level, where 90% of those who held a skilled vocational diploma were men.",
+   "why": "where 引导非限定定语从句，先行词是 level（地点层），不是数字。",
+   "tags": [
+    "柱图",
+    "where从句",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "where从句"
+  },
+  {
+   "id": "cg010",
+   "p": "柱图 · compared with",
+   "zh": "持有技能职业文凭的人中90%是男性，相比之下女性只有10%。",
+   "hint": "compared with / only 10% of women",
+   "en": "90% of those who held a skilled vocational diploma were men, compared with only 10% of women.",
+   "why": "compared with 后直接接数据；不要写成 comparing with，那会变成主动比较。",
+   "tags": [
+    "柱图",
+    "compared with",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "compared with"
+  },
+  {
+   "id": "cg011",
+   "p": "柱图 · outnumber",
+   "zh": "在较高学历层次，持研究生文凭的男性明显多于女性，分别为70%和30%。",
+   "hint": "outnumbered / female counterparts / respectively",
+   "en": "At the higher levels of education, men with postgraduate diplomas clearly outnumbered their female counterparts (70% and 30%, respectively).",
+   "why": "outnumber 是及物动词，后面不加 than；counterparts 代替 women，避免重复。",
+   "tags": [
+    "柱图",
+    "outnumber",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "outnumber"
+  },
+  {
+   "id": "cg012",
+   "p": "柱图 · 总述",
+   "zh": "较低和较高学历层次男性更多，而本科文凭层次女性更多。",
+   "hint": "while / more women reach / undergraduate diploma level",
+   "en": "Thus we can see that more men than women hold qualifications at the lower and higher levels of education, while more women reach undergraduate diploma level than men.",
+   "why": "while 在这里是对比连词，不是让步；总述放段末，先大规律后例外。",
+   "tags": [
+    "柱图",
+    "总述",
+    "C4T3T1"
+   ],
+   "day": 2,
+   "src": "C4T3T1",
+   "chart": "柱图",
+   "move": "总述"
+  },
+  {
+   "id": "cg013",
+   "p": "线图 · 总述",
+   "zh": "这张图显示了1940至2040年间三个国家65岁及以上人口的比例。",
+   "hint": "the proportion of / aged 65 and over / between 1940 and 2040",
+   "en": "The graph shows the proportion of the population aged 65 and over between 1940 and 2040 in three different countries.",
+   "why": "aged 65 and over 后置修饰 population，比 people who are old 精确。",
+   "tags": [
+    "线图",
+    "总述",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "总述"
+  },
+  {
+   "id": "cg014",
+   "p": "线图 · 预测",
+   "zh": "到2040年，三个国家的老年人口比例预计都会升到各自人口的近25%。",
+   "hint": "be expected to increase to / respective populations / by the year",
+   "en": "It indicates that the percentage of elderly people in all three countries is expected to increase to almost 25% of the respective populations by the year 2040.",
+   "why": "be expected to 用于预测；respective 表示各自，避免写成 the three countries populations。",
+   "tags": [
+    "线图",
+    "预测",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "预测"
+  },
+  {
+   "id": "cg015",
+   "p": "线图 · 起点",
+   "zh": "1940年，日本的比例仅为5%，瑞典约7%，美国9%。",
+   "hint": "stood at only / approximately / in the US",
+   "en": "In 1940 the proportion of people aged 65 or more stood at only 5% in Japan, approximately 7% in Sweden and 9% in the US.",
+   "why": "stood at 写静态起点，比 was 更有数据感；三个数据并列时共用谓语。",
+   "tags": [
+    "线图",
+    "起点",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "起点"
+  },
+  {
+   "id": "cg016",
+   "p": "线图 · while对比",
+   "zh": "西方国家的数据在1990年前后增至约15%，而日本同期跌至仅2.5%。",
+   "hint": "while the figures / grew to / dipped to",
+   "en": "However, while the figures for the Western countries grew to about 15% in around 1990, the figure for Japan dipped to only 2.5% for much of this period.",
+   "why": "while 引导对比状语从句；figures / figure 单复数要跟对象数量一致。",
+   "tags": [
+    "线图",
+    "while对比",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "while对比"
+  },
+  {
+   "id": "cg017",
+   "p": "线图 · before doing",
+   "zh": "日本的比例在这一时期跌至仅2.5%，随后回升到目前的近5%。",
+   "hint": "dipped to / before rising to / at the present time",
+   "en": "The figure for Japan dipped to only 2.5% for much of this period, before rising to almost 5% again at the present time.",
+   "why": "before + doing 表示先降后升，主语仍是 the figure；不要写成 before it rose 再另起句。",
+   "tags": [
+    "线图",
+    "before doing",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "before doing"
+  },
+  {
+   "id": "cg018",
+   "p": "线图 · by which time",
+   "zh": "预计日本2030至2040年间出现更大幅上升，到那时三国比例趋于接近。",
+   "hint": "a more dramatic rise / is predicted / by which time",
+   "en": "A more dramatic rise is predicted between 2030 and 2040 in Japan, by which time it is thought that the proportion of elderly people will be similar in the three countries.",
+   "why": "by which time 指到这一时间段结束时；it is thought that 弱化绝对判断。",
+   "tags": [
+    "线图",
+    "by which time",
+    "C5T1T1"
+   ],
+   "day": 3,
+   "src": "C5T1T1",
+   "chart": "线图",
+   "move": "by which time"
+  },
+  {
+   "id": "cg019",
+   "p": "柱图 · there be+趋势",
+   "zh": "第一张图显示，随着年龄增长，出于职业原因学习的比例逐渐下降。",
+   "hint": "there is a gradual decrease / in study for career reasons / with age",
+   "en": "The first graph shows that there is a gradual decrease in study for career reasons with age.",
+   "why": "there is a gradual decrease in 把趋势名词化；with age 表示伴随年龄变化。",
+   "tags": [
+    "柱图",
+    "there be+趋势",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "there be+趋势"
+  },
+  {
+   "id": "cg020",
+   "p": "柱图 · 比例句",
+   "zh": "26岁以下学生中只有10%是出于兴趣学习。",
+   "hint": "There are only 10% of / studying out of interest",
+   "en": "There are only 10% of under 26yr olds studying out of interest.",
+   "why": "out of interest = because of curiosity；studying 现在分词修饰学生。",
+   "tags": [
+    "柱图",
+    "比例句",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "比例句"
+  },
+  {
+   "id": "cg021",
+   "p": "柱图 · by表幅度",
+   "zh": "这个比例每十年逐步下降10%到20%。",
+   "hint": "gradually declines / by 10-20% / every decade",
+   "en": "This percentage gradually declines by 10-20% every decade.",
+   "why": "by 接变化幅度，to 接最终数值；这里是每十年的降幅，用 by。",
+   "tags": [
+    "柱图",
+    "by表幅度",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "by表幅度"
+  },
+  {
+   "id": "cg022",
+   "p": "柱图 · in comparison to",
+   "zh": "49岁以上人群中，70%出于兴趣学习，相比之下只有18%为职业原因。",
+   "hint": "70% of over 49yr olds / in comparison to / studying for career reasons",
+   "en": "However 70% of over 49yr olds study for interest in comparison to 18% studying for career reasons in that age group.",
+   "why": "in comparison to 后接对比数据；studying for career reasons 补充说明18%这组人。",
+   "tags": [
+    "柱图",
+    "in comparison to",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "in comparison to"
+  },
+  {
+   "id": "cg023",
+   "p": "柱图 · 下降与回升",
+   "zh": "雇主支持率迅速降到32%，到成年晚期又回升到约44%。",
+   "hint": "drops rapidly to / then increases / in late adulthood",
+   "en": "It drops rapidly to 32% up to third decade of life, and then increases in late adulthood up to about 44%.",
+   "why": "rapidly 修饰 drop，比 drops a lot 具体；in late adulthood 定位年龄段。",
+   "tags": [
+    "柱图",
+    "下降与回升",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "下降与回升"
+  },
+  {
+   "id": "cg024",
+   "p": "柱图 · 总述",
+   "zh": "雇主支持在主要以职业为目的学习的学生中最高。",
+   "hint": "the highest level is for / mainly study for career purposes",
+   "en": "It is unclear whether employer supports only for career-focused study, but the highest level is for those students who mainly study for career purposes.",
+   "why": "career-focused 作形容词；who 从句限定 those students，避免泛化。",
+   "tags": [
+    "柱图",
+    "总述",
+    "C5T2T1"
+   ],
+   "day": 4,
+   "src": "C5T2T1",
+   "chart": "柱图",
+   "move": "总述"
+  },
+  {
+   "id": "cg025",
+   "p": "地图 · 总述",
+   "zh": "这张地图显示Garlsdon镇新超市的两个备选地点。",
+   "hint": "two proposed locations / for a new supermarket",
+   "en": "The map shows two proposed locations for a new supermarket for the town of Garlsdon.",
+   "why": "proposed = suggested，前置定语比 which were proposed 简洁。",
+   "tags": [
+    "地图",
+    "总述",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "总述"
+  },
+  {
+   "id": "cg026",
+   "p": "地图 · be sited",
+   "zh": "第一个备选地点在镇外，紧邻通往Hindon镇的主路。",
+   "hint": "outside the town / is sited just off / the main road",
+   "en": "The first potential location (S1) is outside the town itself, and is sited just off the main road to the town of Hindon.",
+   "why": "be sited just off 把地图上的方位写准；just off 表示紧邻但不在路上。",
+   "tags": [
+    "地图",
+    "be sited",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "be sited"
+  },
+  {
+   "id": "cg027",
+   "p": "地图 · accommodate",
+   "zh": "这个地点位于乡下，因此能容纳大量停车位。",
+   "hint": "in the countryside / accommodate / car parking",
+   "en": "This site is in the countryside and so would be able to accommodate a lot of car parking.",
+   "why": "accommodate = have enough space for；would 表示基于地图的推断。",
+   "tags": [
+    "地图",
+    "accommodate",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "accommodate"
+  },
+  {
+   "id": "cg028",
+   "p": "地图 · accessible",
+   "zh": "这将使Hindon和Garlsdon的驾车购物者都能方便到达。",
+   "hint": "make it accessible to / shoppers / travel by car",
+   "en": "This would make it accessible to shoppers from both Hindon and Garlsdon who could travel by car.",
+   "why": "make it accessible to sb 比 be convenient for sb 更贴合交通可达性。",
+   "tags": [
+    "地图",
+    "accessible",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "accessible"
+  },
+  {
+   "id": "cg029",
+   "p": "地图 · in contrast",
+   "zh": "相比之下，建议地点S2就在镇中心，对当地居民有利。",
+   "hint": "In contrast / right in the town centre / good for local residents",
+   "en": "In contrast, the suggested location, S2, is right in the town centre, which would be good for local residents.",
+   "why": "which 非限定从句评价整个前句；right 强调正好在中心。",
+   "tags": [
+    "地图",
+    "in contrast",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "in contrast"
+  },
+  {
+   "id": "cg030",
+   "p": "地图 · 总述",
+   "zh": "两个地点都不能兼顾所有城镇，但对三镇顾客来说镇外地点更有优势。",
+   "hint": "neither site / appropriate for / offer more advantages",
+   "en": "Overall, neither site is appropriate for all the towns, but for customers in Cransdon, Hindon and Garlsdon, the out-of-town site (S1) would probably offer more advantages.",
+   "why": "neither 表两者都不；out-of-town 作形容词修饰 site。",
+   "tags": [
+    "地图",
+    "总述",
+    "C5T3T1"
+   ],
+   "day": 5,
+   "src": "C5T3T1",
+   "chart": "地图",
+   "move": "总述"
+  },
+  {
+   "id": "cg031",
+   "p": "表格 · 总述",
+   "zh": "这张表显示了六个城市地铁系统的详细信息。",
+   "hint": "the details regarding / underground railway systems",
+   "en": "The table shows the details regarding the underground railway systems in six cities.",
+   "why": "regarding = about，但更正式；details 后接 regarding 短语。",
+   "tags": [
+    "表格",
+    "总述",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "总述"
+  },
+  {
+   "id": "cg032",
+   "p": "表格 · 最高级",
+   "zh": "伦敦是六个城市中地铁系统最古老的。",
+   "hint": "has the oldest / among the six cities",
+   "en": "London has the oldest underground railway systems among the six cities.",
+   "why": "among + 复数群体是最高级的常见范围表达。",
+   "tags": [
+    "表格",
+    "最高级",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "最高级"
+  },
+  {
+   "id": "cg033",
+   "p": "表格 · followed by",
+   "zh": "随后开通的是东京、华盛顿特区和京都的地铁系统。",
+   "hint": "This was then followed by / the opening of",
+   "en": "This was then followed by the opening of the railway systems in Tokyo, Washington DC and Kyoto.",
+   "why": "be followed by 串时间顺序；opening 是名词，前面加 the。",
+   "tags": [
+    "表格",
+    "followed by",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "followed by"
+  },
+  {
+   "id": "cg034",
+   "p": "表格 · as...as",
+   "zh": "伦敦线路总长394公里，和巴黎的系统一样长。",
+   "hint": "394 kilometres of route / as large as / in Paris",
+   "en": "It only has 394 kilometres of route in total, which is as large as the system in Paris.",
+   "why": "as + 形容词 + as 是同级比较；which 指代前句的 394 kilometres。",
+   "tags": [
+    "表格",
+    "as...as",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "as...as"
+  },
+  {
+   "id": "cg035",
+   "p": "表格 · 倍数",
+   "zh": "京都只有11公里线路，比伦敦短三十多倍。",
+   "hint": "11 kilometers / more than 30 times shorter / that of London",
+   "en": "It only has 11 kilometers of route, which is more than 30 times shorter than that of London.",
+   "why": "原文 more 30 times less 不规范；升级成 more than 30 times shorter；that of 替代 the route of。",
+   "tags": [
+    "表格",
+    "倍数",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "倍数"
+  },
+  {
+   "id": "cg036",
+   "p": "表格 · 总述",
+   "zh": "不同城市的地铁在规模、年客流量和年龄上差异很大。",
+   "hint": "vary a lot in / the size / the number of passengers",
+   "en": "In conclusion, the underground railway systems in different cities vary a lot in the size of the system, the number of passengers served per year and in the age of the system.",
+   "why": "vary a lot in 后面并列三项；served per year 过去分词作后置定语。",
+   "tags": [
+    "表格",
+    "总述",
+    "C5T4T1"
+   ],
+   "day": 6,
+   "src": "C5T4T1",
+   "chart": "表格",
+   "move": "总述"
+  },
+  {
+   "id": "cg037",
+   "p": "混合图 · 总述",
+   "zh": "这张图显示1900至2000年间全球用水量如何变化。",
+   "hint": "how the amount of water used / changed / between 1900 and 2000",
+   "en": "The graph shows how the amount of water used worldwide changed between 1900 and 2000.",
+   "why": "how 引导宾语从句；used worldwide 后置修饰 water。",
+   "tags": [
+    "混合图",
+    "总述",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "总述"
+  },
+  {
+   "id": "cg038",
+   "p": "混合图 · 最高级+变化",
+   "zh": "农业用水量最大，从约500立方千米大幅增至2000年的约3000立方千米。",
+   "hint": "the largest quantity / increased dramatically / from about 500 to around 3,000",
+   "en": "Throughout the century, the largest quantity of water was used for agricultural purposes, and this increased dramatically from about 500 km³ to around 3,000 km³ in the year 2000.",
+   "why": "quantity 作主语更客观；dramatically 比 a lot 精确。",
+   "tags": [
+    "混合图",
+    "最高级+变化",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "最高级+变化"
+  },
+  {
+   "id": "cg039",
+   "p": "混合图 · while对比",
+   "zh": "工业用水稳步增长到略超1000立方千米，而生活用水只到300立方千米。",
+   "hint": "grew steadily / while domestic use rose / far below",
+   "en": "From 1950 onwards, industrial use grew steadily to just over 1,000 km³, while domestic use rose more slowly to only 300 km³, both far below the levels of consumption by agriculture.",
+   "why": "while 对比两条线；both far below 独立补充，收束差距。",
+   "tags": [
+    "混合图",
+    "while对比",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "while对比"
+  },
+  {
+   "id": "cg040",
+   "p": "混合图 · minimal",
+   "zh": "工业和家庭用水也在增加，但直到世纪中叶用量都很小。",
+   "hint": "industrial and domestic sectors / consumption was minimal / mid-century",
+   "en": "Water used in the industrial and domestic sectors also increased, but consumption was minimal until mid-century.",
+   "why": "minimal 替换 very small；until mid-century 定位时间段。",
+   "tags": [
+    "混合图",
+    "minimal",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "minimal"
+  },
+  {
+   "id": "cg041",
+   "p": "混合图 · 对比表",
+   "zh": "这张表通过对比巴西和刚果的灌溉土地面积，说明部分地区农业用水的差异。",
+   "hint": "illustrates the differences / by contrasting A with B / irrigated land",
+   "en": "The table illustrates the differences in agricultural consumption in some areas of the world by contrasting the amount of irrigated land in Brazil (26,500 km²) with that in the D.R.C. (100 km²).",
+   "why": "by contrasting A with B 写清比较方式；that 替代 the amount。",
+   "tags": [
+    "混合图",
+    "对比表",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "对比表"
+  },
+  {
+   "id": "cg042",
+   "p": "混合图 · be reflected in",
+   "zh": "这反映在人均用水数据上：巴西359立方米，而刚果只有8立方米。",
+   "hint": "be reflected in / water consumption per person / compared with",
+   "en": "This is reflected in the figures for water consumption per person: 359 m³ compared with only 8 m³ in the Congo.",
+   "why": "be reflected in 表示数据印证前文判断；compared with 直接接数值。",
+   "tags": [
+    "混合图",
+    "be reflected in",
+    "C6T1T1"
+   ],
+   "day": 7,
+   "src": "C6T1T1",
+   "chart": "混合图",
+   "move": "be reflected in"
+  },
+  {
+   "id": "cg043",
+   "p": "流程图 · 总述",
+   "zh": "第一张图显示蚕的一生有四个主要阶段。",
+   "hint": "there are four main stages / in the life of",
+   "en": "The first diagram shows that there are four main stages in the life of the silkworm.",
+   "why": "there are + 数字 + stages 是流程图开篇常规写法。",
+   "tags": [
+    "流程图",
+    "总述",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "总述"
+  },
+  {
+   "id": "cg044",
+   "p": "流程图 · it takes",
+   "zh": "飞蛾产卵，每枚卵需要十天才能变成以桑叶为食的蚕幼虫。",
+   "hint": "eggs are produced by / it takes ten days for / feeds on",
+   "en": "First of all, eggs are produced by the moth and it takes ten days for each egg to become a silkworm larva that feeds on mulberry leaves.",
+   "why": "it takes + 时间 + for sth to do 写阶段耗时；feeds on 搭配食物。",
+   "tags": [
+    "流程图",
+    "it takes",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "it takes"
+  },
+  {
+   "id": "cg045",
+   "p": "流程图 · until",
+   "zh": "这一阶段持续最多六周，直到幼虫结出丝茧。",
+   "hint": "lasts for up to six weeks / until / produces a cocoon",
+   "en": "This stage lasts for up to six weeks until the larva produces a cocoon of silk thread around itself.",
+   "why": "up to 表示上限；until 标出阶段终点。",
+   "tags": [
+    "流程图",
+    "until",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "until"
+  },
+  {
+   "id": "cg046",
+   "p": "流程图 · emerge from",
+   "zh": "大约三周后，成蛾最终从茧中羽化，生命周期重新开始。",
+   "hint": "After a period of about three weeks / emerge from / begins again",
+   "en": "After a period of about three weeks, the adult moths eventually emerge from these cocoons and the life cycle begins again.",
+   "why": "emerge from 比 come out of 更书面；eventually 强调经过一段时间。",
+   "tags": [
+    "流程图",
+    "emerge from",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "emerge from"
+  },
+  {
+   "id": "cg047",
+   "p": "流程图 · Once done",
+   "zh": "蚕茧一旦被挑选出来就在水中煮沸，丝线在缫丝阶段分离。",
+   "hint": "Once selected / are boiled / can be separated",
+   "en": "Once selected, they are boiled in water and the threads can be separated in the unwinding stage.",
+   "why": "Once selected = Once they are selected，主语一致才能省略；全句用被动。",
+   "tags": [
+    "流程图",
+    "Once done",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "Once done"
+  },
+  {
+   "id": "cg048",
+   "p": "流程图 · 总述",
+   "zh": "蚕茧阶段可以通过一个非常简单的过程用来生产丝绸。",
+   "hint": "the cocoon stage / can be used to produce / a very simple process",
+   "en": "Overall, the diagrams show that the cocoon stage of the silkworm can be used to produce silk cloth through a very simple process.",
+   "why": "总述用 can be used to produce 收束两个流程的关联。",
+   "tags": [
+    "流程图",
+    "总述",
+    "C6T3T1"
+   ],
+   "day": 8,
+   "src": "C6T3T1",
+   "chart": "流程图",
+   "move": "总述"
+  },
+  {
+   "id": "cg049",
+   "p": "线图 · 总述",
+   "zh": "这张图显示了1979至2004年间某欧洲国家四种肉类和鱼类的消费量变化。",
+   "hint": "illustrates changes / consumed / between 1979 and 2004",
+   "en": "The graph illustrates changes in the amounts of beef, lamb, chicken and fish consumed in a particular European country between 1979 and 2004.",
+   "why": "consumed 后置修饰食物；illustrates 替换 shows，避免重复。",
+   "tags": [
+    "线图",
+    "总述",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "总述"
+  },
+  {
+   "id": "cg050",
+   "p": "线图 · with+数据",
+   "zh": "1979年牛肉最受欢迎，人均每周消费约225克。",
+   "hint": "by far the most popular / with about 225 grams / per person per week",
+   "en": "In 1979 beef was by far the most popular of these foods, with about 225 grams consumed per person per week.",
+   "why": "by far 加强最高级；with 补充数据，主句保持简洁。",
+   "tags": [
+    "线图",
+    "with+数据",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "with+数据"
+  },
+  {
+   "id": "cg051",
+   "p": "线图 · while对比",
+   "zh": "羊肉和鸡肉消费量相近，而鱼类少得多。",
+   "hint": "in similar quantities / while much less fish / just over",
+   "en": "Lamb and chicken were eaten in similar quantities (around 150 grams), while much less fish was consumed (just over 50 grams).",
+   "why": "while 对比两组；were eaten / was consumed 两个被动避免主语重复。",
+   "tags": [
+    "线图",
+    "while对比",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "while对比"
+  },
+  {
+   "id": "cg052",
+   "p": "线图 · respectively",
+   "zh": "这25年间牛肉和羊肉消费量分别降至约100克和55克。",
+   "hint": "fell dramatically / approximately / respectively",
+   "en": "However, during this 25-year period the consumption of beef and lamb fell dramatically to approximately 100 grams and 55 grams respectively.",
+   "why": "respectively 按 beef、lamb 顺序对应；fell dramatically to 写降幅和终点。",
+   "tags": [
+    "线图",
+    "respectively",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "respectively"
+  },
+  {
+   "id": "cg053",
+   "p": "线图 · 程度比较",
+   "zh": "鱼类消费也下降，但远没有那么明显，因此消费水平最稳定。",
+   "hint": "much less significantly / remained the least popular / the most stable",
+   "en": "The consumption of fish also declined, but much less significantly to just below 50 grams, so although it remained the least popular food, consumption levels were the most stable.",
+   "why": "much less significantly 比较下降程度；so although 把让步和结果接在一句里。",
+   "tags": [
+    "线图",
+    "程度比较",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "程度比较"
+  },
+  {
+   "id": "cg054",
+   "p": "线图 · 趋势名词",
+   "zh": "鸡肉消费呈上升趋势，1980年超过羊肉，1989年超过牛肉。",
+   "hint": "showed an upward trend / overtaking that of / in 1989",
+   "en": "The consumption of chicken, on the other hand, showed an upward trend, overtaking that of lamb in 1980 and that of beef in 1989.",
+   "why": "showed an upward trend 替换 increased；that of 替代 the consumption of。",
+   "tags": [
+    "线图",
+    "趋势名词",
+    "C7T2T1"
+   ],
+   "day": 9,
+   "src": "C7T2T1",
+   "chart": "线图",
+   "move": "趋势名词"
+  },
+  {
+   "id": "cg055",
+   "p": "饼图 · 总述",
+   "zh": "这些图比较了1980年和2000年澳大利亚与法国的电力来源。",
+   "hint": "compare the sources of electricity / in the years",
+   "en": "The charts compare the sources of electricity in Australia and France in the years 1980 and 2000.",
+   "why": "compare A and B 直接接两个对象；sources of electricity 固定搭配。",
+   "tags": [
+    "饼图",
+    "总述",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "总述"
+  },
+  {
+   "id": "cg056",
+   "p": "饼图 · 倍数+分词",
+   "zh": "这期间发电量几乎翻番，澳大利亚从100升至170单位，法国从90升至180。",
+   "hint": "almost doubled / rising from ... to",
+   "en": "Between these years electricity production almost doubled, rising from 100 units to 170 in Australia, and from 90 to 180 units in France.",
+   "why": "double 作动词；rising from...to 现在分词补充两组数据。",
+   "tags": [
+    "饼图",
+    "倍数+分词",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "倍数+分词"
+  },
+  {
+   "id": "cg057",
+   "p": "饼图 · remainder",
+   "zh": "1980年澳大利亚以煤为主，其余来自天然气、水电和石油。",
+   "hint": "the main electricity source / the remainder / each producing",
+   "en": "In 1980 Australia used coal as the main electricity source (50 units) and the remainder was produced from natural gas, hydro power (each producing 20 units) and oil (which produced only 10 units).",
+   "why": "the remainder 指剩余部分；each producing 是独立主格结构。",
+   "tags": [
+    "饼图",
+    "remainder",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "remainder"
+  },
+  {
+   "id": "cg058",
+   "p": "饼图 · 过去完成时",
+   "zh": "到2000年，煤已成为发电量75%以上的主要燃料。",
+   "hint": "By 2000 / had become / more than 75% of",
+   "en": "By 2000, coal had become the fuel for more than 75% of electricity produced.",
+   "why": "by + 过去时间点用过去完成时；produced 后置修饰 electricity。",
+   "tags": [
+    "饼图",
+    "过去完成时",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "过去完成时"
+  },
+  {
+   "id": "cg059",
+   "p": "饼图 · with doing",
+   "zh": "其余40单位主要来自石油和核能，水电仅贡献5单位。",
+   "hint": "the remaining 40 units / with hydro contributing / only 5 units",
+   "en": "The remaining 40 units were produced largely from oil and nuclear power, with hydro contributing only 5 units.",
+   "why": "with + 名词 + doing 接另一组数据，比再写一句 The hydro contributed 更紧凑。",
+   "tags": [
+    "饼图",
+    "with doing",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "with doing"
+  },
+  {
+   "id": "cg060",
+   "p": "饼图 · 非限定从句",
+   "zh": "到2000年核能成为法国主要来源，发电近75%，而煤和石油合计仅50单位。",
+   "hint": "which was not used at all / had developed into / while coal and oil",
+   "en": "But by 2000 nuclear power, which was not used at all in Australia, had developed into the main source, producing almost 75% of electricity, at 126 units, while coal and oil together produced only 50 units.",
+   "why": "which 从句插在主语和谓语之间；while 把法国国内两种能源对比收住。",
+   "tags": [
+    "饼图",
+    "非限定从句",
+    "C7T4T1"
+   ],
+   "day": 10,
+   "src": "C7T4T1",
+   "chart": "饼图",
+   "move": "非限定从句"
+  },
+  {
+   "id": "cg061",
+   "p": "混合图 · 总述",
+   "zh": "这张饼图显示当今世界农田退化的四个主要原因。",
+   "hint": "four main causes / farmland becoming degraded",
+   "en": "The pie chart shows that there are four main causes of farmland becoming degraded in the world today.",
+   "why": "farmland becoming degraded 是动名词复合结构，作 of 的宾语。",
+   "tags": [
+    "混合图",
+    "总述",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "总述"
+  },
+  {
+   "id": "cg062",
+   "p": "混合图 · constituting",
+   "zh": "全球65%的退化由过度放牧和砍伐树木造成，分别为35%和30%。",
+   "hint": "too much animal grazing / tree clearance / constituting 35% and 30%",
+   "en": "Globally, 65% of degradation is caused by too much animal grazing and tree clearance, constituting 35% and 30% respectively.",
+   "why": "constituting 现在分词补充两项占比；respectively 对应前面两个原因。",
+   "tags": [
+    "混合图",
+    "constituting",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "constituting"
+  },
+  {
+   "id": "cg063",
+   "p": "混合图 · due to / account for",
+   "zh": "另有28%的退化归因于过度耕作，其他原因合计仅占7%。",
+   "hint": "be due to / over-cultivation / account for / collectively",
+   "en": "A further 28% of global degradation is due to over-cultivation of crops. Other causes account for only 7% collectively.",
+   "why": "be due to 表原因；account for 表占比，collectively 强调合计。",
+   "tags": [
+    "混合图",
+    "due to / account for",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "due to / account for"
+  },
+  {
+   "id": "cg064",
+   "p": "混合图 · with独立主格",
+   "zh": "这些原因对不同地区影响不同，欧洲因森林砍伐的退化高达9.8%，而大洋洲和北美影响很小。",
+   "hint": "with Europe having / as much as 9.8% / while the impact was minimal",
+   "en": "These causes affected different regions differently in the 1990s, with Europe having as much as 9.8% of degradation due to deforestation, while the impact of this on Oceania and North America was minimal, with only 1.7% and 0.2% of land affected respectively.",
+   "why": "with Europe having 是独立主格；as much as 强调高值，minimal 强调低值。",
+   "tags": [
+    "混合图",
+    "with独立主格",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "with独立主格"
+  },
+  {
+   "id": "cg065",
+   "p": "混合图 · 插入语",
+   "zh": "欧洲退化比例最高（23%），也受到过度耕作和过度放牧影响。",
+   "hint": "with the highest overall percentage / suffered from",
+   "en": "Europe, with the highest overall percentage of land degraded (23%), also suffered from over-cultivation (7.7%) and over-grazing (55%).",
+   "why": "with 短语插在主语和谓语之间；句子主干仍是 Europe suffered from。",
+   "tags": [
+    "混合图",
+    "插入语",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "插入语"
+  },
+  {
+   "id": "cg066",
+   "p": "混合图 · 总述",
+   "zh": "欧洲受农田退化影响比其他地区更严重，主因是砍伐和过度耕作。",
+   "hint": "It is clear that / suffered more from / the main causes",
+   "en": "Overall, it is clear that Europe suffered more from farmland degradation than the other regions, and the main causes there were deforestation and over-cultivation.",
+   "why": "It is clear that 总述句型；suffer more from 比 be worse 更贴合数据。",
+   "tags": [
+    "混合图",
+    "总述",
+    "C8T1T1"
+   ],
+   "day": 11,
+   "src": "C8T1T1",
+   "chart": "混合图",
+   "move": "总述"
+  },
+  {
+   "id": "cg067",
+   "p": "饼图 · 总述",
+   "zh": "这些图显示一所英国学校在1981、1991和2001年的各项日常开支。",
+   "hint": "running costs / three separate years",
+   "en": "The charts show how much a UK school spent on different running costs in three separate years 1981, 1991 and 2001.",
+   "why": "running costs = day-to-day expenses；how much 引导宾语从句。",
+   "tags": [
+    "饼图",
+    "总述",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "总述"
+  },
+  {
+   "id": "cg068",
+   "p": "饼图 · 最高级",
+   "zh": "这三年中最大的开支是员工工资。",
+   "hint": "In all three years / the greatest expenditure / staff salaries",
+   "en": "In all three years, the greatest expenditure was on staff salaries.",
+   "why": "expenditure 比 cost 更正式；the greatest 后接 expenditure。",
+   "tags": [
+    "饼图",
+    "最高级",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "最高级"
+  },
+  {
+   "id": "cg069",
+   "p": "饼图 · saw a fall",
+   "zh": "其他员工工资占比从28%降到15%，而教师工资仍是最大成本。",
+   "hint": "saw a fall from ... to / remained the biggest cost / reaching",
+   "en": "But while other workers' salaries saw a fall from 28% in 1981 to only 15% of spending in 2001, teachers' pay remained the biggest cost, reaching 50% of total spending in 1991 and ending at 45% in 2001.",
+   "why": "saw a fall from...to 把下降写成名词结构；reaching / ending 分词补充两个年份。",
+   "tags": [
+    "饼图",
+    "saw a fall",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "saw a fall"
+  },
+  {
+   "id": "cg070",
+   "p": "饼图 · before doing",
+   "zh": "书籍等资源支出到1991年增至20%，随后降至仅9%。",
+   "hint": "had increased to 20% by 1991 / before decreasing to",
+   "en": "Expenditure on resources such as books had increased to 20% by 1991 before decreasing to only 9% by the end of the period.",
+   "why": "by + 时间点配过去完成时；before doing 写后续下降，主语不变。",
+   "tags": [
+    "饼图",
+    "before doing",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "before doing"
+  },
+  {
+   "id": "cg071",
+   "p": "饼图 · opposite trend",
+   "zh": "家具和设备费用呈相反趋势，2001年升至预算的23%。",
+   "hint": "saw an opposite trend / rose dramatically / the school budget",
+   "en": "In contrast, the cost of furniture and equipment saw an opposite trend. This cost decreased to only 5% of total expenditure in 1991 but rose dramatically in 2001 when it represented 23% of the school budget.",
+   "why": "saw an opposite trend 替换 increased again；school budget 点明分母。",
+   "tags": [
+    "饼图",
+    "opposite trend",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "opposite trend"
+  },
+  {
+   "id": "cg072",
+   "p": "饼图 · 总述",
+   "zh": "教师工资仍是最大成本，设备与保险支出大增，书籍等相应下降。",
+   "hint": "constituted the largest cost / corresponding drops / while spending increased",
+   "en": "Overall, teachers' salaries constituted the largest cost to the school, and while spending increased dramatically for equipment and insurance, there were corresponding drops in expenditure on things such as books and on other workers' salaries.",
+   "why": "constituted 表构成；corresponding 把一升一降绑在一起。",
+   "tags": [
+    "饼图",
+    "总述",
+    "C8T2T1"
+   ],
+   "day": 12,
+   "src": "C8T2T1",
+   "chart": "饼图",
+   "move": "总述"
+  },
+  {
+   "id": "cg073",
+   "p": "线图 · 总述",
+   "zh": "这张图显示1974至2002年英国四种运输方式的货运量。",
+   "hint": "the quantities of goods transported / modes of transport / between 1974 and 2002",
+   "en": "The graph illustrates the quantities of goods transported in the United Kingdom by four different modes of transport between 1974 and 2002.",
+   "why": "modes of transport 是交通方式；quantities 用复数对应四条线。",
+   "tags": [
+    "线图",
+    "总述",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "总述"
+  },
+  {
+   "id": "cg074",
+   "p": "线图 · while对比",
+   "zh": "公路、水运和管道运输量都增长，而铁路几乎保持在4000万吨。",
+   "hint": "over this span of 28 years / have all increased / remained almost constant at",
+   "en": "Over this span of 28 years, the quantities of goods transported by road, water and pipeline have all increased while the quantity transported by rail has remained almost constant at about 40 million tonnes.",
+   "why": "span 指时间跨度；remained almost constant at 写持平线。",
+   "tags": [
+    "线图",
+    "while对比",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "while对比"
+  },
+  {
+   "id": "cg075",
+   "p": "线图 · 最高级",
+   "zh": "1974年和2002年货运量最大的都是公路，分别为7000万和9800万吨。",
+   "hint": "the largest quantity / both in 1974 and 2002 / respectively",
+   "en": "The largest quantity of goods transported both in 1974 and 2002 was by road (70 million tonnes and 98 million tonnes respectively).",
+   "why": "both in A and B 把两个年份压进一个句子；respectively 对应两个数值。",
+   "tags": [
+    "线图",
+    "最高级",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "最高级"
+  },
+  {
+   "id": "cg076",
+   "p": "线图 · where+分词",
+   "zh": "水运量1974至1978年保持稳定，随后激增到近6000万吨，接着平台期约20年。",
+   "hint": "was constant / where it showed an exponential growth / plateaued",
+   "en": "The amount of goods transported by water was constant from 1974 to 1978, where it showed an exponential growth, rising to almost 60 million tonnes after which it plateaued for about 20 years.",
+   "why": "where 指这一阶段；plateaued 写进入平台期，比 stayed the same 精确。",
+   "tags": [
+    "线图",
+    "where+分词",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "where+分词"
+  },
+  {
+   "id": "cg077",
+   "p": "线图 · interesting to note",
+   "zh": "1994年几乎所有运输方式都下降，只有管道当年达到峰值。",
+   "hint": "It is also interesting to note that / except for / peaked",
+   "en": "It is also interesting to note that almost all showed a decrease in 1994 in amount of goods transported except for the pipeline, which actually peaked in that year.",
+   "why": "It is interesting to note that 引出例外；which 指代 the pipeline。",
+   "tags": [
+    "线图",
+    "interesting to note",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "interesting to note"
+  },
+  {
+   "id": "cg078",
+   "p": "线图 · with补充",
+   "zh": "铁路在两个端点年份都接近4000万吨，中间年份有所下降。",
+   "hint": "almost constant at / with decreases in quantity / in between the years",
+   "en": "The amount of goods transported by rail is almost constant at 40 million tonnes in 1974 and 2002, with decreases in quantity in between the years.",
+   "why": "with 短语补充中间波动，不打断主句；in between the years 指两个端点之间。",
+   "tags": [
+    "线图",
+    "with补充",
+    "C8T4T1"
+   ],
+   "day": 13,
+   "src": "C8T4T1",
+   "chart": "线图",
+   "move": "with补充"
+  },
+  {
+   "id": "cg079",
+   "p": "地图 · 总述",
+   "zh": "两张地图显示同一座岛屿在旅游设施建设前后的样子。",
+   "hint": "the same island / before and after / the construction of",
+   "en": "The two maps show the same island before and after the construction of tourist facilities.",
+   "why": "before and after 直接对比两图；construction of 后接设施。",
+   "tags": [
+    "地图",
+    "总述",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "总述"
+  },
+  {
+   "id": "cg080",
+   "p": "地图 · 浏览顺序",
+   "zh": "先看建设前的图，可以看到一座大岛，西侧有一片海滩。",
+   "hint": "Looking first at / we can see / with a beach in the west",
+   "en": "Looking first at the one before construction, we can see a large island with a beach in the west.",
+   "why": "Looking first at... 作状语，告诉读者阅读顺序；with 补方位。",
+   "tags": [
+    "地图",
+    "浏览顺序",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "浏览顺序"
+  },
+  {
+   "id": "cg081",
+   "p": "地图 · there be+方位",
+   "zh": "岛上有两片住宿区，一片靠西边海滩，另一片在岛中央。",
+   "hint": "There are two areas of accommodation / one ... the other / in the centre",
+   "en": "There are two areas of accommodation, one in the west near the beach while the other is in the centre of the island.",
+   "why": "one...the other 分述两处；while 把两个方位并在一句。",
+   "tags": [
+    "地图",
+    "there be+方位",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "there be+方位"
+  },
+  {
+   "id": "cg082",
+   "p": "地图 · where定语从句",
+   "zh": "这条小路通向码头，人们可以在那里到岛南面的海上航行。",
+   "hint": "This track also goes down to the pier / where / go sailing",
+   "en": "This track also goes down to the pier where people can go sailing in the south sea of the island.",
+   "why": "where 引导地点定语从句，先行词是 pier；go sailing 固定搭配。",
+   "tags": [
+    "地图",
+    "where定语从句",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "where定语从句"
+  },
+  {
+   "id": "cg083",
+   "p": "地图 · 总述",
+   "zh": "整体比较两图，开发后发生了显著变化。",
+   "hint": "Overall / comparing the two maps / significant changes",
+   "en": "Overall, comparing the two maps, there are significant changes after this development.",
+   "why": "comparing 现在分词作状语；significant changes 替换 big changes。",
+   "tags": [
+    "地图",
+    "总述",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "总述"
+  },
+  {
+   "id": "cg084",
+   "p": "地图 · 新增设施",
+   "zh": "新岛成了旅游的好去处，不仅建了很多设施，海域也被用于活动。",
+   "hint": "Not only ... but also / the sea is used for activities",
+   "en": "The new island has become a good place for tourism. Not only are lots of facilities built on the island, but also the sea is used for activities.",
+   "why": "Not only 置首引起部分倒装（are lots of facilities）；but also 接第二层变化。",
+   "tags": [
+    "地图",
+    "新增设施",
+    "C9T1T1"
+   ],
+   "day": 14,
+   "src": "C9T1T1",
+   "chart": "地图",
+   "move": "新增设施"
+  },
+  {
+   "id": "cg085",
+   "p": "柱图 · 总述",
+   "zh": "这张图显示1995至2002年英国居民在不同电话通话上的时长。",
+   "hint": "the time spent by / different types of telephone calls / between 1995 and 2002",
+   "en": "The chart shows the time spent by UK residents on different types of telephone calls between 1995 and 2002.",
+   "why": "spent by 后置修饰 time；spend time on sth 搭配。",
+   "tags": [
+    "柱图",
+    "总述",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "总述"
+  },
+  {
+   "id": "cg086",
+   "p": "柱图 · 全程最高",
+   "zh": "本地固话在整个时期都最高，从720亿分钟升到1998年的近900亿分钟。",
+   "hint": "the highest throughout the period / rising from ... to / just under",
+   "en": "Local fixed line calls were the highest throughout the period, rising from 72 billion minutes in 1995 to just under 90 billion in 1998.",
+   "why": "throughout the period 写全程；just under 比 almost 精确。",
+   "tags": [
+    "柱图",
+    "全程最高",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "全程最高"
+  },
+  {
+   "id": "cg087",
+   "p": "柱图 · though让步",
+   "zh": "国内和国际固话稳步增长，不过最后两年增速放缓。",
+   "hint": "grew steadily / the period in question / the growth slowed",
+   "en": "National and international fixed line calls grew steadily from 38 billion to 61 billion at the end of the period in question, though the growth slowed over the last two years.",
+   "why": "in question = being discussed；though 把例外放到句尾。",
+   "tags": [
+    "柱图",
+    "though让步",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "though让步"
+  },
+  {
+   "id": "cg088",
+   "p": "柱图 · there be+趋势",
+   "zh": "手机通话量从20亿分钟大幅增加到460亿分钟。",
+   "hint": "There was a dramatic increase in / from 2 billion to 46 billion",
+   "en": "There was a dramatic increase in mobile calls from 2 billion to 46 billion minutes.",
+   "why": "there was a dramatic increase in 把趋势名词化，避免重复 A increased。",
+   "tags": [
+    "柱图",
+    "there be+趋势",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "there be+趋势"
+  },
+  {
+   "id": "cg089",
+   "p": "柱图 · during which time",
+   "zh": "这一增长在1999至2002年尤为明显，其间手机使用量增长了三倍。",
+   "hint": "particularly noticeable / during which time / tripled",
+   "en": "This rise was particularly noticeable between 1999 and 2002, during which time the use of mobile phones tripled.",
+   "why": "during which time 非限定定语从句；triple 作动词表示变为三倍。",
+   "tags": [
+    "柱图",
+    "during which time",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "during which time"
+  },
+  {
+   "id": "cg090",
+   "p": "柱图 · after peaking",
+   "zh": "在次年达到900亿分钟的峰值后，这类通话到2002年回落到1995年水平。",
+   "hint": "After peaking at / had fallen back to / by 2002",
+   "en": "After peaking at 90 billion the following year, these calls had fallen back to the 1995 figure by 2002.",
+   "why": "After peaking at 写先升后降；had fallen back by + 时间点用过去完成时。",
+   "tags": [
+    "柱图",
+    "after peaking",
+    "C9T2T1"
+   ],
+   "day": 15,
+   "src": "C9T2T1",
+   "chart": "柱图",
+   "move": "after peaking"
+  },
+  {
+   "id": "cg091",
+   "p": "表格 · 总述",
+   "zh": "两张表包含1999年和2004年五个欧洲国家公平贸易咖啡与香蕉的销售数据。",
+   "hint": "contain sales data for / Fairtrade-labelled / in five nations",
+   "en": "The two tables contain sales data for Fairtrade-labelled coffee and bananas in 1999 and 2004, in five nations of Europe.",
+   "why": "contain 用于表格承载数据；Fairtrade-labelled 复合形容词。",
+   "tags": [
+    "表格",
+    "总述",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "总述"
+  },
+  {
+   "id": "cg092",
+   "p": "表格 · albeit",
+   "zh": "第一张表显示五国咖啡销量都在增长，尽管幅度差异很大。",
+   "hint": "low-level coffee sales increasing / albeit / widely varying degrees",
+   "en": "The first table shows low-level coffee sales increasing in all five countries, albeit to widely varying degrees.",
+   "why": "albeit 相当于 though，但更紧凑；to widely varying degrees 写幅度差异。",
+   "tags": [
+    "表格",
+    "albeit",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "albeit"
+  },
+  {
+   "id": "cg093",
+   "p": "表格 · increment",
+   "zh": "比利时的增量略大，从100万到170万欧元。",
+   "hint": "The increment was slightly larger / from 1 to 1.7 million",
+   "en": "The increment was slightly larger in Belgium, from 1 to 1.7 million euros.",
+   "why": "increment = increase in amount；slightly larger 比 a bit bigger 书面。",
+   "tags": [
+    "表格",
+    "increment",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "increment"
+  },
+  {
+   "id": "cg094",
+   "p": "表格 · double",
+   "zh": "瑞士销量从300万到600万欧元翻了一番。",
+   "hint": "sales doubled / from 3 to 6 million euros",
+   "en": "Meanwhile, in Switzerland sales doubled from 3 to 6 million euros.",
+   "why": "double from A to B 是倍数句；同时注意 Meanwhile 承接上一国。",
+   "tags": [
+    "表格",
+    "double",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "double"
+  },
+  {
+   "id": "cg095",
+   "p": "表格 · enormous increase",
+   "zh": "英国出现巨大增长，从150万到2000万欧元。",
+   "hint": "there was an enormous increase / from 1.5 to 20 million",
+   "en": "Finally, in the UK there was an enormous increase, from 1.5 to 20 million euros.",
+   "why": "there was an enormous increase 替换 sales increased a lot；enormous 在这里语义透明。",
+   "tags": [
+    "表格",
+    "enormous increase",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "enormous increase"
+  },
+  {
+   "id": "cg096",
+   "p": "表格 · 区间",
+   "zh": "1999年咖啡销量在0.8至3百万欧元之间，香蕉销量大多集中在0.6至2百万欧元之间。",
+   "hint": "ranged from ... to / clustered between / the outlier",
+   "en": "Comparing the two tables, it is clear that in 1999 Fairtrade coffee sales ranged from 0.8 to 3 million euros in these five countries, while banana sales also mostly clustered between 0.6 and 2 million euros.",
+   "why": "range from...to 与 cluster between 都写区间；outlier 留给异常值，别和数据混用。",
+   "tags": [
+    "表格",
+    "区间",
+    "C10T2T1"
+   ],
+   "day": 16,
+   "src": "C10T2T1",
+   "chart": "表格",
+   "move": "区间"
+  },
+  {
+   "id": "cg097",
+   "p": "流程图 · 总述",
+   "zh": "鲑鱼的生命始于多砾石的河床上，隐藏在河流缓流上游的芦苇丛中。",
+   "hint": "begin life as / a pebbly riverbed / hidden among reeds",
+   "en": "Salmon begin life as eggs on a pebbly riverbed, hidden among reeds in the slow-moving upper reaches of a river.",
+   "why": "begin life as 写生命起点；hidden 过去分词作后置定语。",
+   "tags": [
+    "流程图",
+    "总述",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "总述"
+  },
+  {
+   "id": "cg098",
+   "p": "流程图 · hatch into",
+   "zh": "五到六个月后，鱼卵孵化成仔鱼。",
+   "hint": "After five to six months / hatch into / fry",
+   "en": "After five to six months the eggs hatch into 'fry'.",
+   "why": "hatch into 专用于孵化；fry 是仔鱼，保留引号说明术语。",
+   "tags": [
+    "流程图",
+    "hatch into",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "hatch into"
+  },
+  {
+   "id": "cg099",
+   "p": "流程图 · by the time",
+   "zh": "当鲑鱼长到12至15厘米时，它们被称为银鲑并迁往开阔海域。",
+   "hint": "By the time / are termed / migrate downriver",
+   "en": "By the time salmon reach twelve to fifteen centimetres, they are termed 'smolt', and at this time they migrate further downriver into the open sea.",
+   "why": "By the time 引导时间状语从句；be termed 比 be called 更书面。",
+   "tags": [
+    "流程图",
+    "by the time",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "by the time"
+  },
+  {
+   "id": "cg100",
+   "p": "流程图 · 将来完成",
+   "zh": "五年海洋生活后，鲑鱼将长成70至76厘米的成体。",
+   "hint": "After five years at sea / will have grown to adult size / which is between",
+   "en": "After five years at sea the salmon will have grown to adult size, which is between seventy and seventy-six centimetres.",
+   "why": "by/after + 时间段配将来完成时；which 补充体长。",
+   "tags": [
+    "流程图",
+    "将来完成",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "将来完成"
+  },
+  {
+   "id": "cg101",
+   "p": "流程图 · where+anew",
+   "zh": "它们洄游到出生地产卵，生命周期重新开始。",
+   "hint": "swimming back to their birthplace / where they will lay eggs / starts anew",
+   "en": "They then begin swimming back to their birthplace, where they will lay their eggs, and the cycle starts anew.",
+   "why": "where 地点定语从句；starts anew 比 starts again 更书面。",
+   "tags": [
+    "流程图",
+    "where+anew",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "where+anew"
+  },
+  {
+   "id": "cg102",
+   "p": "流程图 · 总述",
+   "zh": "前两个阶段在淡水中，第三阶段在咸水中。",
+   "hint": "It is noteworthy that / fresh water environment / while the third stage",
+   "en": "It is noteworthy that the first two stages of this fish's life occur in a fresh water environment, while the third stage is lived in saltwater.",
+   "why": "It is noteworthy that 总述句型；while 对比两种水域。",
+   "tags": [
+    "流程图",
+    "总述",
+    "C10T4T1"
+   ],
+   "day": 17,
+   "src": "C10T4T1",
+   "chart": "流程图",
+   "move": "总述"
+  },
+  {
+   "id": "cg103",
+   "p": "地图 · 总述",
+   "zh": "公园1920年开放，是一个矩形区域，北面和南面各有入口。",
+   "hint": "was opened in 1920 / a rectangular area / with access from",
+   "en": "Grange Park was opened in 1920, a rectangular area with access from Arnold Avenue on the north side and from Eldon Street on the south side.",
+   "why": "a rectangular area 同位语补充形状；with access from 写入口。",
+   "tags": [
+    "地图",
+    "总述",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "总述"
+  },
+  {
+   "id": "cg104",
+   "p": "地图 · with situated",
+   "zh": "中心有一个喷泉，音乐台位于中心偏左。",
+   "hint": "There was a fountain in the centre / with a stage / situated centre left",
+   "en": "There was a fountain in the centre, with a stage for musicians situated centre left.",
+   "why": "with + 名词 + situated 补第二个设施的位置；主句只保留 there was。",
+   "tags": [
+    "地图",
+    "with situated",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "with situated"
+  },
+  {
+   "id": "cg105",
+   "p": "地图 · 倒装",
+   "zh": "公园边缘环绕着玫瑰园，附近有座位供人闻花香、听音乐。",
+   "hint": "Around the edges of the park / there were rose gardens / with seats nearby",
+   "en": "Around the edges of the park there were rose gardens, with seats nearby for people to smell the flowers and listen to music.",
+   "why": "地点状语置首，there were 引起倒装；with seats nearby 补设施细节。",
+   "tags": [
+    "地图",
+    "倒装",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "倒装"
+  },
+  {
+   "id": "cg106",
+   "p": "地图 · has altered",
+   "zh": "公园从那时起发生了很大变化。",
+   "hint": "has altered considerably / since then",
+   "en": "The park has altered considerably since then.",
+   "why": "alter considerably 替换 change a lot；since then 配现在完成时。",
+   "tags": [
+    "地图",
+    "has altered",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "has altered"
+  },
+  {
+   "id": "cg107",
+   "p": "地图 · where stood",
+   "zh": "现在中心区域有一个大玫瑰园，占据原来喷泉的位置。",
+   "hint": "Now there is / occupying the central area / where the fountain stood",
+   "en": "Now there is one large-ish rose garden, occupying the central area where the fountain stood.",
+   "why": "occupying 现在分词；where the fountain stood 写旧设施的位置。",
+   "tags": [
+    "地图",
+    "where stood",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "where stood"
+  },
+  {
+   "id": "cg108",
+   "p": "地图 · 总述",
+   "zh": "公园保留花卉、水、座椅和音乐等基本要素，并新增了咖啡馆和儿童游乐区。",
+   "hint": "Despite the apparently significant changes / retains the basic elements / with the addition of",
+   "en": "Despite the apparently significant changes, the park retains the basic elements of flowers, water, seating and music, with the addition of a café and a children's play area.",
+   "why": "Despite 让步；with the addition of 把新增设施收束在句尾。",
+   "tags": [
+    "地图",
+    "总述",
+    "C14T4T1"
+   ],
+   "day": 18,
+   "src": "C14T4T1",
+   "chart": "地图",
+   "move": "总述"
   }
  ],
  "task1": [
@@ -1900,5 +3736,387 @@
     "Provided that ..., the benefits are considerable."
    ]
   }
- ]
+ ],
+ "chartPlan": {
+  "version": 2,
+  "days": [
+   {
+    "n": 1,
+    "src": "C4T1T1",
+    "title": "贫困家庭构成表",
+    "type": "混合图",
+    "focus": "静态表先读行列：找最高、最低、接近平均的组别；别写趋势，用过去时。",
+    "ids": [
+     "cg001",
+     "cg002",
+     "cg003",
+     "cg004",
+     "cg005",
+     "cg006"
+    ]
+   },
+   {
+    "n": 2,
+    "src": "C4T3T1",
+    "title": "学历与性别柱图",
+    "type": "柱图",
+    "focus": "静态柱图按差距排序：最大差距先写，最小差距留到总述；给两组数据配 compared with。",
+    "ids": [
+     "cg007",
+     "cg008",
+     "cg009",
+     "cg010",
+     "cg011",
+     "cg012"
+    ]
+   },
+   {
+    "n": 3,
+    "src": "C5T1T1",
+    "title": "老年人口线图",
+    "type": "线图",
+    "focus": "动态线图先定起点和终点，再找交叉；预测段用 be expected to / is predicted。",
+    "ids": [
+     "cg013",
+     "cg014",
+     "cg015",
+     "cg016",
+     "cg017",
+     "cg018"
+    ]
+   },
+   {
+    "n": 4,
+    "src": "C5T2T1",
+    "title": "学习原因与雇主支持",
+    "type": "柱图",
+    "focus": "两张柱图各写一段；年龄组是横轴，写清 with age 的升或降，再用 in comparison to 对比。",
+    "ids": [
+     "cg019",
+     "cg020",
+     "cg021",
+     "cg022",
+     "cg023",
+     "cg024"
+    ]
+   },
+   {
+    "n": 5,
+    "src": "C5T3T1",
+    "title": "超市选址地图",
+    "type": "地图",
+    "focus": "地图按方位写：sited / located + 方位；先写镇外 S1，再写镇中心 S2，最后比较优缺点。",
+    "ids": [
+     "cg025",
+     "cg026",
+     "cg027",
+     "cg028",
+     "cg029",
+     "cg030"
+    ]
+   },
+   {
+    "n": 6,
+    "src": "C5T4T1",
+    "title": "六城市地铁表",
+    "type": "表格",
+    "focus": "表格找三项之最（最老、最大、最小），再用 followed by 串时间顺序；倍数句放细节段。",
+    "ids": [
+     "cg031",
+     "cg032",
+     "cg033",
+     "cg034",
+     "cg035",
+     "cg036"
+    ]
+   },
+   {
+    "n": 7,
+    "src": "C6T1T1",
+    "title": "全球用水图+两国表",
+    "type": "混合图",
+    "focus": "图写趋势、表写对比；农业用水是主线，巴西和刚果用 compared with 落到人均数字。",
+    "ids": [
+     "cg037",
+     "cg038",
+     "cg039",
+     "cg040",
+     "cg041",
+     "cg042"
+    ]
+   },
+   {
+    "n": 8,
+    "src": "C6T3T1",
+    "title": "蚕的生命周期",
+    "type": "流程图",
+    "focus": "流程按阶段顺序写：First of all / until / Once selected；被动语态为主，最后一句总述。",
+    "ids": [
+     "cg043",
+     "cg044",
+     "cg045",
+     "cg046",
+     "cg047",
+     "cg048"
+    ]
+   },
+   {
+    "n": 9,
+    "src": "C7T2T1",
+    "title": "肉类与鱼类消费",
+    "type": "线图",
+    "focus": "先写1979年排名，再写25年变化；用 showed an upward / downward trend 代替重复 increase。",
+    "ids": [
+     "cg049",
+     "cg050",
+     "cg051",
+     "cg052",
+     "cg053",
+     "cg054"
+    ]
+   },
+   {
+    "n": 10,
+    "src": "C7T4T1",
+    "title": "澳法电力来源",
+    "type": "饼图",
+    "focus": "两个国家四个年份：先写总量翻倍，再分别写煤与核能的主导地位，用 while 对照。",
+    "ids": [
+     "cg055",
+     "cg056",
+     "cg057",
+     "cg058",
+     "cg059",
+     "cg060"
+    ]
+   },
+   {
+    "n": 11,
+    "src": "C8T1T1",
+    "title": "土地退化原因",
+    "type": "混合图",
+    "focus": "饼图给原因、表格给地区；with + 名词 + having 把地区数据接在主句后，别另起一句堆数字。",
+    "ids": [
+     "cg061",
+     "cg062",
+     "cg063",
+     "cg064",
+     "cg065",
+     "cg066"
+    ]
+   },
+   {
+    "n": 12,
+    "src": "C8T2T1",
+    "title": "学校开支饼图",
+    "type": "饼图",
+    "focus": "三个年份比占比：最大支出先说，再用 saw a fall / saw an opposite trend 写升降，别只写 percent。",
+    "ids": [
+     "cg067",
+     "cg068",
+     "cg069",
+     "cg070",
+     "cg071",
+     "cg072"
+    ]
+   },
+   {
+    "n": 13,
+    "src": "C8T4T1",
+    "title": "英国货运方式",
+    "type": "线图",
+    "focus": "讲义把这题标成饼图，原题其实是线图；四条线里找持平的 rail 和暴涨的 water，用 plateaued 写平台期。",
+    "ids": [
+     "cg073",
+     "cg074",
+     "cg075",
+     "cg076",
+     "cg077",
+     "cg078"
+    ]
+   },
+   {
+    "n": 14,
+    "src": "C9T1T1",
+    "title": "岛屿开发前后",
+    "type": "地图",
+    "focus": "前后两图按空间顺序写：先看建设前，再移到建设后；there be + where 定语从句定位设施。",
+    "ids": [
+     "cg079",
+     "cg080",
+     "cg081",
+     "cg082",
+     "cg083",
+     "cg084"
+    ]
+   },
+   {
+    "n": 15,
+    "src": "C9T2T1",
+    "title": "电话通话时长",
+    "type": "柱图",
+    "focus": "先找全程最高的本地固话，再写增长最快的手机；during which time 用来接住变化最猛的时间段。",
+    "ids": [
+     "cg085",
+     "cg086",
+     "cg087",
+     "cg088",
+     "cg089",
+     "cg090"
+    ]
+   },
+   {
+    "n": 16,
+    "src": "C10T2T1",
+    "title": "公平贸易销售表",
+    "type": "表格",
+    "focus": "一表一物：咖啡全涨、香蕉有升有降；用 doubled / ranged from / clustered between 写幅度和区间。",
+    "ids": [
+     "cg091",
+     "cg092",
+     "cg093",
+     "cg094",
+     "cg095",
+     "cg096"
+    ]
+   },
+   {
+    "n": 17,
+    "src": "C10T4T1",
+    "title": "鲑鱼生命周期",
+    "type": "流程图",
+    "focus": "按时间写三个阶段：鱼卵→仔鱼→银鲑→成鱼；by the time / after five years 交代阶段长度，where 写回出生地产卵。",
+    "ids": [
+     "cg097",
+     "cg098",
+     "cg099",
+     "cg100",
+     "cg101",
+     "cg102"
+    ]
+   },
+   {
+    "n": 18,
+    "src": "C14T4T1",
+    "title": "公园新旧对比",
+    "type": "地图",
+    "focus": "先写1920年的布局，再写今天；用 has altered considerably、where the fountain stood、with the addition of 串起新旧。",
+    "ids": [
+     "cg103",
+     "cg104",
+     "cg105",
+     "cg106",
+     "cg107",
+     "cg108"
+    ]
+   }
+  ],
+  "charts": {
+   "线图": {
+    "read": [
+     "先看起点、终点和最高/最低点",
+     "再找交叉点和增速变化",
+     "预测年份用将来时或 be expected to"
+    ],
+    "moves": [
+     "stood at only 5% in 1940",
+     "rose / fell dramatically to ...",
+     "while A increased, B dipped",
+     "before rising to ...",
+     "by which time ..."
+    ],
+    "trap": "描述过去用过去时；by 接幅度、to 接最终数值，别混。"
+   },
+   "柱图": {
+    "read": [
+     "先按高低给柱子排序",
+     "静态图只比大小，动态图再写变化",
+     "两组数据成对写，别逐个报数字"
+    ],
+    "moves": [
+     "the highest / the biggest difference",
+     "compared with only 10% of women",
+     "grew steadily from A to B",
+     "There was a dramatic increase in ...",
+     "saw a fall from A to B"
+    ],
+    "trap": "compared with 后面直接接数据；别写 comparing to。"
+   },
+   "饼图": {
+    "read": [
+     "先找最大占比，再看第二大",
+     "多个年份要写份额变化，不只是排名",
+     "剩余部分用 the remainder / other sources"
+    ],
+    "moves": [
+     "accounted for 50% of ...",
+     "the remainder was produced from ...",
+     "with hydro contributing only 5 units",
+     "had developed into the main source",
+     "relying on different principal sources"
+    ],
+    "trap": "percent 前不用加 of，除非后面有名词；contribute 后接数值要用 contributing。"
+   },
+   "表格": {
+    "read": [
+     "先横读一行、纵读一列，找三项之最",
+     "同一张表里同类数据放一起",
+     "概览段点出 across the board 的规律"
+    ],
+    "moves": [
+     "has the oldest ... among the six cities",
+     "This was then followed by ...",
+     "as large as the system in Paris",
+     "ranged from A to B",
+     "with falls in banana sales from A to B"
+    ],
+    "trap": "range from...to 接区间；cluster between 也接区间，别写成 range between。"
+   },
+   "流程图": {
+    "read": [
+     "先数阶段，再按箭头顺序走",
+     "每一步写谁做了什么、持续多久",
+     "最后一句总述整个过程"
+    ],
+    "moves": [
+     "there are four main stages",
+     "it takes ten days for ... to ...",
+     "This stage lasts for up to six weeks",
+     "Once selected, they are boiled",
+     "the cycle starts anew"
+    ],
+    "trap": "流程主体用被动语态；Once selected 后主语与主句一致才能省略。"
+   },
+   "地图": {
+    "read": [
+     "先定方位（东西南北、中心、边缘）",
+     "前后两图按同一路线对比",
+     "总述写哪些设施新增、哪些被替换"
+    ],
+    "moves": [
+     "is sited just off the main road",
+     "There was a fountain in the centre",
+     "Around the edges of the park there were ...",
+     "where the fountain stood",
+     "with the addition of a café"
+    ],
+    "trap": "方位介词要具体：off / opposite / to the right of；别只写 near。"
+   },
+   "混合图": {
+    "read": [
+     "先分清哪部分是图、哪部分是表",
+     "一图一段，别把两种数据揉在一起",
+     "总述点出两部分的共同结论"
+    ],
+    "moves": [
+     "The graph shows how ... changed",
+     "The table illustrates the differences ...",
+     "by contrasting A with B",
+     "This is reflected in the figures for ...",
+     "It is clear that ..."
+    ],
+    "trap": "图写趋势、表写差异；两张图时态不一致时要分别处理。"
+   }
+  }
+ }
 }
