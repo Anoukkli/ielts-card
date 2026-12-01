@@ -439,7 +439,7 @@ function home(){
       </button>
     </div>
     <div class="foot">
-      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v36</span>
+      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v39</span>
       <a href="#" id="refresh">刷新</a>
     </div>${STORAGE_OK ? '' : `<div style="margin-top:12px;padding:12px 14px;border-radius:14px;
       background:#3a2a00;color:#ffcf6b;font-size:12px;line-height:1.7">
@@ -783,6 +783,10 @@ function errorSteps(card){
   const rows = [];
   if(card.pre)  rows.push(['前一句（干扰）', `<div class="ex quote">${esc(card.pre)}</div>`]);
   if(card.ev)   rows.push(['定位句', `<div class="ex quote">${bold(card.ev, card.ans)}</div>`]);
+  const cn = [];
+  if(card.stemCn) cn.push(`题干：${card.stemCn}`);
+  if(card.evCn)  cn.push(`定位句：${card.evCn}`);
+  if(cn.length) rows.push(['中文对照', cn.map(x => `<div class="col">${esc(x)}</div>`).join('')]);
   if(card.pairs && card.pairs.length) rows.push(['同义替换', card.pairs.map(p =>
     `<div class="pair">${esc(p).replace(/→/g, '<span class="arrow">→</span>')}</div>`).join('')]);
   const s = [card.sig && '信号词：' + card.sig, card.trap && '干扰项：' + card.trap].filter(Boolean);
