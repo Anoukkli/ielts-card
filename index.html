@@ -148,6 +148,7 @@
   .quote{white-space:pre-wrap;}
   .pair{font-size:15px; line-height:1.7;} .pair .arrow{color:var(--accent); font-weight:700;}
   .col.next{color:var(--good);}
+  .miss{color:var(--bad); font-weight:700; text-decoration:underline;}
   /* 正面原文定位：完整原句，开卷定位用；关键答案词留在背面标 */
   .evfront{margin-top:14px; border-top:1px solid var(--line); padding-top:10px;}
   .evfront .k{font-size:11px; color:var(--dim); letter-spacing:.08em; margin-bottom:5px;}
@@ -439,7 +440,7 @@ function home(){
       </button>
     </div>
     <div class="foot">
-      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v39</span>
+      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v40</span>
       <a href="#" id="refresh">刷新</a>
     </div>${STORAGE_OK ? '' : `<div style="margin-top:12px;padding:12px 14px;border-radius:14px;
       background:#3a2a00;color:#ffcf6b;font-size:12px;line-height:1.7">
@@ -791,7 +792,7 @@ function errorSteps(card){
     `<div class="pair">${esc(p).replace(/→/g, '<span class="arrow">→</span>')}</div>`).join('')]);
   const s = [card.sig && '信号词：' + card.sig, card.trap && '干扰项：' + card.trap].filter(Boolean);
   if(s.length)  rows.push(['信号词 / 干扰项', s.map(x => `<div class="col">${esc(x)}</div>`).join('')]);
-  if(card.note) rows.push(['当时为什么错', L(card.note).map(x => `<div class="col">${esc(x)}</div>`).join('')]);
+  if(card.note) rows.push(['当时为什么错', L(card.note).map(x => `<div class="col">${markMiss(x)}</div>`).join('')]);
   if(card.next) rows.push(['下次动作', `<div class="col next">${esc(card.next)}</div>`]);
   return rows.map(([k, body], i) =>
     `<details class="step"${(legacy || i === 0) ? ' open' : ''} data-noflip><summary>${i + 1}. ${k}</summary><div class="stepbody">${body}</div></details>`
@@ -934,6 +935,11 @@ function finish(early){
 /* ---------------- utils ---------------- */
 function esc(s){ return String(s == null ? '' : s)
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+/* note 里的 **x** 标成红色，用来指出拼写漏掉的字母 */
+function markMiss(s){
+  return esc(s).replace(/\*\*(.+?)\*\*/g, '<b class="miss">$1</b>');
+}
 
 function bold(text, word){
   let html = esc(text);
