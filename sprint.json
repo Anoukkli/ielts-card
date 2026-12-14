@@ -1,0 +1,1067 @@
+{
+  "note": "来源：12月雅思写作.pdf 的 Task 2 十题，按校正后的题目整理。中文逻辑链来自分类思路语料，不新增观点。",
+  "time": "四天够走完一轮，不够把 10 篇都按 40 分钟完整计时再逐篇精批。建议每天 1.5–2 小时。",
+  "types": [
+    {
+      "id": "A",
+      "n": "双边讨论并给观点",
+      "short": "双边讨论",
+      "use": "第 3、4、8、10 题",
+      "formula": [
+        "改写争议 → 分别点出双方核心关切 → 给出自己的判断标准或倾向",
+        "主题句 → 为什么这个理由成立 → 机制或场景 → 限定它成立的范围",
+        "主题句 → 另一方的机制 → 与第一方比较 → 指出哪一边解释力更强或代价更小",
+        "承认双方合理处 → 回扣比较标准 → 给出有条件的结论"
+      ],
+      "frame": "While X can be justified in terms of A, the stronger argument concerns B, because it determines C.",
+      "warn": "不要只写 I will discuss both views and give my opinion。开头就要给判断标准。",
+      "qs": [
+        "t03",
+        "t04",
+        "t08",
+        "t10"
+      ]
+    },
+    {
+      "id": "B",
+      "n": "同意与否",
+      "short": "同意与否",
+      "use": "第 1、2、9 题",
+      "formula": [
+        "改写主张 → 指出其中合理的部分 → 指出过度推断的部分 → 给出限定立场",
+        "好处或责任是什么 → 为什么能实现 → 具体手段 → 回扣它为什么值得支持",
+        "原主张在哪个词上说过头 → 为什么现实中做不到或不该做 → 造成什么代价 → 说明怎样限定才合理",
+        "保留合理部分 → 删除绝对部分 → 给出最终条件"
+      ],
+      "frame": "I agree that X can achieve A, but I do not accept the further claim that it should B in all circumstances.",
+      "warn": "精准攻击题目里的 more / responsibility / only，不要泛泛说任何事都有两面。",
+      "qs": [
+        "t01",
+        "t02",
+        "t09"
+      ]
+    },
+    {
+      "id": "C",
+      "n": "两问式",
+      "short": "两问式",
+      "use": "第 5 题",
+      "formula": [
+        "改写现象 → 分别用一句话预告两个问题的答案",
+        "好处是什么 → 老年人原来遇到什么困难 → 技术怎样减少这个困难 → 最终改善什么",
+        "使用障碍是什么 → 谁能帮助 → 怎样帮助 → 为什么这些办法能降低障碍",
+        "概括主要好处 → 概括关键办法 → 说明技术被真正使用才有价值"
+      ],
+      "frame": "The main benefit is that older people can stay connected and handle routine tasks from home, but this depends on patient support and simpler design.",
+      "warn": "两个问题都要答。好处必须落到具体生活变化，办法要对应障碍。",
+      "qs": [
+        "t05"
+      ]
+    },
+    {
+      "id": "D",
+      "n": "积极或消极发展",
+      "short": "积极消极",
+      "use": "第 6 题",
+      "formula": [
+        "改写趋势 → 直接给总体判断 → 加上成立条件",
+        "带来哪些具体收益 → 为什么能节省成本或扩大机会 → 谁尤其受益 → 回扣积极判断",
+        "风险是什么 → 风险通过什么机制发生 → 为什么不能完全忽略 → 哪些措施能降低风险",
+        "比较收益与风险 → 回扣条件 → 重申总体判断"
+      ],
+      "frame": "Overall, this is a positive development, provided that the risks are reduced by clear rules and sensible habits.",
+      "warn": "题目要你判断，不要写 This essay will discuss whether it is positive or negative。",
+      "qs": [
+        "t06"
+      ]
+    },
+    {
+      "id": "E",
+      "n": "原因加解决",
+      "short": "原因解决",
+      "use": "第 7 题",
+      "formula": [
+        "改写问题 → 指出问题不是单一主体造成 → 预告原因与对应措施",
+        "行为或制度原因 → 为什么这种行为会导致浪费 → 另一个主体的原因 → 两条原因如何共同造成问题",
+        "针对原因一的措施 → 为什么有效 → 针对原因二的措施 → 谁负责执行",
+        "概括两类原因 → 强调对应措施需要协同 → 不新增措施"
+      ],
+      "frame": "This problem stems from decisions made at more than one stage, so the solutions must target those stages directly.",
+      "warn": "原因不是名词清单。解决段每一条都要能回指上一段的原因。",
+      "qs": [
+        "t07"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "id": "d1",
+      "n": "第 1 天",
+      "focus": "A 双边讨论 ×4",
+      "goal": "先写 t03 全篇，再用提纲过其余 3 题；Day 1 只碰 A 类",
+      "ids": [
+        "t03",
+        "t04",
+        "t08",
+        "t10"
+      ]
+    },
+    {
+      "id": "d2",
+      "n": "第 2 天",
+      "focus": "B 同意与否 ×3",
+      "goal": "盯住 more / responsibility / only，练部分同意",
+      "ids": [
+        "t01",
+        "t02",
+        "t09"
+      ]
+    },
+    {
+      "id": "d3",
+      "n": "第 3 天",
+      "focus": "C → D → E 各 1 题",
+      "goal": "三类按顺序做，做完一类再换下一类",
+      "ids": [
+        "t05",
+        "t06",
+        "t07"
+      ]
+    },
+    {
+      "id": "d4",
+      "n": "第 4 天",
+      "focus": "回炉 + 限时",
+      "goal": "只重写没过关的段落，再用 40 分钟限时一篇 A 或 B",
+      "ids": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "t01",
+      "no": 1,
+      "title": "是否应鼓励孩子多看电视",
+      "type": "B",
+      "prompt": "Some people think that children of all ages should be encouraged to watch more television. To what extent do you agree or disagree?",
+      "stance": "有选择、有时限、有引导地观看有价值，不同意任何年龄都应当多看。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "电视确实能提供教育内容",
+            "但题目把「能受益」推成「应该多看且不限年龄」",
+            "这个推断过度",
+            "部分同意"
+          ],
+          "ref": "Television can support children's learning, but this does not mean that more viewing is beneficial at every age.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "教育价值",
+          "chain": [
+            "精心挑选的节目把远方事件和科学现象带进家庭",
+            "图像和讲解把抽象内容变得直观",
+            "孩子更容易理解课堂或日常生活中接触不到的内容",
+            "因此电视可以补充而不是替代学校教育"
+          ],
+          "ref": "Well-chosen programmes can make abstract ideas easier to grasp by presenting them through images, stories and clear explanations.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "多看的代价",
+          "chain": [
+            "增加被动观看时间",
+            "阅读、运动和真实交流被挤掉",
+            "主动学习和社交练习减少",
+            "长期反而不利于发展"
+          ],
+          "ref": "Unlimited viewing crowds out reading, outdoor play and conversation, all of which require children to participate actively rather than simply watch.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "价值取决于内容、时长和引导",
+            "选择适合年龄的节目",
+            "限制屏幕时间",
+            "家长陪伴讨论内容"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "carefully selected programmes",
+          "zh": "精心挑选的节目"
+        },
+        {
+          "en": "make abstract ideas easier to grasp",
+          "zh": "让抽象概念更容易理解"
+        },
+        {
+          "en": "passive viewing",
+          "zh": "被动观看"
+        },
+        {
+          "en": "crowd out reading and outdoor play",
+          "zh": "挤掉阅读和户外活动，比 replace 更有力度"
+        },
+        {
+          "en": "set clear limits on screen time",
+          "zh": "明确限制屏幕时间"
+        },
+        {
+          "en": "watch with a parent and discuss the content",
+          "zh": "与家长观看并讨论内容"
+        }
+      ],
+      "memo": "The problem is not television itself but passive, unlimited viewing that crowds out more active forms of learning."
+    },
+    {
+      "id": "t02",
+      "no": 2,
+      "title": "儿童肥胖是否应由政府解决",
+      "type": "B",
+      "prompt": "Some people believe that childhood obesity should be tackled by governments. To what extent do you agree or disagree?",
+      "stance": "政府有责任改善食品和运动环境，但家庭与学校必须共同承担。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "儿童肥胖与饮食、运动和食品环境有关",
+            "政府能影响其中一部分",
+            "但不能控制每天的家庭选择",
+            "部分同意"
+          ],
+          "ref": "Governments can improve the environment in which children make food and exercise choices, but they cannot determine every decision made at home.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "为什么政府有责任",
+          "chain": [
+            "个人选择受周围环境影响",
+            "政府能限制儿童食品广告、规范标签、改善学校餐和运动设施",
+            "健康选择因此更容易、更便宜",
+            "政府不能把所有责任推给个人"
+          ],
+          "ref": "Governments can make healthy choices easier by regulating food marketing and ensuring that schools provide nutritious meals and adequate space for exercise.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "为什么政府不能独担",
+          "chain": [
+            "孩子每天吃什么、是否运动主要发生在家庭和学校",
+            "政府无法逐餐监督",
+            "若家庭维持不良习惯，公共政策效果会被削弱",
+            "家庭和学校必须落实日常行为"
+          ],
+          "ref": "Public policy cannot determine what a child eats at home or whether exercise becomes part of the family routine.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "政府负责创造健康环境",
+            "家庭和学校负责形成日常习惯",
+            "三方责任互补而非互相替代"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "create a healthier food environment",
+          "zh": "创造更健康的食品环境"
+        },
+        {
+          "en": "restrict the marketing of high-sugar foods to children",
+          "zh": "限制向儿童营销高糖食品"
+        },
+        {
+          "en": "make nutritious options more affordable",
+          "zh": "让有营养的选择更便宜"
+        },
+        {
+          "en": "provide nutritious school meals",
+          "zh": "提供有营养的学校餐"
+        },
+        {
+          "en": "establish healthy routines at home",
+          "zh": "在家建立健康日常习惯"
+        },
+        {
+          "en": "share responsibility for children's health",
+          "zh": "共同承担儿童健康责任"
+        }
+      ],
+      "memo": "Governments can reshape the choices available to families, but families and schools determine which of those choices become daily habits."
+    },
+    {
+      "id": "t03",
+      "no": 3,
+      "title": "学习历史是否仍与现实相关",
+      "type": "A",
+      "prompt": "Some people think that studying history is no longer relevant to modern life. Discuss both views and give your own opinion.",
+      "stance": "历史帮助理解现实和形成判断力，但不能取代技术与职业技能。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "历史不像职业技能那样直接产生工作回报",
+            "因而被质疑缺乏现实意义",
+            "但许多现实问题本身有历史根源",
+            "历史仍有价值，只是作用不同"
+          ],
+          "ref": "While practical subjects are valued for their direct employment benefits, history remains relevant because it explains how present-day problems arose.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "支持历史价值的一方",
+          "chain": [
+            "今天的制度、冲突和社会观念并非突然出现",
+            "历史揭示它们如何形成",
+            "学生更能理解现实问题的因果",
+            "也能从前人的错误中形成判断和身份认同"
+          ],
+          "ref": "By tracing the roots of present-day institutions and conflicts, history helps students interpret current events rather than merely react to them.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "质疑历史的一方",
+          "chain": [
+            "课程时间有限",
+            "科学、数字技术和职业技能直接影响升学与就业",
+            "如果历史课只是背诵年代，现实回报确实有限",
+            "这个质疑针对的是低效教法，而不是历史本身没有价值"
+          ],
+          "ref": "The criticism is strongest when history is reduced to memorising dates, because such lessons offer little practice in analysis or problem-solving.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "历史提供理解现实的背景",
+            "实用学科提供解决问题的能力",
+            "课程应让两者互补",
+            "改进教法而非取消历史"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "shed light on present-day problems",
+          "zh": "帮助理解当下问题"
+        },
+        {
+          "en": "trace the roots of institutions and conflicts",
+          "zh": "追溯制度和冲突的根源"
+        },
+        {
+          "en": "learn from previous mistakes",
+          "zh": "从以往错误中学习"
+        },
+        {
+          "en": "develop a sense of identity",
+          "zh": "形成身份认同"
+        },
+        {
+          "en": "reduce history to rote memorisation",
+          "zh": "把历史降格为死记硬背"
+        },
+        {
+          "en": "practical and technical skills",
+          "zh": "实用和技术技能"
+        }
+      ],
+      "memo": "History does not compete with practical education on the same terms, because its main value lies in judgement and context rather than immediate vocational return."
+    },
+    {
+      "id": "t04",
+      "no": 4,
+      "title": "科技减少还是助长犯罪",
+      "type": "A",
+      "prompt": "Does the use of technology reduce or increase crime? Discuss both views and give your opinion.",
+      "stance": "科技同时降低传统犯罪机会并创造网络犯罪机会，净效果取决于监管和执法。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "同一项技术既能帮助执法，也能被犯罪者利用",
+            "争论不能停留在技术好或坏",
+            "应比较它怎样改变犯罪机会和被发现的风险"
+          ],
+          "ref": "Technology can be used both to detect crime and to commit it, so the real question is how it changes the balance between opportunity and detection.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "科技减少犯罪",
+          "chain": [
+            "摄像头、数字支付和定位留下记录",
+            "犯罪者更容易被识别和追踪",
+            "被抓风险上升",
+            "部分潜在犯罪受到威慑，调查也更快"
+          ],
+          "ref": "Digital records make offenders easier to trace, which raises the expected cost of committing a crime and can deter potential offenders.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "科技助长犯罪",
+          "chain": [
+            "网络降低沟通成本并扩大接触范围",
+            "犯罪者可远程、匿名地接触大量受害者",
+            "网络诈骗和数据盗用更容易规模化",
+            "执法若跟不上，科技反而扩大犯罪机会"
+          ],
+          "ref": "Online platforms also allow offenders to commit fraud at a distance and reach large numbers of victims with relatively little effort.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "科技改变机会而不直接创造动机",
+            "结果取决于安全设计、监管和执法能力",
+            "应让执法和规则跟上技术变化"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "leave a digital trail",
+          "zh": "留下数字痕迹"
+        },
+        {
+          "en": "improve detection and investigation",
+          "zh": "提高侦破效率"
+        },
+        {
+          "en": "deter potential offenders",
+          "zh": "威慑潜在犯罪者"
+        },
+        {
+          "en": "commit fraud at a distance",
+          "zh": "远程实施诈骗"
+        },
+        {
+          "en": "exploit security weaknesses",
+          "zh": "利用安全漏洞"
+        },
+        {
+          "en": "keep pace with cybercrime",
+          "zh": "跟上网络犯罪的发展"
+        }
+      ],
+      "memo": "Technology changes the opportunities available to both criminals and investigators, so its overall effect depends on which side adapts more effectively."
+    },
+    {
+      "id": "t05",
+      "no": 5,
+      "title": "老年人使用手机与互联网的好处及推广办法",
+      "type": "C",
+      "prompt": "What are the benefits of older people using mobile phones and the internet? What can be done to encourage them to use these technologies?",
+      "stance": "主要好处是保持联系、获得服务和维持独立生活，推广要靠培训与适老设计。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "老年人使用最少",
+            "但他们可能从远程联系和在线服务中获益明显",
+            "需要同时说明好处和降低使用门槛"
+          ],
+          "ref": "Digital tools can help older people stay connected and independent, but these benefits depend on whether the technology is made easy enough to use.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "第一问，好处",
+          "chain": [
+            "与家人分居或行动不便会减少社会接触和办事机会",
+            "视频通话维持日常联系",
+            "在线银行和公共服务减少出门需求",
+            "老年人更独立，也更少孤立"
+          ],
+          "ref": "For older people with limited mobility, digital tools can turn tasks that once required a journey into activities that can be completed safely at home.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "第二问，推广办法",
+          "chain": [
+            "不使用往往源于不会操作、害怕出错和界面复杂",
+            "家人提供反复的一对一指导",
+            "社区课程提供练习和求助机会",
+            "大字体、少步骤和清晰提示降低操作难度",
+            "信心和使用习惯逐渐形成"
+          ],
+          "ref": "Patient instruction is most effective when it is paired with age-friendly design, because older users then face fewer opportunities to make mistakes.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "技术可用不等于老年人能用",
+            "联系和服务是主要收益",
+            "培训与简化设计是推广关键"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "maintain regular contact with relatives",
+          "zh": "与亲属保持日常联系"
+        },
+        {
+          "en": "reduce social isolation",
+          "zh": "减少社会孤立"
+        },
+        {
+          "en": "manage banking and public services from home",
+          "zh": "在家办理银行和公共服务"
+        },
+        {
+          "en": "age-friendly design",
+          "zh": "适老化设计"
+        },
+        {
+          "en": "patient one-to-one guidance",
+          "zh": "耐心的一对一指导"
+        },
+        {
+          "en": "build confidence through repeated practice",
+          "zh": "通过反复练习建立信心"
+        }
+      ],
+      "memo": "The digital divide among older people is not simply a lack of access to devices, but a lack of confidence and suitable support."
+    },
+    {
+      "id": "t06",
+      "no": 6,
+      "title": "把个人信息放上网是积极还是消极发展",
+      "type": "D",
+      "prompt": "Is putting personal information online a positive or negative development?",
+      "stance": "总体积极，因为便利和可及性明显，但前提是平台保护数据、用户谨慎分享。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "日常活动越来越依赖在线提交个人信息",
+            "这提高效率，也扩大泄露后果",
+            "总体积极，但不能忽略数据安全"
+          ],
+          "ref": "Putting personal information online brings clear gains in convenience, and these gains are likely to outweigh the risks where data is properly protected.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "积极面",
+          "chain": [
+            "在线办理消除时间和地点限制",
+            "银行、购物和社交更快完成",
+            "行动不便或居住地偏远的人尤其受益",
+            "效率和包容性提高"
+          ],
+          "ref": "Online services remove barriers of time and distance, allowing routine transactions to be completed more quickly and by people who might otherwise struggle to access them.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "风险及可控性",
+          "chain": [
+            "地址、电话和银行卡信息集中保存",
+            "数据泄露后可能被用于诈骗和身份盗用",
+            "用户可能遭受直接经济损失",
+            "平台减少不必要收集、加强安全保护，用户避免过度分享",
+            "风险可以降低但不能被完全消除"
+          ],
+          "ref": "A data breach can turn ordinary contact details into tools for fraud, which is why platforms should collect only the information they genuinely need.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "便利是真实且反复的",
+            "风险严重但可通过制度与习惯降低",
+            "有保护的数字化利大于弊"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "complete transactions remotely",
+          "zh": "远程完成交易"
+        },
+        {
+          "en": "remove barriers of time and distance",
+          "zh": "消除时间和地点障碍"
+        },
+        {
+          "en": "sensitive personal data",
+          "zh": "敏感个人数据"
+        },
+        {
+          "en": "a data breach",
+          "zh": "数据泄露"
+        },
+        {
+          "en": "identity theft and financial loss",
+          "zh": "身份盗用和经济损失"
+        },
+        {
+          "en": "collect only necessary information",
+          "zh": "只收集必要信息"
+        }
+      ],
+      "memo": "The convenience of online services is substantial, but it depends on whether companies treat personal data as something to protect rather than merely something to exploit."
+    },
+    {
+      "id": "t07",
+      "no": 7,
+      "title": "食物浪费的原因和解决办法",
+      "type": "E",
+      "prompt": "What are the causes of food waste, and what solutions can be suggested to reduce it?",
+      "stance": "供应端的外观和份量问题与家庭端的购买习惯共同造成浪费，解决办法必须逐一对应。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "食物在到达餐桌前和购买后都会被浪费",
+            "原因涉及商家和家庭",
+            "解决也需要两端同时改变"
+          ],
+          "ref": "Food waste is produced by decisions at both the supply and household level, so solutions need to address each stage rather than simply urge consumers to waste less.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "原因段",
+          "chain": [
+            "商家偏好外观整齐和充足供应",
+            "可食用但外观不佳的食物被淘汰，餐馆份量也可能过大",
+            "家庭又因促销和缺乏计划购买过多",
+            "食物在吃完前变质",
+            "浪费由此发生"
+          ],
+          "ref": "Waste occurs when shops prioritise appearance and abundance, while households buy more perishable food than they can realistically consume.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "解决段",
+          "chain": [
+            "商家接受外观不佳但可食用的产品，并提供较小份量",
+            "临期食品打折或捐赠",
+            "日期标签更清楚，减少误判",
+            "家庭按菜单和清单购买",
+            "每一项措施都对应一个浪费环节"
+          ],
+          "ref": "Retailers can reduce surplus through smaller portions and redistribution, while clearer labels and meal planning help households avoid discarding food that is still safe to eat.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "浪费不是单一群体造成",
+            "只呼吁消费者节约不够",
+            "商家制度和家庭习惯需要共同调整"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "edible but imperfect produce",
+          "zh": "可食用但外观不佳的农产品"
+        },
+        {
+          "en": "cosmetic standards",
+          "zh": "外观标准"
+        },
+        {
+          "en": "bulk buying and poor meal planning",
+          "zh": "大量购买和缺乏用餐计划"
+        },
+        {
+          "en": "perishable food",
+          "zh": "易腐食品"
+        },
+        {
+          "en": "redistribute surplus food",
+          "zh": "重新分配多余食物"
+        },
+        {
+          "en": "clearer date labels",
+          "zh": "更清楚的日期标签"
+        }
+      ],
+      "memo": "Food waste is not simply a failure of individual self-control, because the way food is packaged, priced and displayed also encourages overbuying."
+    },
+    {
+      "id": "t08",
+      "no": 8,
+      "title": "经济增长与环境保护",
+      "type": "A",
+      "prompt": "Some people think economic growth matters more than protecting the environment. Others believe environmental protection should take priority. Discuss both views and give your opinion.",
+      "stance": "经济增长是减贫的重要工具，不应停止，但必须摆脱高污染、高消耗的发展方式。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "增长能创造减贫所需资源",
+            "当前增长模式也可能破坏环境",
+            "真正争议不是要不要增长，而是怎样增长"
+          ],
+          "ref": "The real dispute is not whether economies should grow, but what kind of growth should be pursued, since growth can reduce poverty while damaging the environment.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "支持增长的一方",
+          "chain": [
+            "企业扩张和生产增加",
+            "就业与工资上升，政府税收增加",
+            "教育、医疗和基础设施获得更多资金",
+            "贫困人口的生活机会改善"
+          ],
+          "ref": "Economic expansion generates the employment and tax revenue needed to fund public services and provide households with a route out of poverty.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "支持环保限制的一方",
+          "chain": [
+            "依赖化石燃料和资源密集型生产",
+            "排放增加、自然资源被消耗",
+            "环境和健康成本转嫁给社会与未来世代",
+            "如果增长长期破坏生存基础，其收益会被抵消"
+          ],
+          "ref": "Growth based on depleting natural resources can undermine the very living conditions it is intended to improve.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "停止增长会削弱减贫能力",
+            "放任污染也会损害长期福祉",
+            "清洁技术、有效监管和合理价格信号",
+            "让增长与环境成本逐步分离"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "lift households out of poverty",
+          "zh": "帮助家庭脱贫"
+        },
+        {
+          "en": "generate employment and tax revenue",
+          "zh": "创造就业和税收"
+        },
+        {
+          "en": "resource-intensive production",
+          "zh": "资源密集型生产"
+        },
+        {
+          "en": "deplete natural resources",
+          "zh": "消耗自然资源"
+        },
+        {
+          "en": "undermine long-term living conditions",
+          "zh": "损害长期生活条件"
+        },
+        {
+          "en": "decouple growth from environmental damage",
+          "zh": "让增长与环境破坏脱钩"
+        }
+      ],
+      "memo": "The choice is not between prosperity and environmental protection, but between growth that preserves natural resources and growth that consumes them."
+    },
+    {
+      "id": "t09",
+      "no": 9,
+      "title": "是否应只吃本地食物",
+      "type": "B",
+      "prompt": "Some people believe that people should only eat food produced locally. To what extent do you agree or disagree?",
+      "stance": "本地食品有环保和经济价值，但 `only` 忽略价格、选择、季节和生产效率。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "长途运输确实带来排放",
+            "本地购买也能支持农民",
+            "但从「优先本地」推到「只吃本地」过于绝对",
+            "部分同意"
+          ],
+          "ref": "Buying local food can bring environmental and community benefits, but the claim that people should eat only local food goes beyond what those benefits justify.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "支持本地食品",
+          "chain": [
+            "缩短运输距离和供应链",
+            "部分运输排放减少",
+            "消费支出留在本地",
+            "农民和社区小企业获得更稳定收入"
+          ],
+          "ref": "Choosing locally produced food can shorten supply chains and keep more consumer spending within the community.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "反对绝对化",
+          "chain": [
+            "气候和季节限制本地生产",
+            "某些食品无法全年供应或生产成本更高",
+            "严格规定会减少选择并推高价格",
+            "低效本地生产也不一定总比高效外地生产更环保",
+            "`only` 不成立"
+          ],
+          "ref": "A strict local-only rule would ignore seasonal availability and could raise prices without guaranteeing a lower environmental footprint.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "适合本地生产时优先购买",
+            "不把所有进口食品都视为不合理",
+            "用平衡选择替代绝对规则"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "shorten supply chains",
+          "zh": "缩短供应链"
+        },
+        {
+          "en": "keep spending within the community",
+          "zh": "让消费支出留在社区"
+        },
+        {
+          "en": "seasonal availability",
+          "zh": "季节性供应"
+        },
+        {
+          "en": "drive up food prices",
+          "zh": "推高食品价格"
+        },
+        {
+          "en": "a lower environmental footprint",
+          "zh": "更低的环境足迹"
+        },
+        {
+          "en": "a strict local-only rule",
+          "zh": "严格的只买本地规定"
+        }
+      ],
+      "memo": "Local food is often a sensible preference, but turning that preference into an absolute rule confuses a useful option with a universal solution."
+    },
+    {
+      "id": "t10",
+      "no": 10,
+      "title": "犯罪源于环境还是天性",
+      "type": "A",
+      "prompt": "Some people believe crime is caused by social environment, while others think it is due to human nature. Discuss both views and give your opinion.",
+      "stance": "社会环境更能解释整体犯罪率和群体差异，个人特质能解释部分个体行为，两者不能互相取代。",
+      "paras": [
+        {
+          "n": 1,
+          "label": "开头",
+          "chain": [
+            "犯罪既涉及个人选择，也发生在具体社会条件中",
+            "环境论和天性论关注的层面不同",
+            "比较哪一种更能解释整体犯罪模式"
+          ],
+          "ref": "Social conditions explain why crime rates differ across places and periods, while personal traits help explain why individuals in the same setting behave differently.",
+          "check": "有没有给判断，而不只是复述题目"
+        },
+        {
+          "n": 2,
+          "label": "环境论",
+          "chain": [
+            "贫困、失业和教育不足限制合法机会",
+            "不良同伴和高犯罪环境增加接触与模仿机会",
+            "犯罪的相对吸引力和可得性上升",
+            "因而犯罪率会随社会条件变化"
+          ],
+          "ref": "Poverty does not force anyone to offend, but it can restrict legitimate opportunities and make illegal alternatives appear more attractive.",
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+        },
+        {
+          "n": 3,
+          "label": "天性论及其局限",
+          "chain": [
+            "冲动、缺乏同理心和自控力不足会增加某些人的犯罪风险",
+            "这能解释相似环境中个体行为不同",
+            "但无法单独解释不同社区或不同时期犯罪率的明显差异",
+            "解释范围较窄"
+          ],
+          "ref": "Personal traits may explain why two people in similar circumstances behave differently, but they cannot easily explain broad changes in crime rates across communities.",
+          "check": "有没有比较，而不是把另一方再说一遍"
+        },
+        {
+          "n": 4,
+          "label": "结论",
+          "chain": [
+            "社会政策应减少犯罪产生的条件和机会",
+            "司法制度仍要追究个人责任并促进改造",
+            "预防与惩戒结合"
+          ],
+          "ref": "",
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+        }
+      ],
+      "words": [
+        {
+          "en": "social circumstances",
+          "zh": "社会环境"
+        },
+        {
+          "en": "restrict legitimate opportunities",
+          "zh": "限制合法机会"
+        },
+        {
+          "en": "peer influence",
+          "zh": "同伴影响"
+        },
+        {
+          "en": "impulsive behaviour",
+          "zh": "冲动行为"
+        },
+        {
+          "en": "a lack of empathy or self-control",
+          "zh": "缺乏同理心或自控力"
+        },
+        {
+          "en": "address the root causes of crime",
+          "zh": "处理犯罪根源"
+        },
+        {
+          "en": "individual responsibility",
+          "zh": "个人责任"
+        },
+        {
+          "en": "stem from",
+          "zh": "源于"
+        },
+        {
+          "en": "be driven by",
+          "zh": "由什么推动"
+        },
+        {
+          "en": "be rooted in",
+          "zh": "根源在于"
+        },
+        {
+          "en": "result from",
+          "zh": "由什么造成"
+        },
+        {
+          "en": "enable sb to do",
+          "zh": "使某人能够"
+        },
+        {
+          "en": "make it easier to do",
+          "zh": "让什么更容易"
+        },
+        {
+          "en": "crowd out",
+          "zh": "挤掉"
+        },
+        {
+          "en": "expose sb to",
+          "zh": "使接触或面临"
+        },
+        {
+          "en": "raise the cost of doing",
+          "zh": "提高做某事的成本"
+        },
+        {
+          "en": "undermine",
+          "zh": "逐步削弱"
+        },
+        {
+          "en": "apply only where",
+          "zh": "只适用于什么情况"
+        },
+        {
+          "en": "be true in some cases, but",
+          "zh": "某些情况成立，但"
+        },
+        {
+          "en": "fail to account for",
+          "zh": "无法解释"
+        },
+        {
+          "en": "stop short of",
+          "zh": "不至于做到某一步"
+        },
+        {
+          "en": "address the root causes",
+          "zh": "处理根源"
+        },
+        {
+          "en": "curb",
+          "zh": "抑制"
+        },
+        {
+          "en": "offset",
+          "zh": "抵消"
+        },
+        {
+          "en": "strike a balance between A and B",
+          "zh": "在两者间平衡"
+        },
+        {
+          "en": "hinge on",
+          "zh": "取决于"
+        },
+        {
+          "en": "be preferable to",
+          "zh": "比什么更可取"
+        }
+      ],
+      "memo": "A serious crime policy must address both the conditions that make offending more likely and the responsibility of the individual who chooses to offend."
+    }
+  ]
+}
