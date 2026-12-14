@@ -1,0 +1,246 @@
+{
+  "note": "批改报告集中存放处。每篇按「结论 → 逻辑链重塑 → 修改表达 → 重复词替换 → 可背句」排列，最直接的放最前面。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗。",
+  "reports": [
+    {
+      "id": "t2-0716",
+      "date": "2026-12-14",
+      "no": "T2-0716",
+      "title": "全球问题下，国家间良好关系更重要",
+      "topic": "同意与否 · 国际关系",
+      "prompt": "As we face more and more problems affecting the whole planet, good relationships between different countries are becoming more important than ever before. To what extent do you agree or disagree?",
+      "wordcnt": "原文 230 词 · 低于 250 下限",
+      "verdict": [
+        "思路没问题：有条件同意，三层理由顺序对。卡住分数的是语言——拼写词形密集出错、主谓一致反复错、展开停在标签、结尾句没写完。",
+        "最短提分路径：先按下面四段链重写，再把 [[拼写和词形]] 清干净，把 [[should / important / countries]] 这批重复词换掉。"
+      ],
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 亮立场",
+          "steps": [
+            "旧问题各国能各管各的，现在的问题跨国扩散",
+            "气候、金融危机一国挡不住，合作价值上升",
+            "有条件同意：关系更重要，但要建在共同利益与规则上"
+          ],
+          "frame": "While earlier problems could be handled by individual states, today's challenges cross borders, so {{stable relations grounded in shared interests}} matter more than ever."
+        },
+        {
+          "n": 2,
+          "label": "第一层 · 全球问题",
+          "steps": [
+            "全球问题没有国界，一国减排会被别国增加抵消",
+            "所以要多边框架，把各自承诺变成协调行动",
+            "共享监测 + 共同出资让承诺可核验",
+            "跨境污染例子：交换信息就能让城市提前调整标准"
+          ],
+          "frame": "Climate change does not respect borders, and {{emissions cut in one country can be offset by rises elsewhere}}, so multilateral frameworks turn separate pledges into coordinated action."
+        },
+        {
+          "n": 3,
+          "label": "第二层 · 经贸文化",
+          "steps": [
+            "供应链靠可预期规则，人员往来靠沟通渠道",
+            "地缘稳定给市场投资信心，文化接触减少误解变敌意",
+            "关系不是口号，是增长和日常往来的实际条件"
+          ],
+          "frame": "Global supply chains depend on predictable rules, while {{geopolitical stability}} gives markets the confidence to invest and cultural contact reduces misunderstanding."
+        },
+        {
+          "n": 4,
+          "label": "让步+结论 · 说清程度",
+          "steps": [
+            "关系好不等于没竞争，各国仍要护本国利益",
+            "风险：无边界合作会让一方承担主要成本",
+            "只要责任分担、规则执行，合作能管理分歧而不是掩盖",
+            "回扣题目：价值取决于是否当成可运作的安排"
+          ],
+          "frame": "Admittedly, good relations do not mean the absence of competition; {{provided that responsibilities are shared}}, cooperation can manage differences rather than hide them."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "结构",
+          "old": "With [[constantly issues are emerging]] in [[in]] contemporary world",
+          "new": "With {{constant new issues emerging}} in {{the}} contemporary world",
+          "note": "with 后接名词短语，不是完整句子；in 重复且缺 the"
+        },
+        {
+          "p": 1,
+          "tag": "词形",
+          "old": "increasing [[consus]]",
+          "new": "a growing {{consensus}}",
+          "note": "拼写；growing 比 increasing 自然"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "it's vital to [[stay]] comprehensively stable international relations",
+          "new": "stable international relations {{matter more than ever}}",
+          "note": "stay 不带宾语；顺便把 vital 换掉，回扣题目 than ever"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "required every [[contries contributed]] their power",
+          "new": "requires every country {{to contribute}} its own strength",
+          "note": "require sb to do；every + 单数名词 + 单数动词"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "vast [[amount]] of severe problems [[enmerging in]] the earth",
+          "new": "a vast {{number}} of severe problems {{emerging on}} the earth",
+          "note": "problems 可数用 number；问题出现在地球上用 on"
+        },
+        {
+          "p": 2,
+          "tag": "词形",
+          "old": "[[globle]] warming ... foster the [[coorperations]] between countries",
+          "new": "{{global}} warming ... foster {{cooperation}} between countries",
+          "note": "拼写；cooperation 不可数，不加 s、不加 the"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "It's [[indespensable]] for every [[countries]] to engage in actions",
+          "new": "It is {{indispensable}} for every {{country}} to take action",
+          "note": "拼写；every + 单数；take action 比 engage in actions 自然"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "our [[planets]] would not be [[accerate to degredate]]",
+          "new": "our {{planet}} will not {{continue to deteriorate}}",
+          "note": "planet 单数；accerate / degredate 都不是词，换成确定存在的动词"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "an inevitable trend for [[whole world]]",
+          "new": "a worldwide trend that cannot be reversed",
+          "note": "for the whole world，但更简练的说法是 worldwide"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "the relationships [[of]] countries are vital to the global [[trades]] and cultural [[communications]]",
+          "new": "relations {{between}} states are central to global {{trade}} and cultural {{exchange}}",
+          "note": "relations between；trade 不可数；cultural exchange 是固定说法"
+        },
+        {
+          "p": 3,
+          "tag": "用词",
+          "old": "the [[geological politication]] is [[an]] significant factor ... [[it follows that]] nations should estabilish mutual [[beneficial cooperations]]",
+          "new": "{{geopolitical stability}} shapes competitive markets, so states have strong reason to build {{mutually beneficial cooperation}}",
+          "note": "geopolitics 才是「地缘政治」；a significant；mutually 副词；cooperation 不可数；删掉套壳 it follows that"
+        },
+        {
+          "p": 3,
+          "tag": "指代",
+          "old": "Positive [[relationship]] can fuel economic [[developments]] as well as the cultural interactions, [[which]] is more crucial",
+          "new": "Strong {{ties}} support economic {{growth}} and cultural exchange, {{both of which}} carry real value",
+          "note": "ties 换关系；development 不可数；both of which 让指代唯一"
+        },
+        {
+          "p": 4,
+          "tag": "语法+标点",
+          "old": "[[Beside]], good relations are [[not no cometition]],countries need to manage [[differents]]",
+          "new": "{{Admittedly}}, good relations do not mean {{the absence of competition}}; countries still need to manage {{their differences}}",
+          "note": "Beside→Admittedly 标让步；双重否定改掉；逗号粘连改分号；differences 加限定词"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "they should [[base on]] their own national [[benefits]]",
+          "new": "any cooperation should be {{based on}} their own national {{interests}}",
+          "note": "base 及物，用 be based on；国家利益说 interests 不说 benefits"
+        },
+        {
+          "p": 4,
+          "tag": "结构",
+          "old": "better [[countries relationships]] indeed [[establish than ever]],[[However,]]it must be proper cooperation with rules,[[managements]],and principles",
+          "new": "relations between countries {{matter more than ever}}, but cooperation must be guided by clear rules, {{effective management}} and shared principles",
+          "note": "缺系动词和比较结构；However 前要句号；management 不可数"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "需要 / should",
+          "bad": "should, need, require（每段重复）",
+          "good": [
+            "have every reason to",
+            "call for",
+            "depend on",
+            "make cooperation necessary",
+            "there is a strong case for"
+          ]
+        },
+        {
+          "cn": "重要的",
+          "bad": "important, vital, crucial",
+          "good": [
+            "matter more than ever",
+            "be central to",
+            "carry weight",
+            "be essential to",
+            "be of real concern"
+          ]
+        },
+        {
+          "cn": "利益",
+          "bad": "interests 一路重复",
+          "good": [
+            "shared interests",
+            "national interests",
+            "mutual gains",
+            "common ground",
+            "what is at stake"
+          ]
+        },
+        {
+          "cn": "国家",
+          "bad": "countries（反复）",
+          "good": [
+            "states",
+            "nations",
+            "governments",
+            "societies",
+            "the international community"
+          ]
+        },
+        {
+          "cn": "关系",
+          "bad": "relationships",
+          "good": [
+            "ties",
+            "engagement",
+            "cooperation",
+            "coordination",
+            "working relations"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "The scale of the problem makes cooperation unavoidable.",
+          "zh": "问题的规模让合作不可避免。"
+        },
+        {
+          "en": "There is a strong case for coordinated action.",
+          "zh": "有充分理由采取协调行动。"
+        },
+        {
+          "en": "What is at stake gives every state a reason to work together.",
+          "zh": "利害关系让每个国家都有理由合作。"
+        },
+        {
+          "en": "Good relations matter more than ever, but their value depends on whether states treat them as a working arrangement rather than a friendly phrase.",
+          "zh": "关系比以往更重要，但价值取决于各国是否把它当成可运作的安排，而不是一句友好的口号。"
+        }
+      ],
+      "rewrite": "In recent years, an increasing number of problems have cut across national borders, from climate change to financial instability. While many people regard closer relations between countries as the natural response, I would argue that such relations matter more than ever only when they are built on shared interests and clear rules.\n\nThe strongest argument for closer ties is that global problems cannot be contained by one state. Climate change, for example, does not respect borders, and emissions reduced in one country can be offset by rises elsewhere. Multilateral frameworks therefore give governments a way to turn separate promises into coordinated action. This is largely because shared monitoring and joint funding make each commitment easier to verify. A case in point is cross-border pollution, where information exchange alone can help cities adjust standards before damage spreads.\n\nCloser relations also support trade and cultural exchange, which are harder to sustain in a fragmented world. Global supply chains depend on predictable rules, and students, researchers and artists benefit when states keep channels of communication open. Geopolitical stability gives markets the confidence to invest, while cultural contact reduces the risk that misunderstanding turns into hostility. This demonstrates that good relations are not a decorative slogan but a practical condition for growth and everyday contact.\n\nAdmittedly, good relations do not mean the absence of competition, and each government must still protect national interests. The principal risk is that cooperation without clear boundaries can leave one side carrying most of the cost. Provided that responsibilities are shared and rules are enforced, however, cooperation can manage differences rather than hide them. In conclusion, relations between countries do matter more than ever, but their value depends on whether states treat them as a working arrangement rather than a friendly phrase.",
+      "origin": "With constantly issues  are emerging in in contemporary world,there will be increasing consus that different countries should maintain good relationships to keep peace in our human society.I firmly believe that it's vital to stay comprehensively stable international relations based on common  interests and rules.\n\nTo begin with, the common development of the whole planet required every contries contributed their power.There are vast amount of severe problems enmerging in the earth. For instance, globle warming,the most serious environmental issue,requires multilateral frameworks to foster the coorperations between countries.It's indespensable for every countries to engage in actions so that our planets would not be accerate to degredate .\n\nA further consideration is that globalization is an inevitable trend for whole world. Therfore, the relationships of countries are vital to the global trades and cultural communications.Since the geological politication is an significant factor for the competitive markets,it follows that nations should estabilish mutual beneficial cooperations to achieve win-win situation.  Positive relationship can fuel economic developments as well as the cultural interactions, which is more crucial for the fast-paced society.\n\nBeside, good relations are not no cometition,countries need to manage differents which means that they should base on their own national benefits.To conclude, better countries relationships indeed establish than ever,However,it must be proper cooperation with rules,managements,and principles,not just a friendly slogan"
+    }
+  ]
+}

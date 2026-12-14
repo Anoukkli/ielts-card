@@ -200,6 +200,7 @@
 <script src="ideas.js"></script>
 <script src="essay.js"></script>
 <script src="sprint.js"></script>
+<script src="report.js"></script>
 <script src="backup.js"></script>
 
 <script>
@@ -435,6 +436,8 @@ function home(){
         <span>写作 45 分钟</span><small>${window.WRITING ? window.WRITING.summaryText() : '语法 · 小作文 · 大作文 · 复盘'}</small>      </button>
       <button class="btn" id="startSprint">
         <span>考前冲刺 4 天</span><small>${window.SPRINT ? window.SPRINT.summaryText() : '五类题型 · 每段中文链 · 自己写英文'}</small>      </button>
+      <button class="btn" id="startReport">
+        <span>批改报告</span><small>${window.REPORT ? window.REPORT.summaryText() : '逻辑链 · 怎么改 · 换词'}</small>      </button>
       <button class="btn" id="startPat">
         <span>句型卡</span><small>${window.PATTERNS ? window.PATTERNS.summaryText() : '1 个句型 × 3 个主题'}</small>
       </button>
@@ -443,7 +446,7 @@ function home(){
       </button>
     </div>
     <div class="foot">
-      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v42</span>
+      <span>今日 ${doneToday()}/${CFG.quota} · 已学 ${seen}/${total} · v43</span>
       <a href="#" id="refresh">刷新</a>
     </div>${STORAGE_OK ? '' : `<div style="margin-top:12px;padding:12px 14px;border-radius:14px;
       background:#3a2a00;color:#ffcf6b;font-size:12px;line-height:1.7">
@@ -457,6 +460,7 @@ function home(){
     shuffle(DECK.errors).slice(0, 10).map(e => ({...e, __err:true})), 'error', true);
   $('startWrite').onclick = () => window.WRITING && window.WRITING.start();
   $('startSprint').onclick = () => window.SPRINT && window.SPRINT.start();
+  $('startReport').onclick = () => window.REPORT && window.REPORT.start();
   $('startPat').onclick = () => window.PATTERNS && window.PATTERNS.start();
   $('openSettings').onclick = settings;
   $('refresh').onclick = (e) => { e.preventDefault(); location.reload(); };
@@ -1063,6 +1067,7 @@ async function boot(){
     window.ESSAY.cloze(__c[0] || '', __c[1] || '');
   }
   if(location.hash.indexOf('#sprint') === 0 && window.SPRINT) window.SPRINT.start();
+  if(location.hash.indexOf('#report') === 0 && window.REPORT) window.REPORT.start();
   if('serviceWorker' in navigator){
     let __swReloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
