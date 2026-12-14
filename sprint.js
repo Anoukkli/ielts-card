@@ -115,6 +115,17 @@
       '.sp-chain{background:var(--card2);border-radius:12px;padding:9px 12px;margin-bottom:4px}',
       '.sp-step{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.75;margin:5px 0}',
       '.sp-step b{font-size:11px;color:var(--accent);min-width:12px;padding-top:3px;font-variant-numeric:tabular-nums}',
+      '.sp-lrow{border-top:1px dashed var(--line);padding:9px 0}',
+      '.sp-lrow:first-child{border-top:0;padding-top:2px}',
+      '.sp-lrow b{font-size:10.5px;color:var(--accent)}',
+      '.sp-len{font-size:13px;line-height:1.7;color:var(--fg);margin-top:3px}',
+      '.sp-lzh{font-size:11.5px;line-height:1.6;color:var(--dim);margin-top:2px}',
+      '.sp-trow{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:7px 0;border-top:1px dashed var(--line)}',
+      '.sp-trow b{font-size:10.5px;color:var(--accent);min-width:28px}',
+      '.sp-trow .sp-len{margin:0;flex:1 1 200px}',
+      '.sp-trow .sp-lzh{flex:1 1 100%;margin:0}',
+      '.sp-mini{margin:4px 0 0}',
+      '.sp-mini summary{font-size:10.5px}',
       '.sp-label{display:block;font-size:11px;color:var(--dim);margin:14px 0 2px}',
       '.sp-ta{min-height:118px}',
       '.sp-wc{font-size:11px;color:var(--dim);text-align:right;margin-top:5px}',
@@ -203,6 +214,31 @@
     });
   }
 
+  function linkBlock(t) {
+    var links = (t.links || []).map(function (l) {
+      return '<div class="sp-lrow"><b>第' + l.from + '段 → 第' + l.to + '段</b>' +
+        '<div class="sp-len">' + esc(l.en) + '</div>' +
+        '<div class="sp-lzh">' + esc(l.zh) + '</div></div>';
+    }).join('');
+    var tools = (t.tools || []).map(function (x) {
+      return '<div class="sp-trow"><b>' + esc(x.tag) + '</b>' +
+        '<div class="sp-len">' + esc(x.en) + '</div>' +
+        '<div class="sp-lzh">' + esc(x.zh) + '</div></div>';
+    }).join('');
+    return '<div class="e-label">段与段怎么接</div><div class="sp-links">' + links + '</div>' +
+      '<div class="e-label">段内功能句</div><div class="sp-tools">' + tools + '</div>';
+  }
+  function linkFor(t, pn) {
+    if (pn === 1) {
+      var first = (t.tools || [])[0];
+      return first ? '<div class="sp-len">' + esc(first.en) + '</div>' +
+        '<div class="sp-lzh">' + esc(first.zh) + '</div>' : '';
+    }
+    var l = (t.links || []).filter(function (v) { return v.to === pn; })[0];
+    return l ? '<div class="sp-len">' + esc(l.en) + '</div>' +
+      '<div class="sp-lzh">' + esc(l.zh) + '</div>' : '';
+  }
+
   function renderDay(id) {
     var day = DATA.days.filter(function (d) { return d.id === id; })[0] || DATA.days[0];
     if (day.id === 'd4') return renderWeak();
@@ -263,6 +299,7 @@
       '<details class="sp-fold"><summary>这类题的通用句式 · 写前可看</summary>' +
       '<div class="sp-refbox">' + esc(t.frame) + '</div>' +
       '<div class="sp-warn">' + esc(t.warn) + '</div></details></div>' +
+      '<div class="e-card">' + linkBlock(t) + '</div>' +
       '<button class="e-btn" id="sptypego">按顺序练这个题型</button>' +
       '<div class="e-label">这个题型的题</div>' + rows +
       '<button class="e-link" id="sptypeback">返回四天计划</button>';
@@ -289,12 +326,14 @@
     var paras = q.paras.map(function (p, i) {
       var idx = i + 1, isDone = !!done[i], wasSeen = !!seen[idx], val = ans[idx] || '';
       var canNext = isDone || (wasSeen && val.trim());
+      var mini = linkFor(t, idx);
       return '<section class="e-card sp-p' + (isDone ? ' done' : '') + '" id="sp-p-' + idx + '">' +
         '<div class="e-kicker">第' + idx + '段 · ' + esc(p.label) +
         (isDone ? ' <span class="sp-donebadge">已过关</span>' : '') + '</div>' +
         '<div class="sp-chain">' + p.chain.map(function (s, j) {
           return '<div class="sp-step"><b>' + (j + 1) + '</b><span>' + esc(s) + '</span></div>';
         }).join('') + '</div>' +
+        (mini ? '<details class="sp-fold sp-mini"><summary>本段可用的过渡句 · 可选</summary>' + mini + '</details>' : '') +
         '<label class="sp-label">这一段，你自己写英文</label>' +
         '<textarea class="e-ta sp-ta" data-p="' + idx + '" rows="5" spellcheck="false" ' +
         'placeholder="按上面的中文链写 4–5 句英文…">' + esc(val) + '</textarea>' +
@@ -320,7 +359,9 @@
       '<div class="e-kicker">题目要求 · ' + esc(t.n) + '</div>' +
       '<div class="e-en">' + esc(q.prompt) + '</div>' +
       '<div class="e-zh">中文立场 · ' + esc(q.stance) + '</div>' +
-      '</div>' + paras +
+      '</div>' +
+      '<details class="sp-fold"><summary>这类题的过渡句 · 写前可看</summary>' +
+      '<div class="e-card">' + linkBlock(t) + '</div></details>' + paras +
       '<div id="sp-end"></div>' +
       '<details class="sp-fold"><summary>写完后看 · 本题语料和可背句</summary>' +
       '<div class="sp-words">' + words + '</div>' +

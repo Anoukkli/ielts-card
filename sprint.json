@@ -20,6 +20,53 @@
         "t04",
         "t08",
         "t10"
+      ],
+      "links": [
+        {
+          "from": 1,
+          "to": 2,
+          "en": "The case for the first view is straightforward.",
+          "zh": "第一种看法有它站得住的理由。"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "en": "That argument holds only within a narrow range, however.",
+          "zh": "不过这个理由只在很窄的范围内成立。"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "en": "Comparing the two, one explanation covers more cases and carries fewer costs.",
+          "zh": "两边一比，有一种解释覆盖面更大，代价更小。"
+        }
+      ],
+      "tools": [
+        {
+          "tag": "起段",
+          "en": "Supporters of this view argue that …",
+          "zh": "支持这一方的人认为……"
+        },
+        {
+          "tag": "让步",
+          "en": "Admittedly, …",
+          "zh": "诚然，……"
+        },
+        {
+          "tag": "转折",
+          "en": "However, …",
+          "zh": "然而，……"
+        },
+        {
+          "tag": "权衡",
+          "en": "On balance, …",
+          "zh": "权衡下来，……"
+        },
+        {
+          "tag": "收束",
+          "en": "What matters most is …",
+          "zh": "最要紧的是……"
+        }
       ]
     },
     {
@@ -39,6 +86,53 @@
         "t01",
         "t02",
         "t09"
+      ],
+      "links": [
+        {
+          "from": 1,
+          "to": 2,
+          "en": "The reasonable part of the claim deserves attention first.",
+          "zh": "这个说法里合理的部分，先说清楚。"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "en": "The problem is that the claim goes one step too far.",
+          "zh": "问题在于这句话多走了一步。"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "en": "Once that limit is added, the original claim becomes defensible.",
+          "zh": "加上这个限定以后，原主张才站得住。"
+        }
+      ],
+      "tools": [
+        {
+          "tag": "起段",
+          "en": "I agree that …",
+          "zh": "我同意……"
+        },
+        {
+          "tag": "让步",
+          "en": "It is true that …",
+          "zh": "确实，……"
+        },
+        {
+          "tag": "转折",
+          "en": "This does not change the fact that …",
+          "zh": "但这改变不了一个事实，……"
+        },
+        {
+          "tag": "限定",
+          "en": "This applies only where …",
+          "zh": "这只适用于……的情况"
+        },
+        {
+          "tag": "结论",
+          "en": "In conclusion, …",
+          "zh": "总之，……"
+        }
       ]
     },
     {
@@ -56,6 +150,53 @@
       "warn": "两个问题都要答。好处必须落到具体生活变化，办法要对应障碍。",
       "qs": [
         "t05"
+      ],
+      "links": [
+        {
+          "from": 1,
+          "to": 2,
+          "en": "The first question is clearer.",
+          "zh": "第一个问题比较清楚。"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "en": "The second question is harder, because access alone does not guarantee use.",
+          "zh": "第二个问题更难，因为光有设备不等于真的会用。"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "en": "Taken together, the benefit depends on whether the support is in place.",
+          "zh": "合起来看，好处能不能实现，取决于支持到不到位。"
+        }
+      ],
+      "tools": [
+        {
+          "tag": "落地",
+          "en": "In practice, this means …",
+          "zh": "实际上，这意味着……"
+        },
+        {
+          "tag": "举例",
+          "en": "A typical case is …",
+          "zh": "典型的情况是……"
+        },
+        {
+          "tag": "变化",
+          "en": "Once …, …",
+          "zh": "一旦……，就会……"
+        },
+        {
+          "tag": "所以",
+          "en": "This matters because …",
+          "zh": "这一点重要，因为……"
+        },
+        {
+          "tag": "收束",
+          "en": "Overall, …",
+          "zh": "总体看，……"
+        }
       ]
     },
     {
@@ -73,6 +214,53 @@
       "warn": "题目要你判断，不要写 This essay will discuss whether it is positive or negative。",
       "qs": [
         "t06"
+      ],
+      "links": [
+        {
+          "from": 1,
+          "to": 2,
+          "en": "The gains are easy to see.",
+          "zh": "好处比较容易看到。"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "en": "The risks deserve equal space, because their effects last longer.",
+          "zh": "风险也要写够，因为它的影响更持久。"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "en": "Weighing the two, the benefits remain stronger where the risks can be controlled.",
+          "zh": "两边一称，只要风险可控，收益仍然更大。"
+        }
+      ],
+      "tools": [
+        {
+          "tag": "起段",
+          "en": "Overall, this is a positive development.",
+          "zh": "总体看，这是一个积极的发展。"
+        },
+        {
+          "tag": "让步",
+          "en": "Admittedly, …",
+          "zh": "诚然，……"
+        },
+        {
+          "tag": "条件",
+          "en": "…, provided that …",
+          "zh": "……，前提是……"
+        },
+        {
+          "tag": "转折",
+          "en": "However, …",
+          "zh": "然而，……"
+        },
+        {
+          "tag": "收束",
+          "en": "On balance, …",
+          "zh": "权衡下来，……"
+        }
       ]
     },
     {
@@ -90,6 +278,53 @@
       "warn": "原因不是名词清单。解决段每一条都要能回指上一段的原因。",
       "qs": [
         "t07"
+      ],
+      "links": [
+        {
+          "from": 1,
+          "to": 2,
+          "en": "The causes are spread across more than one stage.",
+          "zh": "原因不止出现在一个环节。"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "en": "Each cause needs a measure that reaches the same stage.",
+          "zh": "每一条原因，都要有落到同一环节的办法。"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "en": "These measures work best when the stages act together.",
+          "zh": "这些办法要几个环节一起动，才最有效。"
+        }
+      ],
+      "tools": [
+        {
+          "tag": "根因",
+          "en": "The root cause is …",
+          "zh": "根子在于……"
+        },
+        {
+          "tag": "链条",
+          "en": "…, which in turn …",
+          "zh": "……，接着又带来……"
+        },
+        {
+          "tag": "措施",
+          "en": "One practical fix is that …",
+          "zh": "一个可行的办法是……"
+        },
+        {
+          "tag": "落地",
+          "en": "Specifically, …",
+          "zh": "具体来说，……"
+        },
+        {
+          "tag": "结果",
+          "en": "In the long run, …",
+          "zh": "长期看，……"
+        }
       ]
     }
   ],
