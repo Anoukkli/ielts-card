@@ -159,6 +159,10 @@
     var h = esc(t);
     h = h.replace(/\*\*([^*]+)\*\*/g, '<b class="sp-hl">$1</b>');
     h = h.replace(/__([^_]+)__/g, '<span class="sp-u">$1</span>');
+    // 编辑时手动回车：单换行 <br>，空行留出段距
+    h = h.replace(/\r\n?/g, '\n');
+    h = h.replace(/\n{2,}/g, '<span class="sp-pbr"></span>');
+    h = h.replace(/\n/g, '<br>');
     return h;
   }
   function plain(t) {
@@ -342,7 +346,7 @@
         '<button class="sp-btn2" id="spCancel" type="button">取消</button>' +
         (edited ? '<button class="sp-btn2 danger" id="spReset" type="button">恢复原版</button>' : '') +
         '</div>' +
-        '<div class="sp-tip">**文字** = 重点表达（橙色加粗）；__文字__ = 模板句（下划线）。保存后只改这台设备上的示范。</div>' +
+        '<div class="sp-tip">**文字** = 重点表达（橙色加粗）；__文字__ = 模板句（下划线）；按回车换行，保存后会保留段落。只改这台设备上的示范。</div>' +
         '</div></div>';
     } else {
       var segs = segsData.map(function (s) {
@@ -515,7 +519,8 @@
       '.sp-seg{padding:10px 0;border-bottom:1px dashed var(--line)}',
       '.sp-seg:last-child{border-bottom:0}',
       '.sp-role{font-size:10.5px;letter-spacing:.06em;color:var(--accent);font-weight:700;margin-bottom:3px}',
-      '.sp-txt{font-size:15px;line-height:1.78;color:var(--fg)}',
+      '.sp-txt{font-size:15px;line-height:1.78;color:var(--fg);word-break:break-word}',
+      '.sp-pbr{display:block;height:9px}',
       '.sp-hl{color:#ffb454;font-weight:700}',
       '@media (prefers-color-scheme: light){.sp-hl{color:#b45309}}',
       '.sp-u{text-decoration:underline;text-decoration-color:var(--meh);text-decoration-thickness:1.5px;text-underline-offset:3px}',
