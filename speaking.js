@@ -6,7 +6,7 @@
   'use strict';
 
   var KEY = 'ielts.speak.v1';
-  var TOTAL = 164;
+  var TOTAL = 170;
   var DATA = null, ST = null;
   var CUR = null; // { part, group, k, card }
   var EDIT = null; // 正在编辑的示范草稿 [{ r, t }]
@@ -35,6 +35,7 @@
     try { ST = JSON.parse(localStorage.getItem(KEY) || 'null') || {}; } catch (e) { ST = {}; }
     if (!ST.mark) ST.mark = {};
     if (!ST.demo || typeof ST.demo !== 'object') ST.demo = {};
+    if (!ST.demoVer || typeof ST.demoVer !== 'object') ST.demoVer = {};
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) { toast('存不进去：检查浏览器存储设置'); }
@@ -43,15 +44,16 @@
   function markedCount() { return Object.keys(ST.mark).length; }
 
   /* ---------------- edited demo ---------------- */
-  function cardSegs(c) {
+  // 本机保存过的示范；若这张卡内容更新过（带 ver），旧的保存直接作废，显示新版
+  function localDemo(c) {
+    if (!c) return null;
     var e = ST && ST.demo && ST.demo[c.id];
-    if (e && e.length && typeof e[0].t === 'string') return e;
-    return c.segs || [];
+    if (!(e && e.length && typeof e[0].t === 'string')) return null;
+    if (c.ver && !(ST.demoVer && ST.demoVer[c.id] === c.ver)) return null;
+    return e;
   }
-  function hasEdit(id) {
-    var e = ST && ST.demo && ST.demo[id];
-    return !!(e && e.length);
-  }
+  function cardSegs(c) { return localDemo(c) || c.segs || []; }
+  function hasEdit(c) { return !!localDemo(c); }
   function fireInput(ta) {
     var ev;
     try { ev = new Event('input', { bubbles: true }); }
@@ -120,7 +122,12 @@
     var same = segs.length === orig.length && segs.every(function (x, i) {
       return x.r === orig[i].r && x.t.trim() === String(orig[i].t).trim();
     });
-    if (same) delete ST.demo[id]; else ST.demo[id] = segs;
+    if (same) {
+      delete ST.demo[id]; delete ST.demoVer[id];
+    } else {
+      ST.demo[id] = segs;
+      if (CUR.card.ver) ST.demoVer[id] = CUR.card.ver;
+    }
     save();
     EDIT = null; LAST_TA = null;
     renderCard(false);
@@ -130,6 +137,7 @@
     if (!CUR) return;
     if (window.confirm && !window.confirm('恢复成原来的示范？你改的内容会丢掉。')) return;
     delete ST.demo[CUR.card.id];
+    delete ST.demoVer[CUR.card.id];
     save();
     EDIT = null; LAST_TA = null;
     renderCard(false);
@@ -159,6 +167,10 @@
     var h = esc(t);
     h = h.replace(/\*\*([^*]+)\*\*/g, '<b class="sp-hl">$1</b>');
     h = h.replace(/__([^_]+)__/g, '<span class="sp-u">$1</span>');
+    // 编辑时手动回车：单换行 <br>，空行留出段距
+    h = h.replace(/\r\n?/g, '\n');
+    h = h.replace(/\n{2,}/g, '<span class="sp-pbr"></span>');
+    h = h.replace(/\n/g, '<br>');
     return h;
   }
   function plain(t) {
@@ -320,7 +332,7 @@
         (x.w ? '<div class="sp-cw">' + esc(x.w) + '</div>' : '') + '</div>';
     }).join('');
 
-    var edited = hasEdit(c.id);
+    var edited = hasEdit(c);
     var segsData = EDIT ? EDIT.segs : cardSegs(c);
     var demoHtml, navHtml = '';
 
@@ -342,7 +354,7 @@
         '<button class="sp-btn2" id="spCancel" type="button">取消</button>' +
         (edited ? '<button class="sp-btn2 danger" id="spReset" type="button">恢复原版</button>' : '') +
         '</div>' +
-        '<div class="sp-tip">**文字** = 重点表达（橙色加粗）；__文字__ = 模板句（下划线）。保存后只改这台设备上的示范。</div>' +
+        '<div class="sp-tip">**文字** = 重点表达（橙色加粗）；__文字__ = 模板句（下划线）；按回车换行，保存后会保留段落。只改这台设备上的示范。</div>' +
         '</div></div>';
     } else {
       var segs = segsData.map(function (s) {
@@ -463,7 +475,7 @@
   function summaryText() {
     load();
     var n = markedCount();
-    return '164 张 · 已背 ' + n;
+    return '170 张 · 已背 ' + n;
   }
 
   /* ---------------- css ---------------- */
@@ -515,7 +527,8 @@
       '.sp-seg{padding:10px 0;border-bottom:1px dashed var(--line)}',
       '.sp-seg:last-child{border-bottom:0}',
       '.sp-role{font-size:10.5px;letter-spacing:.06em;color:var(--accent);font-weight:700;margin-bottom:3px}',
-      '.sp-txt{font-size:15px;line-height:1.78;color:var(--fg)}',
+      '.sp-txt{font-size:15px;line-height:1.78;color:var(--fg);word-break:break-word}',
+      '.sp-pbr{display:block;height:9px}',
       '.sp-hl{color:#ffb454;font-weight:700}',
       '@media (prefers-color-scheme: light){.sp-hl{color:#b45309}}',
       '.sp-u{text-decoration:underline;text-decoration-color:var(--meh);text-decoration-thickness:1.5px;text-underline-offset:3px}',
