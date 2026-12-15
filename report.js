@@ -44,10 +44,10 @@
       DATA = await r.json();
       return true;
     } catch (e) {
-      appEl().innerHTML = top('批改报告', '') +
+      appEl().innerHTML = '<div class="rp-page">' + top('批改报告', '') +
         '<div class="e-done"><div class="e-big">📭</div><h2>批改报告没加载上</h2>' +
         '<p>确认 report.json 和本页在同一目录，然后刷新</p>' +
-        '<button class="e-btn" id="rpagain" style="margin-top:18px">重试</button></div>';
+        '<button class="e-btn" id="rpagain" style="margin-top:18px">重试</button></div></div>';
       bindBack(goHome);
       document.getElementById('rpagain').onclick = function () { DATA = null; start(); };
       return false;
@@ -108,7 +108,31 @@
       '.rp-jump b{font-size:11px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;min-width:20px;height:20px;' +
         'line-height:18px;text-align:center;flex:none;font-variant-numeric:tabular-nums}',
       '.rp-jump .rp-jt{font-size:13px;font-weight:600}',
-      '.rp-jump .rp-jd{font-size:11.5px;color:var(--dim);line-height:1.7;margin-top:3px}'
+      '.rp-jump .rp-jd{font-size:11.5px;color:var(--dim);line-height:1.7;margin-top:3px}',
+      /* 列表页自带样式，不依赖其他模块，避免退回浏览器默认按钮（黑方框） */
+      '.rp-list{display:flex;flex-direction:column;gap:10px}',
+      '.rp-row{display:flex;align-items:center;gap:12px;width:100%;margin:0;padding:14px 16px;' +
+        'appearance:none;-webkit-appearance:none;text-align:left;font-family:inherit;cursor:pointer;' +
+        'background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:16px;' +
+        'transition:border-color .15s ease,background .15s ease,transform .1s ease}',
+      '.rp-row:hover{border-color:var(--accent)}',
+      '.rp-row:active{transform:scale(.995)}',
+      '.rp-rowmain{flex:1;min-width:0}',
+      '.rp-k{font-size:10.5px;color:var(--dim);letter-spacing:.03em;line-height:1.5}',
+      '.rp-t{font-size:15px;font-weight:650;color:var(--fg);line-height:1.5;margin-top:4px}',
+      '.rp-m{font-size:11.5px;color:var(--dim);line-height:1.55;margin-top:4px}',
+      '.rp-arrow{flex:none;color:var(--dim);font-size:18px;line-height:1}',
+      /* 报告页自带基础排版，避免其他模块样式未生效时页面裸奔 */
+      '.rp-page .e-top{display:flex;align-items:center;gap:10px;padding:2px 0 12px}',
+      '.rp-page .e-back{background:none;border:0;color:var(--dim);font-size:26px;line-height:1;padding:0 6px 0 0;font-family:inherit;cursor:pointer}',
+      '.rp-page .e-title{font-size:16px;font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+      '.rp-page .e-count{font-size:12px;color:var(--dim)}',
+      '.rp-page .e-intro{font-size:12px;color:var(--dim);line-height:1.7;margin:2px 0 14px}',
+      '.rp-page .e-label{font-size:10.5px;letter-spacing:.06em;color:var(--dim);margin:16px 0 6px}',
+      '.rp-page .e-link{width:100%;margin-top:10px;background:none;border:1px solid var(--line);border-radius:12px;padding:11px;color:var(--dim);font-size:12px;font-family:inherit;cursor:pointer}',
+      '.rp-page .e-done{text-align:center;padding:20px 0 6px}',
+      '.rp-page .e-done .e-big{font-size:52px;line-height:1}',
+      '.rp-page .e-btn{width:100%;border:0;border-radius:16px;padding:15px 16px;font-size:15.5px;font-weight:600;background:var(--accent);color:#fff;font-family:inherit;margin-top:12px;cursor:pointer}'
     ].join('\n');
     var st = document.createElement('style');
     st.id = 'rp-style';
@@ -130,18 +154,22 @@
 
   function renderList() {
     var rows = DATA.reports.map(function (r) {
-      return '<button class="sp-qrow" data-r="' + esc(r.id) + '">' +
-        '<div class="e-kicker">' + esc(r.no) + ' · ' + esc(r.topic) + ' · ' + esc(r.date) + '</div>' +
-        '<div class="e-en">' + esc(r.title) + '</div>' +
-        '<div class="e-zh">' + esc(r.wordcnt) + '</div>' +
+      return '<button class="rp-row" data-r="' + esc(r.id) + '">' +
+        '<div class="rp-rowmain">' +
+        '<div class="rp-k">' + esc(r.no) + ' · ' + esc(r.topic) + ' · ' + esc(r.date) + '</div>' +
+        '<div class="rp-t">' + esc(r.title) + '</div>' +
+        '<div class="rp-m">' + esc(r.wordcnt) + '</div>' +
+        '</div>' +
+        '<span class="rp-arrow" aria-hidden="true">›</span>' +
         '</button>';
     }).join('');
-    appEl().innerHTML = top('批改报告', DATA.reports.length + ' 篇') +
+    appEl().innerHTML = '<div class="rp-page">' + top('批改报告', DATA.reports.length + ' 篇') +
       '<div class="rp-tip">每次作文批改都存这里。按顺序看：<b>结论 → 评分视角 → 逻辑链 → 怎么改 → 换词 → 可背句</b>。' +
       '评分视角告诉你哪一档卡住、先改哪个最划算；红色删除线是要丢掉的表达，绿色是改后写法。' +
       '范文和原文折在最下面，先自己改再展开。</div>' +
-      rows +
-      '<button class="e-link" id="rphome">返回首页</button>';
+      '<div class="rp-list">' + rows + '</div>' +
+      '<button class="e-link" id="rphome">返回首页</button>' +
+      '</div>';
     bindBack(goHome);
     document.getElementById('rphome').onclick = goHome;
     $$('[data-r]').forEach(function (b) {
@@ -213,7 +241,7 @@
         '<div class="rp-zh">' + esc(b.zh) + '</div></div>';
     }).join('');
 
-    appEl().innerHTML = top(r.title, r.no) +
+    appEl().innerHTML = '<div class="rp-page">' + top(r.title, r.no) +
       '<div class="e-intro">' + esc(r.prompt) + '</div>' +
       '<div class="e-count" style="margin-bottom:14px">' + esc(r.wordcnt) + '</div>' +
 
@@ -237,7 +265,8 @@
       '<details class="rp-fold"><summary>你的原文 · 对照用</summary>' +
       '<div class="rp-full">' + esc(r.origin) + '</div></details>' +
 
-      '<button class="e-link" id="rpdetailback" style="margin-top:14px">返回报告列表</button>';
+      '<button class="e-link" id="rpdetailback" style="margin-top:14px">返回报告列表</button>' +
+      '</div>';
 
     bindBack(renderList);
     document.getElementById('rpdetailback').onclick = renderList;
