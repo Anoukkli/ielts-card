@@ -32,6 +32,7 @@
     if (!ST.done) ST.done = {};
     if (!ST.ans) ST.ans = {};
     if (!ST.seen) ST.seen = {};
+    if (!ST.timer) ST.timer = {};
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) { toast('存不进去：检查存储设置'); }
@@ -101,6 +102,16 @@
     if (document.getElementById('sp-style')) return;
     var css = [
       '.sp-time{font-size:12px;line-height:1.75;color:var(--fg);background:var(--card2);border-radius:12px;padding:10px 12px;margin:0 0 12px}',
+      '.sp-timer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin:0 0 12px}',
+      '.sp-timer-l{display:flex;align-items:baseline;gap:9px}',
+      '.sp-timer-l .sp-tk{font-size:11px;color:var(--dim)}',
+      '.sp-timer-clock{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em;line-height:1;color:var(--fg)}',
+      '.sp-timer.warn .sp-timer-clock{color:var(--meh)}',
+      '.sp-timer.over .sp-timer-clock{color:var(--bad)}',
+      '.sp-timer-btns{display:flex;gap:7px;flex-wrap:wrap}',
+      '.sp-timer-btns button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 12px;font-size:11.5px;font-family:inherit}',
+      '.sp-timer-btns button:active{transform:scale(.97)}',
+      '.sp-timer-hint{flex:1 1 100%;font-size:11px;color:var(--dim);line-height:1.6}',
       '.sp-day{width:100%;text-align:left;font-family:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;margin-bottom:10px}',
       '.sp-day .e-en{font-size:14px;margin-top:0}',
       '.sp-day .e-kicker{margin-bottom:7px}',
@@ -188,6 +199,7 @@
     appEl().innerHTML = top('考前冲刺 · 4 天', done + '/' + total) +
       '<div class="sp-time">' + esc(DATA.time) + '</div>' +
       '<div class="e-intro">每段上面是中文逻辑链，下面你自己写英文。写完点对照，先看一句话骨架定方向，再看成段范文比差距，最后看下一题。' +
+      '进题就有 40 分钟倒计时，按真实时间走，练限时手感。' +
       '五类题型按 A → E 顺序推进，练透一类再换下一类；四天计划只是建议路线，没做完不会被锁住。</div>' +
       '<div class="e-stat"><b>' + done + '</b> / ' + total + ' 段已过关</div>' +
       '<button class="e-btn" id="spgo">' + (nextQ() ? '按顺序继续 · ' + noStr(qById(nextQ())) : '全部走完 · 去第 4 天回炉') + '</button>' +
@@ -328,7 +340,122 @@
       '<div class="sp-check">✓ ' + esc(p.check || '写完读一遍，看看有没有回扣题目') + '</div></div>';
   }
 
+  /* ---------------- 本篇 40 分钟倒计时 ---------------- */
+  var TIMER_DUR = 40 * 60;
+  var TIMER_IV = null, TIMER_ID = null;
+
+  function timerGet(id) {
+    var t = ST.timer[id];
+    if (!t || typeof t.dur !== 'number') {
+      t = ST.timer[id] = { dur: TIMER_DUR, left: TIMER_DUR, endAt: 0, running: false };
+    }
+    return t;
+  }
+  function timerLeft(id) {
+    var t = timerGet(id);
+    if (t.running && t.endAt) return Math.max(0, Math.round((t.endAt - Date.now()) / 1000));
+    return Math.max(0, t.left);
+  }
+  function fmtClock(sec) {
+    sec = Math.max(0, sec | 0);
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  function stopTicking() {
+    if (TIMER_IV) { clearInterval(TIMER_IV); TIMER_IV = null; }
+    TIMER_ID = null;
+  }
+  function paintTimer(id) {
+    var box = document.getElementById('sp-timer');
+    if (!box || box.getAttribute('data-q') !== id) return;
+    var t = timerGet(id), left = timerLeft(id), over = left <= 0;
+    var clock = document.getElementById('sp-clock');
+    if (clock) clock.textContent = fmtClock(left);
+    box.classList.toggle('warn', !over && left > 0 && left <= 300);
+    box.classList.toggle('over', over);
+    var btn = document.getElementById('sp-tstart');
+    if (btn) btn.textContent = t.running ? '暂停' : (over ? '重新计时' : (left < t.dur ? '继续' : '开始 40 分钟'));
+    var hint = document.getElementById('sp-thint');
+    if (hint) {
+      hint.textContent = over
+        ? '时间到，停笔。对照范文看差距，或点重新计时再写一遍'
+        : (t.running ? '计时中，离开页面也继续走，只有点暂停才停'
+          : (left < t.dur ? '已暂停，点继续接着走' : '点开始后按真实时间倒数，到点会提醒'));
+    }
+  }
+  function beep() {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      var ctx = new AC(), o = ctx.createOscillator(), g = ctx.createGain();
+      o.connect(g); g.connect(ctx.destination);
+      o.frequency.value = 880; g.gain.value = 0.05;
+      o.start(); o.stop(ctx.currentTime + 0.2);
+    } catch (e) {}
+  }
+  function timerTick(id) {
+    if (!document.getElementById('sp-timer')) { stopTicking(); return; }
+    var t = timerGet(id);
+    if (!t.running) return;
+    var left = Math.max(0, Math.round((t.endAt - Date.now()) / 1000));
+    if (left <= 0) {
+      t.running = false; t.left = 0; t.endAt = 0;
+      save(); stopTicking(); paintTimer(id);
+      beep(); toast('时间到，停笔');
+      return;
+    }
+    paintTimer(id);
+  }
+  function startTicking(id) {
+    stopTicking();
+    TIMER_ID = id;
+    TIMER_IV = setInterval(function () {
+      if (TIMER_ID !== id) { stopTicking(); return; }
+      timerTick(id);
+    }, 1000);
+  }
+  function timerBar(id) {
+    return '<div class="sp-timer" id="sp-timer" data-q="' + esc(id) + '">' +
+      '<div class="sp-timer-l"><span class="sp-tk">本篇倒计时</span>' +
+      '<span class="sp-timer-clock" id="sp-clock">40:00</span></div>' +
+      '<div class="sp-timer-btns">' +
+      '<button id="sp-tstart">开始 40 分钟</button>' +
+      '<button id="sp-treset">重置</button></div>' +
+      '<div class="sp-timer-hint" id="sp-thint"></div></div>';
+  }
+  function bindTimer(id) {
+    var t = timerGet(id);
+    if (t.running && t.endAt && t.endAt <= Date.now()) {
+      t.running = false; t.left = 0; t.endAt = 0; save();
+    }
+    var start = document.getElementById('sp-tstart');
+    var reset = document.getElementById('sp-treset');
+    if (start) start.onclick = function () {
+      var s = timerGet(id);
+      if (s.running) {
+        s.left = Math.max(0, Math.round((s.endAt - Date.now()) / 1000));
+        s.endAt = 0; s.running = false;
+        stopTicking(); save();
+      } else {
+        if (s.left <= 0) s.left = s.dur;
+        s.endAt = Date.now() + s.left * 1000;
+        s.running = true;
+        startTicking(id); save();
+      }
+      paintTimer(id);
+    };
+    if (reset) reset.onclick = function () {
+      var s = timerGet(id);
+      s.left = s.dur; s.endAt = 0; s.running = false;
+      stopTicking(); save(); paintTimer(id);
+      toast('计时已重置为 40 分钟');
+    };
+    paintTimer(id);
+    if (t.running) startTicking(id);
+  }
+
   function openQuestion(id, pn) {
+    stopTicking();
     var q = qById(id);
     if (!q) return;
     FOCUS = pn || 1;
@@ -379,6 +506,7 @@
       '<div class="e-en">' + esc(q.prompt) + '</div>' +
       '<div class="e-zh">中文立场 · ' + esc(q.stance) + '</div>' +
       '</div>' +
+      timerBar(id) +
       '<details class="sp-fold"><summary>这类题的过渡句 · 写前可看</summary>' +
       '<div class="e-card">' + linkBlock(t) + '</div></details>' + paras +
       '<div id="sp-end"></div>' + wholeHtml +
@@ -391,6 +519,7 @@
     document.getElementById('spqback').onclick = function () { renderType(q.type); };
     if (prev) document.getElementById('spqprev').onclick = function () { openQuestion(ord[oi - 1]); };
     if (next) document.getElementById('spqnext').onclick = function () { openQuestion(ord[oi + 1]); };
+    bindTimer(id);
 
     $$('.sp-ta').forEach(function (ta) {
       ta.addEventListener('input', function () {
