@@ -90,7 +90,19 @@
       '.rp-fold{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px}',
       '.rp-fold summary{font-size:12px;color:var(--dim);cursor:pointer}',
       '.rp-full{font-size:13px;line-height:1.85;white-space:pre-wrap;margin-top:10px}',
-      '.rp-tip{font-size:11.5px;color:var(--dim);line-height:1.75;background:var(--card2);border-radius:12px;padding:10px 12px;margin-bottom:14px}'
+      '.rp-tip{font-size:11.5px;color:var(--dim);line-height:1.75;background:var(--card2);border-radius:12px;padding:10px 12px;margin-bottom:14px}',
+      '.rp-score{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:9px}',
+      '.rp-score .rp-sh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}',
+      '.rp-score .rp-k{font-size:13px;font-weight:700;color:var(--accent)}',
+      '.rp-score .rp-n{font-size:12px;font-weight:600}',
+      '.rp-score .rp-band{font-size:10px;color:var(--meh);border:1px solid currentColor;border-radius:999px;padding:1px 7px}',
+      '.rp-score .rp-why{color:var(--bad);font-size:12px;line-height:1.75;margin-top:7px}',
+      '.rp-score .rp-up{color:var(--good);font-size:12px;line-height:1.75;margin-top:6px}',
+      '.rp-jump{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:9px;display:flex;gap:10px}',
+      '.rp-jump b{font-size:11px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;min-width:20px;height:20px;' +
+        'line-height:18px;text-align:center;flex:none;font-variant-numeric:tabular-nums}',
+      '.rp-jump .rp-jt{font-size:13px;font-weight:600}',
+      '.rp-jump .rp-jd{font-size:11.5px;color:var(--dim);line-height:1.7;margin-top:3px}'
     ].join('\n');
     var st = document.createElement('style');
     st.id = 'rp-style';
@@ -119,8 +131,9 @@
         '</button>';
     }).join('');
     appEl().innerHTML = top('批改报告', DATA.reports.length + ' 篇') +
-      '<div class="rp-tip">每次作文批改都存这里。按顺序看：<b>结论 → 逻辑链 → 怎么改 → 换词 → 可背句</b>。' +
-      '红色删除线是要丢掉的表达，绿色是改后写法。范文和原文折在最下面，先自己改再展开。</div>' +
+      '<div class="rp-tip">每次作文批改都存这里。按顺序看：<b>结论 → 评分视角 → 逻辑链 → 怎么改 → 换词 → 可背句</b>。' +
+      '评分视角告诉你哪一档卡住、先改哪个最划算；红色删除线是要丢掉的表达，绿色是改后写法。' +
+      '范文和原文折在最下面，先自己改再展开。</div>' +
       rows +
       '<button class="e-link" id="rphome">返回首页</button>';
     bindBack(goHome);
@@ -139,6 +152,26 @@
     var verdict = (r.verdict || []).map(function (v) {
       return '<p>' + mark(v) + '</p>';
     }).join('');
+
+    var scoreHtml = '';
+    if (r.score) {
+      var dims = (r.score.dims || []).map(function (d) {
+        return '<div class="rp-score">' +
+          '<div class="rp-sh"><span class="rp-k">' + esc(d.k) + '</span>' +
+          '<span class="rp-n">' + esc(d.n) + '</span><span class="rp-band">' + esc(d.band) + '</span></div>' +
+          '<div class="rp-why">卡 · ' + esc(d.why) + '</div>' +
+          '<div class="rp-up">升 · ' + esc(d.up) + '</div>' +
+          '</div>';
+      }).join('');
+      var jumps = (r.score.jump || []).map(function (j) {
+        return '<div class="rp-jump"><b>' + j.n + '</b><div>' +
+          '<div class="rp-jt">' + esc(j.t) + '</div>' +
+          '<div class="rp-jd">' + esc(j.d) + '</div></div></div>';
+      }).join('');
+      scoreHtml = '<div class="e-label">评分视角 · 先看哪一档卡住</div>' +
+        '<div class="rp-tip">' + esc(r.score.note) + '</div>' + dims +
+        '<div class="e-label">提分顺序 · 按性价比从高到低</div>' + jumps;
+    }
 
     var chain = (r.chain || []).map(function (c) {
       var steps = (c.steps || []).map(function (s, i) {
@@ -180,6 +213,8 @@
 
       '<div class="e-label">一句话结论 · 先抓这个</div>' +
       '<div class="rp-lead">' + verdict + '</div>' +
+
+      scoreHtml +
 
       '<div class="e-label">四段逻辑链 · 照这个重写</div>' + chain +
 

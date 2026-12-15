@@ -240,7 +240,62 @@
         }
       ],
       "rewrite": "In recent years, an increasing number of problems have cut across national borders, from climate change to financial instability. While many people regard closer relations between countries as the natural response, I would argue that such relations matter more than ever only when they are built on shared interests and clear rules.\n\nThe strongest argument for closer ties is that global problems cannot be contained by one state. Climate change, for example, does not respect borders, and emissions reduced in one country can be offset by rises elsewhere. Multilateral frameworks therefore give governments a way to turn separate promises into coordinated action. This is largely because shared monitoring and joint funding make each commitment easier to verify. A case in point is cross-border pollution, where information exchange alone can help cities adjust standards before damage spreads.\n\nCloser relations also support trade and cultural exchange, which are harder to sustain in a fragmented world. Global supply chains depend on predictable rules, and students, researchers and artists benefit when states keep channels of communication open. Geopolitical stability gives markets the confidence to invest, while cultural contact reduces the risk that misunderstanding turns into hostility. This demonstrates that good relations are not a decorative slogan but a practical condition for growth and everyday contact.\n\nAdmittedly, good relations do not mean the absence of competition, and each government must still protect national interests. The principal risk is that cooperation without clear boundaries can leave one side carrying most of the cost. Provided that responsibilities are shared and rules are enforced, however, cooperation can manage differences rather than hide them. In conclusion, relations between countries do matter more than ever, but their value depends on whether states treat them as a working arrangement rather than a friendly phrase.",
-      "origin": "With constantly issues  are emerging in in contemporary world,there will be increasing consus that different countries should maintain good relationships to keep peace in our human society.I firmly believe that it's vital to stay comprehensively stable international relations based on common  interests and rules.\n\nTo begin with, the common development of the whole planet required every contries contributed their power.There are vast amount of severe problems enmerging in the earth. For instance, globle warming,the most serious environmental issue,requires multilateral frameworks to foster the coorperations between countries.It's indespensable for every countries to engage in actions so that our planets would not be accerate to degredate .\n\nA further consideration is that globalization is an inevitable trend for whole world. Therfore, the relationships of countries are vital to the global trades and cultural communications.Since the geological politication is an significant factor for the competitive markets,it follows that nations should estabilish mutual beneficial cooperations to achieve win-win situation.  Positive relationship can fuel economic developments as well as the cultural interactions, which is more crucial for the fast-paced society.\n\nBeside, good relations are not no cometition,countries need to manage differents which means that they should base on their own national benefits.To conclude, better countries relationships indeed establish than ever,However,it must be proper cooperation with rules,managements,and principles,not just a friendly slogan"
+      "origin": "With constantly issues  are emerging in in contemporary world,there will be increasing consus that different countries should maintain good relationships to keep peace in our human society.I firmly believe that it's vital to stay comprehensively stable international relations based on common  interests and rules.\n\nTo begin with, the common development of the whole planet required every contries contributed their power.There are vast amount of severe problems enmerging in the earth. For instance, globle warming,the most serious environmental issue,requires multilateral frameworks to foster the coorperations between countries.It's indespensable for every countries to engage in actions so that our planets would not be accerate to degredate .\n\nA further consideration is that globalization is an inevitable trend for whole world. Therfore, the relationships of countries are vital to the global trades and cultural communications.Since the geological politication is an significant factor for the competitive markets,it follows that nations should estabilish mutual beneficial cooperations to achieve win-win situation.  Positive relationship can fuel economic developments as well as the cultural interactions, which is more crucial for the fast-paced society.\n\nBeside, good relations are not no cometition,countries need to manage differents which means that they should base on their own national benefits.To conclude, better countries relationships indeed establish than ever,However,it must be proper cooperation with rules,managements,and principles,not just a friendly slogan",
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，冲刺时别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "立场清楚、三条理由都扣题，但「为什么比以前更重要」只是断言；结论没写清同意到什么程度；230 词低于 250 下限",
+            "up": "每段补一条因果链：问题跨国 → 一国挡不住 → 必须合作。结论写明「整体同意，但只在责任分担、规则清楚时成立」"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6",
+            "why": "衔接词能认出，但 Beside 拼错、since…it follows that 是套壳因果、which 指代不清、让步和结论挤在同一段",
+            "up": "Beside → Admittedly 让让步一眼可辨；删掉 it follows that 用实义动词说因果；让步独立成段，另起一段写结论"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 5",
+            "why": "十余处拼写词形错（consus / contries / globle / coorperations…），还有 stay 带宾语、geological politication 生造词",
+            "up": "先把拼错的一批词一次扫干净；生造词换成确定存在的词（geopolitical stability），别赌阅卷老师猜"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5",
+            "why": "every + 复数反复错；require sb did、复杂句结构崩塌；句末缺标点，逗号粘连",
+            "up": "固定四套骨架：every + 单数、require sb to do、be based on、完整系表比较；句号别省"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "先清拼写词形",
+            "d": "consensus / countries / global / cooperation / indispensable / therefore / establish… 一次扫干净，LR 和 GRA 一起抬，最便宜"
+          },
+          {
+            "n": 2,
+            "t": "再修主谓一致",
+            "d": "every + 单数名词 + 单数动词，全文三处；require sb to do。GRA 立刻回血"
+          },
+          {
+            "n": 3,
+            "t": "每段补一条因果链",
+            "d": "按上面的四段链重写，让「更多展开」真的发生，TR 才上得去"
+          },
+          {
+            "n": 4,
+            "t": "让步独立成段 + 结论写清程度",
+            "d": "Admittedly 单独一段，To conclude 另起；写明整体同意但附条件，CC 和 TR 一起补"
+          }
+        ]
+      }
     }
   ]
 }
