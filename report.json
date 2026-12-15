@@ -2,6 +2,385 @@
   "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
+      "id": "history-relevance",
+      "date": "2026-12-15",
+      "no": "T2-03 · 历史与现实",
+      "title": "学习历史是否仍与现实相关",
+      "topic": "双边讨论 · 教育",
+      "prompt": "Some people think that studying history is no longer relevant to modern life. Discuss both views and give your own opinion.",
+      "wordcnt": "原文四段 · 245 词（开头 55 / 主体 72·74 / 结论 44）",
+      "verdict": [
+        "结构和逻辑链是稳的，双边都讨论了，立场也明确（历史给判断和背景，不能替代实用学科），结尾落在「改教法而不是取消历史」。真正拖分的是语言层：拼写和主谓一致成片错（[[genrate]]、[[studing]]、[[pratical]]、[[sterring]]、[[insperated]]；[[it reveal]]、[[it remain]]、[[history provide]]），搭配不成立（[[is lack of]]、[[working feedback]]、[[realistic rewards]]、[[directing a proper way]]、[[learn knowledge]]），第 1 段 While 从句用句号断开、没接主句，全文 245 词，略低于 250 下限。",
+        "最短提分路径：先清拼写和三单（[[genrate]]→{{generate}}，[[studing]]→{{studying}}，[[pratical]]→{{practical}}，[[sterring]]→{{steering}}，[[insperated]]→{{inseparable}}；[[it reveal]]→{{it reveals}}，[[it remain]]→{{it remains}}，[[history provide]]→{{history provides}}）。再把第 1 段改成 [[is lack of practical significance]]→{{lacks practical relevance}}，并让 While 从句接主句。第 3 段把 [[That argument holds only within a narrow range]] 改成 {{this criticism targets rote teaching, not the subject itself}}。结论 [[whereas]] 改 {{while}}，[[contents that can understand reality]] 改 {{content that helps us understand reality}}，并把结论补到 60 词以上、全篇过 250。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "四个段落都有任务，双边观点、立场和结论都在；但全文 245 词，低于 250 下限；结论段 44 词偏单薄；第 3 段对「质疑为什么不成立」只说到 a narrow range，没点破「针对教法不是学科」",
+            "up": "结论补到 60–70 词，明确回扣「历史给判断和背景，实用学科给技能，两者互补」；第 3 段反驳补一句 this criticism targets rote teaching, not the subject itself；全篇补 10–20 词过 250"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6",
+            "why": "四段结构清楚，衔接词在位（The primary justification / This is largely because / Admittedly / In conclusion）；但第 1 段 While 从句用句号断开、主句丢了；第 3 段 That argument 指代不清；第 4 段 whereas 表转折，但前后是互补；多处逗号、句号后没空格",
+            "up": "While 从句后接逗号和主句 I would argue that...；That argument 改成 this criticism，并补上 However 引出反驳；第 4 段 whereas 改成 while；全篇标点后补空格"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6",
+            "why": "有 spring up overnight、feed into a sense of identity、deeper insights 这类好搭配；但拼写错误成片（genrate / studing / pratical / sterring / insperated），搭配不成立（is lack of、working feedback、realistic rewards、directing a proper way、learn knowledge、promote the ability）",
+            "up": "清拼写；学 lack practical relevance / practical returns / real-world issues / gain a great deal of valuable knowledge / with proper guidance / develop the ability；重复的 practical subjects 用 technical and vocational subjects 换词"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5.5",
+            "why": "主谓一致漏 -s（it reveal、it remain、history provide）；there are limit time；toward to reflect from；a lot valuable；第 1 段 While 从句是残句；逗号拼接多处；冠词缺失（In contemporary world、in real world、history class）",
+            "up": "三单统一加 -s；there is limited time；steer sb to do / reflect on；a great deal of；While ..., I would argue that ... 合成完整句；可数名词前补 a/the，泛指复数不加 the"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "清拼写和三单",
+            "d": "genrate→generate；studing→studying；pratical→practical；sterring→steering；insperated→inseparable；it reveal→reveals；it remain→remains；history provide→provides。最便宜、最显眼，先改这个"
+          },
+          {
+            "n": 2,
+            "t": "修搭配硬伤",
+            "d": "is lack of→lacks；working feedback→direct practical returns；learn a lot valuable knowledge→gain a great deal of valuable knowledge；realistic rewards→practical returns；promote the ability→develop the ability"
+          },
+          {
+            "n": 3,
+            "t": "补第 1 段完整句",
+            "d": "While 从句后接逗号和主句 I would argue that...；is lack of practical significance→lacks practical relevance"
+          },
+          {
+            "n": 4,
+            "t": "重写第 3 段让步反驳",
+            "d": "That argument holds only within a narrow range→this criticism targets rote teaching, not the subject itself；by directing a proper way→with proper guidance"
+          },
+          {
+            "n": 5,
+            "t": "改结论连接并拉词数",
+            "d": "whereas→while；contents that can understand reality→content that helps us understand reality；结论扩到 60 词以上，全篇过 250"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 抛对立面 + 亮立场",
+          "steps": [
+            "历史不像职业技能那样直接产生工作回报",
+            "因而被质疑缺乏现实意义",
+            "但许多现实问题本身有历史根源",
+            "历史仍有价值，只是作用不同"
+          ],
+          "frame": "((While)) practical subjects are valued for their direct employment benefits, ((I would argue that)) history remains relevant because it {{explains how present-day problems arose}}."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 历史的价值在「追根」和「身份」",
+          "steps": [
+            "今天的制度、冲突和观念并非突然出现",
+            "历史揭示它们如何形成",
+            "学生更能理解现实问题的因果",
+            "也能从前人的错误中形成判断和身份认同"
+          ],
+          "frame": "((The primary justification for the value of history is that)) it {{reveals how today's institutions, conflicts and values were formed}}. ((This is largely because)) nothing we learn and apply today {{sprang up overnight}}."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 让步 + 反驳：质疑针对教法不是学科",
+          "steps": [
+            "课程时间有限",
+            "实用学科直接影响升学与就业",
+            "如果历史课只是背年代，现实回报确实有限",
+            "这个质疑针对的是低效教法，不是历史本身没有价值"
+          ],
+          "frame": "((Admittedly,)) class time is limited and practical subjects have a direct effect on study and job opportunities. ((However,)) this criticism {{targets a weak method rather than the subject itself}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 互补收口",
+          "steps": [
+            "历史提供理解现实的内容和背景",
+            "实用学科培养解决问题的能力",
+            "两者不可分割、应互相补充",
+            "改进教法而不是取消历史"
+          ],
+          "frame": "((In conclusion,)) history and practical subjects are {{inseparable}}; one provides context, the other provides skills, and the answer to a weak lesson is {{a better lesson, not the removal of the subject}}."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "whether learning history is lack of practical significance",
+          "new": "whether studying history lacks practical relevance",
+          "note": "lack 是动词，不用 is lack of；题目用 studying history；relevance 直接扣题目 relevant"
+        },
+        {
+          "p": 1,
+          "tag": "拼写",
+          "old": "genrate",
+          "new": "generate",
+          "note": "漏字母"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "working feedback",
+          "new": "direct practical returns",
+          "note": "working feedback 不成立，你想说「直接的工作回报」"
+        },
+        {
+          "p": 1,
+          "tag": "语法",
+          "old": "suspect it remain just purely theoretical",
+          "new": "suspect that it remains purely theoretical",
+          "note": "suspect 后接 that 从句；it 后用 remains；just 与 purely 语义重复"
+        },
+        {
+          "p": 1,
+          "tag": "句式",
+          "old": "While some maintain that ... theoretical.I would argue that",
+          "new": "While some maintain that ..., I would argue that ...",
+          "note": "While 从句要用逗号接主句；现在用句号断开，主句丢了，成了残句"
+        },
+        {
+          "p": 1,
+          "tag": "词形",
+          "old": "a vast amount of realistic issues",
+          "new": "a great number of real-world issues",
+          "note": "amount 修饰不可数名词；issues 可数用 number；realistic 是「逼真的」，这里要 real-world"
+        },
+        {
+          "p": 1,
+          "tag": "语法",
+          "old": "historical roots,which is indispensable to explain",
+          "new": "historical roots, which are indispensable for explaining",
+          "note": "先行词 roots 是复数，从句用 are；be indispensable for doing"
+        },
+        {
+          "p": 1,
+          "tag": "标点",
+          "old": "world,the ... debate.While ... theoretical.I",
+          "new": "world, the ... debate. While ... theoretical. I",
+          "note": "全篇逗号、句号后普遍缺空格，统一补上"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "that it reveal how",
+          "new": "that it reveals how",
+          "note": "主语 it，动词要加 -s"
+        },
+        {
+          "p": 2,
+          "tag": "词形",
+          "old": "today's institution ,conflicts and social value are formed",
+          "new": "today's institutions, conflicts and social values were formed",
+          "note": "可数名词用复数；逗号前不留空格；value 指多种观念用 values"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "everything that we learn,apply and benefit in present",
+          "new": "everything we learn, apply and benefit from today",
+          "note": "benefit 要接 from；in present 不是说法，用 today 或 at present"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "master the foundational logic,and better understand the factors and results in real world",
+          "new": "grasp the underlying logic and better understand the causes and consequences in the real world",
+          "note": "master 接技能或学科，逻辑用 grasp；factors 与 results 不是因果对；real world 前要 the"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "studing",
+          "new": "studying",
+          "note": "study 直接加 ing，y 保留"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "feeds into a sense of identity",
+          "new": "contributes to a sense of identity",
+          "note": "feeds into 偏口语、偏商业；contributes to 更稳"
+        },
+        {
+          "p": 3,
+          "tag": "拼写",
+          "old": "the pratical subjects",
+          "new": "practical subjects",
+          "note": "拼写；泛指用复数，不加 the"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "more vital to gain better study and job opportunities",
+          "new": "more important for gaining better education and job opportunities",
+          "note": "vital 做「对做某事重要」用 for doing；gain study 是中式，改 education"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "since there are limit time for courses",
+          "new": "since there is limited time for courses",
+          "note": "time 不可数，用 there is；limit 作形容词要加 -ed"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "If history class just teaches students to recite",
+          "new": "If a history class only teaches students to memorise",
+          "note": "单数可数名词前要 a；just 偏口语，用 only"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "sterring them toward to reflect from events,and gaining deeper insights",
+          "new": "steering them to reflect on events and gain deeper insights",
+          "note": "拼写 steering；steer sb to do；reflect on，不是 from；gain 与 to reflect 并列共用 to"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "the realistic rewards are definitely limited",
+          "new": "the practical returns are indeed limited",
+          "note": "realistic 是「逼真」，要 practical returns；definitely 太白，用 indeed"
+        },
+        {
+          "p": 3,
+          "tag": "逻辑",
+          "old": "That argument holds only within a narrow range",
+          "new": "this criticism targets rote teaching, not the subject itself",
+          "note": "That argument 指代不清；这句要说出「质疑的是教法，不是学科」"
+        },
+        {
+          "p": 3,
+          "tag": "中式",
+          "old": "by directing a proper way ,students can learn a lot valuable knowledge",
+          "new": "with proper guidance, students can gain a great deal of valuable knowledge",
+          "note": "direct a way 不成立；learn knowledge 搭配错；a lot of 才能接名词"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "insperated",
+          "new": "inseparable",
+          "note": "想写 inseparable（不可分割）；insperated 不是单词"
+        },
+        {
+          "p": 4,
+          "tag": "逻辑",
+          "old": "whereas history provide contents",
+          "new": "while history provides content",
+          "note": "whereas 表转折，这里前后是互补不是对立；provide 三单；content 不可数"
+        },
+        {
+          "p": 4,
+          "tag": "语法",
+          "old": "contents that can understand reality",
+          "new": "content that helps us understand reality",
+          "note": "内容不会理解现实，主语错位；改成 helps us understand"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "promote the ability to solve real problems",
+          "new": "develop the ability to solve real-world problems",
+          "note": "promote 不接 ability，用 develop；real-world problems"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "canceling history subjects,and this position keeps both forms of value",
+          "new": "removing history from the curriculum, and this position preserves the value of both",
+          "note": "cancel 不接 subject，用 remove ... from the curriculum；keeps both forms of value 不自然"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "实用学科",
+          "bad": "practical subjects（反复出现）",
+          "good": [
+            "technical and vocational subjects",
+            "practical courses",
+            "job-oriented subjects"
+          ]
+        },
+        {
+          "cn": "实际回报",
+          "bad": "working feedback / realistic rewards",
+          "good": [
+            "practical returns",
+            "direct practical benefits",
+            "tangible benefits"
+          ]
+        },
+        {
+          "cn": "重要",
+          "bad": "important / vital（重复）",
+          "good": [
+            "essential",
+            "crucial",
+            "indispensable"
+          ]
+        },
+        {
+          "cn": "知识",
+          "bad": "learn a lot valuable knowledge",
+          "good": [
+            "gain a great deal of valuable knowledge",
+            "acquire valuable knowledge",
+            "build a solid base of knowledge"
+          ]
+        },
+        {
+          "cn": "形成 / 根植",
+          "bad": "are formed / historical roots",
+          "good": [
+            "take shape",
+            "emerge",
+            "have their origins in",
+            "be rooted in"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "While practical subjects are valued for their direct employment benefits, history remains relevant because it explains how present-day problems arose.",
+          "zh": "实用学科因直接的就业回报受重视，但历史仍相关，因为它解释了当下问题如何产生。"
+        },
+        {
+          "en": "The primary justification for the value of history is that it reveals how today's institutions, conflicts and values were formed.",
+          "zh": "历史价值的主要理由，是它揭示今天的制度、冲突和价值观如何形成。"
+        },
+        {
+          "en": "This criticism targets rote teaching rather than the subject itself, since the same material can be taught through sources and comparison.",
+          "zh": "这个质疑针对的是死记硬背的教法，而不是历史本身，因为同样的内容可以通过史料和对比来教。"
+        },
+        {
+          "en": "History and practical subjects are inseparable. The former supplies context, the latter supplies skills, and the answer to a weak lesson is a better lesson rather than the removal of the subject.",
+          "zh": "历史与实用学科不可分割。前者提供背景，后者提供技能；对一门弱课的回答是把课上好，而不是取消这门学科。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "In the contemporary world, the question of whether studying history still has {{practical relevance}} has generated considerable debate. ((While)) some maintain that history cannot generate {{direct practical returns}} and suspect that it remains purely theoretical, ((I would argue that)) a great number of {{real-world issues}} have their {{historical roots}}, which are {{indispensable for explaining}} how present-day problems arose.\n\n((The primary justification for the value of history is that)) it {{reveals how today's institutions, conflicts and social values were formed}}. ((This is largely because)) everything we learn, apply and benefit from today did not {{spring up overnight}}. ((By studying history,)) students can {{grasp the underlying logic}} and better understand the {{causes and consequences}} in the real world. ((Moreover,)) studying past mistakes also {{contributes to a sense of identity}}, because it shows how a community reached its present state.\n\n((Admittedly,)) some people suspect that practical subjects are more important for gaining better education and job opportunities, since there is limited time for courses. If a history class only teaches students to {{memorise dates and events}} instead of steering them to {{reflect on events}} and {{gain deeper insights}} into modern-day challenges, the {{practical returns}} are indeed limited. ((However,)) this criticism targets {{rote teaching rather than the subject itself}}. ((With proper guidance,)) students can {{gain a great deal of valuable knowledge}} from history.\n\n((In conclusion,)) history and practical subjects are {{inseparable}}. History provides the content that {{helps us understand reality}}, ((while)) practical subjects {{develop the ability to solve real-world problems}}. It is therefore necessary to improve teaching methods {{rather than remove history from the curriculum}}, and this position {{preserves the value of both}}. The answer to a weak lesson is a better lesson, not the removal of the subject.",
+      "origin": "In contemporary world,the question of whether learning history is lack of practical significance has generated considerable debate.While some maintain that history can't genrate working feedback directly and suspect it remain just purely theoretical.I would argue that a vast amount of realistic issues have their historical roots,which is indispensable to explain how present-day problems arose.\n\nThe primary justification for the value of history is that it reveal how today's institution ,conflicts and social value are formed.This is largely because everything that we learn,apply and benefit in present doesn't spring up overnight.Through learning history,students are able to master the foundational logic,and better understand the factors and results in real world.Moreover,studing earlier mistakes also feeds into a sense of identity,because it shows how a community reached its present position.\n\nAdmittedly,some people suspect that the pratical subjects are more vital to gain better study and job opportunities,since there are limit time for courses.If history class just teaches students to recite some historical events instead of sterring them toward to reflect from events,and gaining deeper insights into modern-day challenges, the realistic rewards are definitely limited.That argument holds only within a narrow range,by directing a proper way ,students can learn a lot valuable knowledge from history.\n\nIn conclusion,both history and pratical subjects are insperated,whereas history provide contents that can understand reality and pratical subjects can promote the ability to solve real problems.It's necessary to improve the teaching methods instead of canceling history subjects,and this position keeps both forms of value."
+    },
+    {
       "id": "t2-0716",
       "date": "2026-12-14",
       "no": "T2-0716",
