@@ -136,9 +136,11 @@
 
 每篇按冲刺时最有用的顺序排：**一句话结论 → 评分视角 → 四段逻辑链 → 怎么改（逐处） → 重复词怎么换 → 可以直接背的句子 → 折叠的参考重构文和原文**。最直接的摆最前面，不堆长篇诊断。重点词上色：红色删除线是要丢掉的表达，绿色加粗是改后写法。
 
+参考重构文那一整篇里另有两套标记：**蓝色下划线 = 过渡衔接词（看句子怎么接），绿色 = 你原文没做到、可以学过来的表达**。`rewrite` 里用 `((…))` 标过渡词、`{{…}}` 标重点表达，`rewriteLegend` 是图例文字。
+
 **评分视角（学的帅付老师批改法）**：核心不是分数，是每个问题挂回 TR / CC / LR / GRA 哪一档、差什么到下一档、按性价比排提分顺序。四格诊断每格只有「卡 · …」和「升 · …」两行，后面接一张「提分顺序」清单（先清拼写词形 → 修主谓一致 → 补因果链 → 让步独立成段）。分数只作定位，别纠结零点几分。
 
-加新报告：在 `report.json` 的 `reports` 数组里加一个对象，字段照抄已有的那篇（id / date / no / title / topic / prompt / wordcnt / verdict[] / score{note,dims[{k,n,band,why,up}],jump[{n,t,d}]} / chain[] / fixes[] / replace[] / backup[] / rewrite / origin）。没有评分数据可省略 `score`，那一节就不显示。`fixes[].old` 里用 `[[…]]` 标要删的旧表达，`fixes[].new` 里用 `{{…}}` 标改后的重点。然后把 `sw.js` 的 `CACHE` 版本号 +1，手机才会拿到新数据。
+加新报告：在 `report.json` 的 `reports` 数组里加一个对象，字段照抄已有的那篇（id / date / no / title / topic / prompt / wordcnt / verdict[] / score{note,dims[{k,n,band,why,up}],jump[{n,t,d}]} / chain[] / fixes[] / replace[] / backup[] / rewrite / origin）。没有评分数据可省略 `score`，那一节就不显示。`fixes[].old` 里用 `[[…]]` 标要删的旧表达，`fixes[].new` 里用 `{{…}}` 标改后的重点。`rewrite` 里 `((…))` 标过渡词、`{{…}}` 标可学的表达。然后把 `sw.js` 的 `CACHE` 版本号 +1，手机才会拿到新数据。
 
 ### 二次填空 · 把成篇改成高分版（复盘里的第五步）
 

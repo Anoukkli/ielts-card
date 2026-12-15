@@ -15,11 +15,12 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
     });
   }
-  /* 先转义再上色：[[旧]] → 红删除线，{{新}} → 绿加粗 */
+  /* 先转义再上色：[[旧]] → 红删除线，{{新}} → 绿加粗，((过渡)) → 下划线 */
   function mark(s) {
     return esc(s)
       .replace(/\[\[(.+?)\]\]/g, '<span class="rp-old">$1</span>')
-      .replace(/\{\{(.+?)\}\}/g, '<span class="rp-new">$1</span>');
+      .replace(/\{\{(.+?)\}\}/g, '<span class="rp-new">$1</span>')
+      .replace(/\(\((.+?)\)\)/g, '<span class="rp-link">$1</span>');
   }
   function goHome() {
     if (window.__ieltsHome) window.__ieltsHome();
@@ -58,6 +59,11 @@
     var css = [
       '.rp-old{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}',
       '.rp-new{color:var(--good);font-weight:700}',
+      '.rp-link{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px;' +
+        'text-decoration-thickness:1.5px;color:var(--fg)}',
+      '.rp-legend{font-size:11px;color:var(--dim);line-height:1.7;background:var(--card2);' +
+        'border-radius:10px;padding:8px 10px;margin-top:9px}',
+      '.rp-legend .rp-link,.rp-legend .rp-new{font-weight:600}',
       '.rp-lead{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--meh);' +
         'border-radius:0 14px 14px 0;padding:13px 14px;margin-bottom:14px}',
       '.rp-lead .e-kicker{margin-bottom:8px}',
@@ -224,8 +230,9 @@
 
       '<div class="e-label">可以直接背的句子</div>' + backup +
 
-      '<details class="rp-fold"><summary>参考重构文 · 自己写完再展开</summary>' +
-      '<div class="rp-full">' + esc(r.rewrite) + '</div></details>' +
+      '<details class="rp-fold"><summary>参考重构文 · 下划线=过渡词，绿色=你没做到的表达</summary>' +
+      (r.rewriteLegend ? '<div class="rp-legend">' + mark(r.rewriteLegend) + '</div>' : '') +
+      '<div class="rp-full">' + mark(r.rewrite) + '</div></details>' +
 
       '<details class="rp-fold"><summary>你的原文 · 对照用</summary>' +
       '<div class="rp-full">' + esc(r.origin) + '</div></details>' +
