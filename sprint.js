@@ -130,6 +130,12 @@
       '.sp-ta{min-height:118px}',
       '.sp-wc{font-size:11px;color:var(--dim);text-align:right;margin-top:5px}',
       '.sp-refbox{background:var(--card2);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 12px;font-size:13.5px;line-height:1.8;margin-top:6px}',
+      '.sp-modelbox{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:13.5px;line-height:1.9;margin-top:6px}',
+      '.sp-modellabel{font-size:11px;color:var(--good);margin:11px 0 0;display:block}',
+      '.sp-whole{background:var(--card2);border-radius:12px;padding:12px 14px;margin-top:8px}',
+      '.sp-whole .sp-para{font-size:13.5px;line-height:1.9;padding:8px 0;border-bottom:1px dashed var(--line)}',
+      '.sp-whole .sp-para:last-child{border-bottom:0}',
+      '.sp-whole .sp-para b{font-size:11px;color:var(--accent);display:block;margin-bottom:3px}',
       '.sp-panel{margin-top:10px}',
       '.sp-check{font-size:12px;line-height:1.7;color:var(--good);margin-top:9px}',
       '.sp-warn{font-size:12px;line-height:1.75;color:var(--dim);background:var(--card2);border-radius:10px;padding:9px 11px;margin-top:8px}',
@@ -181,7 +187,7 @@
 
     appEl().innerHTML = top('考前冲刺 · 4 天', done + '/' + total) +
       '<div class="sp-time">' + esc(DATA.time) + '</div>' +
-      '<div class="e-intro">每段上面是中文逻辑链，下面你自己写英文。写完点对照参考骨架，再看下一题。' +
+      '<div class="e-intro">每段上面是中文逻辑链，下面你自己写英文。写完点对照，先看一句话骨架定方向，再看成段范文比差距，最后看下一题。' +
       '五类题型按 A → E 顺序推进，练透一类再换下一类；四天计划只是建议路线，没做完不会被锁住。</div>' +
       '<div class="e-stat"><b>' + done + '</b> / ' + total + ' 段已过关</div>' +
       '<button class="e-btn" id="spgo">' + (nextQ() ? '按顺序继续 · ' + noStr(qById(nextQ())) : '全部走完 · 去第 4 天回炉') + '</button>' +
@@ -312,9 +318,13 @@
   /* ---------------- 每题四段 ---------------- */
   function refPanel(q, p, pn, mine) {
     var ref = p.ref
-      ? '<div class="e-label">参考骨架 · 不是范文</div><div class="sp-refbox">' + esc(p.ref) + '</div>'
-      : '<div class="sp-warn">这一段没有固定参考句，按中文链自己收束。</div>';
-    return '<div class="sp-panel">' + ref +
+      ? '<div class="e-label">一句话骨架 · 定方向用</div><div class="sp-refbox">' + esc(p.ref) + '</div>'
+      : '';
+    var model = p.model
+      ? '<span class="sp-modellabel">成段范文 · 写完再对照，别照抄</span>' +
+        '<div class="sp-modelbox">' + esc(p.model) + '</div>'
+      : '<div class="sp-warn">这一段没有固定范文，按中文链自己收束。</div>';
+    return '<div class="sp-panel">' + ref + model +
       '<div class="sp-check">✓ ' + esc(p.check || '写完读一遍，看看有没有回扣题目') + '</div></div>';
   }
 
@@ -350,6 +360,15 @@
     var words = (q.words || []).map(function (w) {
       return '<div><b>' + esc(w.en) + '</b><span>' + esc(w.zh) + '</span></div>';
     }).join('');
+    var whole = q.paras.map(function (p, i) {
+      return p.model
+        ? '<div class="sp-para"><b>第' + (i + 1) + '段 · ' + esc(p.label) + '</b>' + esc(p.model) + '</div>'
+        : '';
+    }).join('');
+    var wholeHtml = whole
+      ? '<details class="sp-fold"><summary>本题整篇范文 · 四段连起来对照</summary>' +
+        '<div class="sp-whole">' + whole + '</div></details>'
+      : '';
     var ord = orderIds(), oi = ord.indexOf(id);
     var prev = oi > 0 ? '<button class="e-link" id="spqprev">上一题 ›</button>' : '';
     var next = oi < ord.length - 1 ? '<button class="e-link" id="spqnext">下一题 ›</button>' : '';
@@ -362,7 +381,7 @@
       '</div>' +
       '<details class="sp-fold"><summary>这类题的过渡句 · 写前可看</summary>' +
       '<div class="e-card">' + linkBlock(t) + '</div></details>' + paras +
-      '<div id="sp-end"></div>' +
+      '<div id="sp-end"></div>' + wholeHtml +
       '<details class="sp-fold"><summary>写完后看 · 本题语料和可背句</summary>' +
       '<div class="sp-words">' + words + '</div>' +
       '<div class="e-label">可背句</div><div class="sp-refbox">' + esc(q.memo || '') + '</div>' +

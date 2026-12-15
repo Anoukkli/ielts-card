@@ -390,7 +390,8 @@
             "部分同意"
           ],
           "ref": "Television can support children's learning, but this does not mean that more viewing is beneficial at every age.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Television can support children's learning, but this does not mean that more viewing is beneficial at every age. Carefully selected programmes bring distant events and scientific ideas into the home and give children access to things they would not meet in the classroom. The claim goes one step too far when it turns that possibility into a rule for all ages. I agree only in part."
         },
         {
           "n": 2,
@@ -402,7 +403,8 @@
             "因此电视可以补充而不是替代学校教育"
           ],
           "ref": "Well-chosen programmes can make abstract ideas easier to grasp by presenting them through images, stories and clear explanations.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Well-chosen programmes can make abstract ideas easier to grasp, because they present a subject through images, stories and clear explanations. A child who hears how a volcano forms may understand little from a paragraph, but a short film can show the process step by step. Such programmes open up events and phenomena that are far from daily life. Television in this sense adds to school education rather than taking its place."
         },
         {
           "n": 3,
@@ -414,7 +416,8 @@
             "长期反而不利于发展"
           ],
           "ref": "Unlimited viewing crowds out reading, outdoor play and conversation, all of which require children to participate actively rather than simply watch.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "The problem begins when viewing stops being selected and becomes unlimited. Passive viewing crowds out reading, outdoor play and conversation, and these activities ask a child to take part rather than simply watch. A child who spends the evening in front of a screen has less time to sound out a difficult word, negotiate a game with a neighbour, or settle a small disagreement with a brother. Over the long run the lost practice matters more than the extra information, because language and social skill grow through doing."
         },
         {
           "n": 4,
@@ -426,7 +429,8 @@
             "家长陪伴讨论内容"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "The value of television therefore depends on content, duration and guidance, not on the number of hours alone. Parents can choose programmes that suit the child's age, set clear limits on screen time, and watch with a child to discuss the content. Once those conditions are in place, a little viewing can support learning without pushing out more active development. That is why I would encourage some television, but not more at every age."
         }
       ],
       "words": [
@@ -475,7 +479,8 @@
             "部分同意"
           ],
           "ref": "Governments can improve the environment in which children make food and exercise choices, but they cannot determine every decision made at home.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Childhood obesity is linked to diet, exercise and the food environment around children, so it has more than one cause. Governments can improve that environment through rules on marketing, labelling and school meals, and this is a real responsibility. They cannot determine every decision made at home, however, because most meals and most free time are decided by families. I therefore agree only in part, since public policy can remove some obstacles but cannot replace daily choices."
         },
         {
           "n": 2,
@@ -487,7 +492,8 @@
             "政府不能把所有责任推给个人"
           ],
           "ref": "Governments can make healthy choices easier by regulating food marketing and ensuring that schools provide nutritious meals and adequate space for exercise.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "People rarely choose in a vacuum, and the food environment around a child shapes what seems normal and affordable. Governments can restrict the marketing of high-sugar foods to children, require clearer labels and make nutritious options more affordable. They can also provide nutritious school meals and adequate space for exercise, so that a healthy choice is available at school even when it is difficult at home. Once these changes are made, the easier option becomes the better one."
         },
         {
           "n": 3,
@@ -499,7 +505,8 @@
             "家庭和学校必须落实日常行为"
           ],
           "ref": "Public policy cannot determine what a child eats at home or whether exercise becomes part of the family routine.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Public policy cannot determine what a child eats at home or whether exercise becomes part of the family routine. Most meals are eaten at home, and no ministry can check what goes into them each evening. If a family keeps buying sugary drinks and treats outdoor play as optional, a nutrition campaign will change little. The effect of a good policy is weakened when daily habits stay the same, so families and schools must establish healthy routines for the rules to matter."
         },
         {
           "n": 4,
@@ -510,7 +517,8 @@
             "三方责任互补而非互相替代"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "The responsibilities are different and should be shared rather than swapped. Governments create a healthier food environment by regulating marketing, setting standards and funding school facilities. Families and schools then turn those conditions into daily habits that a child keeps. Neither side can do the other's work well, and responsibility for children's health is strongest when all three act at the same time. This is why the government's role is real but limited."
         }
       ],
       "words": [
@@ -559,7 +567,8 @@
             "历史仍有价值，只是作用不同"
           ],
           "ref": "While practical subjects are valued for their direct employment benefits, history remains relevant because it explains how present-day problems arose.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "While practical subjects are valued for their direct employment benefits, history is often asked whether it still has a place in modern life. The doubt is understandable, because a course in accounting or coding leads to a job more directly. Yet many present-day problems have historical roots, and a dispute that looks sudden is often decades old. History remains relevant, but its value lies in judgement and context rather than in immediate vocational return."
         },
         {
           "n": 2,
@@ -571,7 +580,8 @@
             "也能从前人的错误中形成判断和身份认同"
           ],
           "ref": "By tracing the roots of present-day institutions and conflicts, history helps students interpret current events rather than merely react to them.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "By tracing the roots of present-day institutions and conflicts, history helps students interpret current events rather than merely react to them. Today's borders, laws and public attitudes did not appear all at once, and knowing how they formed shows why a dispute persists. A student who understands that sequence can judge which claims have evidence and which are repeated slogans. Studying earlier mistakes also feeds into a sense of identity, because it shows how a community reached its present position."
         },
         {
           "n": 3,
@@ -583,7 +593,8 @@
             "这个质疑针对的是低效教法，而不是历史本身没有价值"
           ],
           "ref": "The criticism is strongest when history is reduced to memorising dates, because such lessons offer little practice in analysis or problem-solving.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "The criticism is strongest when history is reduced to memorising dates, because such lessons offer little practice in analysis or problem-solving. Class time is limited, and science, digital technology and practical skills have a direct effect on further study and employment. If a history lesson is only a list of years to repeat, its return is indeed small. The objection, however, targets a weak method rather than the subject itself, since the same material can be taught through sources and comparison."
         },
         {
           "n": 4,
@@ -595,7 +606,8 @@
             "改进教法而非取消历史"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "History and practical subjects are not competing for the same reward. One provides the background that makes the present understandable, while the other provides skills that can be used at once. A school timetable should let them complement each other, with technical training for work and historical study for judgement. The answer to a weak lesson is a better lesson, not the removal of the subject, and this position keeps both forms of value."
         }
       ],
       "words": [
@@ -643,7 +655,8 @@
             "应比较它怎样改变犯罪机会和被发现的风险"
           ],
           "ref": "Technology can be used both to detect crime and to commit it, so the real question is how it changes the balance between opportunity and detection.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Technology can be used both to detect crime and to commit it, so the real question is how it changes the balance between opportunity and detection. Calling technology good or bad settles nothing, because the same tool serves both sides. A camera may help identify a thief, while the same network may let an offender reach more victims. The two views should therefore be compared on what they actually change, not treated as a choice between progress and harm."
         },
         {
           "n": 2,
@@ -655,7 +668,8 @@
             "部分潜在犯罪受到威慑，调查也更快"
           ],
           "ref": "Digital records make offenders easier to trace, which raises the expected cost of committing a crime and can deter potential offenders.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Digital records make offenders easier to trace, which raises the expected cost of committing a crime and can deter potential offenders. Cameras, card payments and location data leave a digital trail that did not exist before, so an offender is more likely to be identified and followed. That risk alone discourages some people who might otherwise act. Investigations also become faster when there is a record to work from, and quicker detection strengthens the effect of the warning."
         },
         {
           "n": 3,
@@ -667,7 +681,8 @@
             "执法若跟不上，科技反而扩大犯罪机会"
           ],
           "ref": "Online platforms also allow offenders to commit fraud at a distance and reach large numbers of victims with relatively little effort.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Online platforms also allow offenders to commit fraud at a distance and reach large numbers of victims with relatively little effort. The internet lowers the cost of contact and removes the need to meet, so the same message can be sent to thousands of people at once. Fraud and the misuse of personal data become easier to repeat, and a small operation can affect many households. If the police cannot keep pace with cybercrime, the net effect is more opportunity rather than less."
         },
         {
           "n": 4,
@@ -678,7 +693,8 @@
             "应让执法和规则跟上技术变化"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "Technology changes the opportunities available to offenders, not their motives, so the outcome depends on design and enforcement. Secure defaults, clear rules and the ability to investigate online activity can close the gaps that fraud exploits. Where those measures are absent, the same tools expand the field for crime. The sensible response is to keep the benefits and make regulation and policing keep pace with technical change."
         }
       ],
       "words": [
@@ -726,7 +742,8 @@
             "需要同时说明好处和降低使用门槛"
           ],
           "ref": "Digital tools can help older people stay connected and independent, but these benefits depend on whether the technology is made easy enough to use.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Digital tools can help older people stay connected and independent, but these benefits depend on whether the technology is made easy enough to use. Older people are among the least likely groups to use mobile phones and the internet, yet the possible gain is clear. I will address both questions, because a benefit that cannot be reached is of little practical value."
         },
         {
           "n": 2,
@@ -738,7 +755,8 @@
             "老年人更独立，也更少孤立"
           ],
           "ref": "For older people with limited mobility, digital tools can turn tasks that once required a journey into activities that can be completed safely at home.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "For older people with limited mobility, digital tools can turn tasks that once required a journey into activities that can be completed safely at home. Many live apart from their children or find travel difficult, and both facts reduce everyday contact and the chance to deal with official business. Video calls maintain regular contact with relatives without a trip, while online banking and public services remove the need to go out. The result is more independence and less social isolation, which matters as much as convenience."
         },
         {
           "n": 3,
@@ -751,7 +769,8 @@
             "信心和使用习惯逐渐形成"
           ],
           "ref": "Patient instruction is most effective when it is paired with age-friendly design, because older users then face fewer opportunities to make mistakes.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Patient instruction is most effective when it is paired with age-friendly design, because older users then face fewer opportunities to make mistakes. Non-use often comes from uncertainty rather than from a lack of interest, and a complicated interface makes a first error feel expensive. Family members can offer patient one-to-one guidance, while community classes provide practice and somewhere to ask for help. Large text, fewer steps and clear prompts reduce the chance of error, and confidence builds through repeated practice."
         },
         {
           "n": 4,
@@ -762,7 +781,8 @@
             "培训与简化设计是推广关键"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "A technology that exists is not the same as a technology that people can use. The main rewards are regular contact with relatives and easier access to services from home, and both depend on removing practical barriers. Training and simpler design are therefore the key to wider use, since they turn a possible benefit into one that older people can actually reach. Without them, availability alone changes little."
         }
       ],
       "words": [
@@ -810,7 +830,8 @@
             "总体积极，但不能忽略数据安全"
           ],
           "ref": "Putting personal information online brings clear gains in convenience, and these gains are likely to outweigh the risks where data is properly protected.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Putting personal information online brings clear gains in convenience, and these gains are likely to outweigh the risks where data is properly protected. Banking, shopping and public services now assume that people will submit details online, and this saves time for most users. The same habit also increases what is lost when data escapes. Overall I see the development as positive, provided that safety keeps pace with convenience."
         },
         {
           "n": 2,
@@ -822,7 +843,8 @@
             "效率和包容性提高"
           ],
           "ref": "Online services remove barriers of time and distance, allowing routine transactions to be completed more quickly and by people who might otherwise struggle to access them.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Online services remove barriers of time and distance, allowing routine transactions to be completed more quickly and by people who might otherwise struggle to access them. People can complete transactions remotely rather than travel to an office during working hours, and banking, shopping and keeping in touch all become faster. The gain is greatest for those with limited mobility or those living far from a town, because the alternative may be a long journey. Efficiency and inclusion both improve when access no longer depends on location."
         },
         {
           "n": 3,
@@ -835,7 +857,8 @@
             "风险可以降低但不能被完全消除"
           ],
           "ref": "A data breach can turn ordinary contact details into tools for fraud, which is why platforms should collect only the information they genuinely need.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "A data breach can turn ordinary contact details into tools for fraud, which is why platforms should collect only the information they genuinely need. Addresses, phone numbers and card details are often stored together, so one failure can expose several kinds of sensitive personal data at once. The result may be identity theft and financial loss for the people concerned. Platforms can reduce the damage by collecting only necessary information and protecting what they keep, while users can avoid sharing more than a form requires."
         },
         {
           "n": 4,
@@ -846,7 +869,8 @@
             "有保护的数字化利大于弊"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "The convenience is real and returns to the same people every day, while the risk, though serious, can be reduced by rules and habits. Where platforms limit what they collect and users share with care, the balance stays positive. My conclusion is therefore conditional rather than absolute, because the gains are only larger when protection is in place."
         }
       ],
       "words": [
@@ -894,7 +918,8 @@
             "解决也需要两端同时改变"
           ],
           "ref": "Food waste is produced by decisions at both the supply and household level, so solutions need to address each stage rather than simply urge consumers to waste less.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Food waste is produced by decisions at both the supply and household level, so solutions need to address each stage rather than simply urge consumers to waste less. Food is lost before it reaches a shop and after it enters a kitchen, and the two kinds of loss have different causes. Shops and families each make choices that create surplus, so an answer aimed at only one group will leave half the problem untouched."
         },
         {
           "n": 2,
@@ -907,7 +932,8 @@
             "浪费由此发生"
           ],
           "ref": "Waste occurs when shops prioritise appearance and abundance, while households buy more perishable food than they can realistically consume.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Waste occurs when shops prioritise appearance and abundance, while households buy more perishable food than they can realistically consume. Cosmetic standards lead stores to reject edible but imperfect produce, and restaurants may serve portions larger than most people can finish. At home, bulk buying and poor meal planning encourage people to purchase more than a week requires. Because perishable food cannot wait, some of it spoils before anyone eats it."
         },
         {
           "n": 3,
@@ -920,7 +946,8 @@
             "每一项措施都对应一个浪费环节"
           ],
           "ref": "Retailers can reduce surplus through smaller portions and redistribution, while clearer labels and meal planning help households avoid discarding food that is still safe to eat.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Retailers can reduce surplus through smaller portions and redistribution, while clearer labels and meal planning help households avoid discarding food that is still safe to eat. A store can accept produce that looks imperfect, offer two portion sizes, and discount or donate food near its date. Clearer date labels reduce the confusion that makes people throw away food early. At home, buying from a menu and a list keeps purchases close to what will actually be cooked, and each measure answers a particular stage of the problem."
         },
         {
           "n": 4,
@@ -931,7 +958,8 @@
             "商家制度和家庭习惯需要共同调整"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "Food waste is not the fault of a single group, so an appeal to consumers alone is not enough. Retailers must adjust cosmetic standards and portion sizes, while households must change how they plan and store food. These changes work best together, because one side cannot compensate for the other. When both stages are addressed, the same habits produce far less waste without asking anyone to eat less than they need."
         }
       ],
       "words": [
@@ -979,7 +1007,8 @@
             "真正争议不是要不要增长，而是怎样增长"
           ],
           "ref": "The real dispute is not whether economies should grow, but what kind of growth should be pursued, since growth can reduce poverty while damaging the environment.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "The real dispute is not whether economies should grow, but what kind of growth should be pursued, since growth can reduce poverty while damaging the environment. An expanding economy creates the jobs and tax revenue that fund schools, clinics and infrastructure, and poor households gain most from that. At the same time, the common model of production consumes resources and raises emissions. The arguments should therefore be read as a disagreement about method, not about the goal itself."
         },
         {
           "n": 2,
@@ -991,7 +1020,8 @@
             "贫困人口的生活机会改善"
           ],
           "ref": "Economic expansion generates the employment and tax revenue needed to fund public services and provide households with a route out of poverty.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Economic expansion generates the employment and tax revenue needed to fund public services and provide households with a route out of poverty. When firms grow, they hire more workers and pay higher wages, and the government collects more tax from both. That revenue pays for schools, healthcare and infrastructure, which are the main route by which growing economies lift households out of poverty. For a low-income family, a steady job changes the opportunities available to the next generation as much as the present one."
         },
         {
           "n": 3,
@@ -1003,7 +1033,8 @@
             "如果增长长期破坏生存基础，其收益会被抵消"
           ],
           "ref": "Growth based on depleting natural resources can undermine the very living conditions it is intended to improve.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Growth based on depleting natural resources can undermine the very living conditions it is intended to improve. Economies that rely on fossil fuels and resource-intensive production add emissions and use up resources faster than they can recover. The cost is often paid by other people, through dirtier air and higher healthcare spending, and by later generations. If that damage continues over the long run, the income gained today is offset by worse living conditions tomorrow, and the original gain becomes small."
         },
         {
           "n": 4,
@@ -1015,7 +1046,8 @@
             "让增长与环境成本逐步分离"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "Stopping growth would weaken the ability to reduce poverty, while allowing pollution without limits would damage long-term welfare. The practical answer is to decouple growth from environmental damage through cleaner technology, effective regulation and prices that reflect real costs. Businesses then have a reason to change how they produce rather than simply produce less. In this way, growth can continue where it improves lives while its environmental cost steadily falls."
         }
       ],
       "words": [
@@ -1064,7 +1096,8 @@
             "部分同意"
           ],
           "ref": "Buying local food can bring environmental and community benefits, but the claim that people should eat only local food goes beyond what those benefits justify.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Buying local food can bring environmental and community benefits, but the claim that people should eat only local food goes beyond what those benefits justify. Long supply chains do add emissions, and money spent nearby supports farmers and small shops. These are good reasons to prefer local produce when it is available. The word only, however, turns a reasonable preference into a rule that ignores seasons, prices and basic choice, so I agree only in part."
         },
         {
           "n": 2,
@@ -1076,7 +1109,8 @@
             "农民和社区小企业获得更稳定收入"
           ],
           "ref": "Choosing locally produced food can shorten supply chains and keep more consumer spending within the community.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Choosing locally produced food can shorten supply chains and keep more consumer spending within the community. A shorter route from farm to shop reduces part of the transport emission, and the money paid at a local market is more likely to stay nearby. Farmers and small businesses then have a steadier income, which supports the community that buys from them. These are real benefits, but they justify a preference for local food rather than a ban on everything produced elsewhere."
         },
         {
           "n": 3,
@@ -1089,7 +1123,8 @@
             "`only` 不成立"
           ],
           "ref": "A strict local-only rule would ignore seasonal availability and could raise prices without guaranteeing a lower environmental footprint.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "A strict local-only rule would ignore seasonal availability and could raise prices without guaranteeing a lower environmental footprint. Climate and season decide what can be grown in a region, so some foods are simply unavailable for part of the year, and others cost more to produce locally. A rule that admits no exception would narrow choice and drive up food prices for ordinary households. Nor is local production always cleaner, since an inefficient local farm may use more resources than an efficient producer farther away."
         },
         {
           "n": 4,
@@ -1100,7 +1135,8 @@
             "用平衡选择替代绝对规则"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "The balanced position is to buy local food when it suits the season and the price, not to treat all imported food as unreasonable. A preference can encourage local farmers without removing foods that cannot be grown nearby. Replacing an absolute rule with a sensible choice keeps the environmental benefit and the community benefit while protecting affordability and variety."
         }
       ],
       "words": [
@@ -1148,7 +1184,8 @@
             "比较哪一种更能解释整体犯罪模式"
           ],
           "ref": "Social conditions explain why crime rates differ across places and periods, while personal traits help explain why individuals in the same setting behave differently.",
-          "check": "有没有给判断，而不只是复述题目"
+          "check": "有没有给判断，而不只是复述题目",
+          "model": "Social conditions explain why crime rates differ across places and periods, while personal traits help explain why individuals in the same setting behave differently. Every offence involves a person who made a choice, so nature cannot be dismissed. Yet the two claims are not answering the same question, because one looks at individual behaviour and the other at overall patterns. Comparing which account explains more of the pattern is the useful way to judge them."
         },
         {
           "n": 2,
@@ -1160,7 +1197,8 @@
             "因而犯罪率会随社会条件变化"
           ],
           "ref": "Poverty does not force anyone to offend, but it can restrict legitimate opportunities and make illegal alternatives appear more attractive.",
-          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息"
+          "check": "有没有写机制，而不是只贴标签；场景有没有新增信息",
+          "model": "Poverty does not force anyone to offend, but it can restrict legitimate opportunities and make illegal alternatives appear more attractive. When unemployment is high and schooling is weak, a young person has fewer realistic routes to income, and crime becomes more available. Peer influence adds to this, because a neighbourhood where offending is common makes it easier to meet and copy. Because these social circumstances differ between places and change over time, crime rates change with them in a way that fixed traits cannot explain."
         },
         {
           "n": 3,
@@ -1172,7 +1210,8 @@
             "解释范围较窄"
           ],
           "ref": "Personal traits may explain why two people in similar circumstances behave differently, but they cannot easily explain broad changes in crime rates across communities.",
-          "check": "有没有比较，而不是把另一方再说一遍"
+          "check": "有没有比较，而不是把另一方再说一遍",
+          "model": "Personal traits may explain why two people in similar circumstances behave differently, but they cannot easily explain broad changes in crime rates across communities. Impulsive behaviour and a lack of empathy or self-control can raise the risk that a particular person offends, and this helps in judging individual cases. What the account cannot do is explain why a whole neighbourhood becomes safer when jobs arrive or why rates rise in a recession. Its reach is narrow compared with an explanation based on conditions."
         },
         {
           "n": 4,
@@ -1183,7 +1222,8 @@
             "预防与惩戒结合"
           ],
           "ref": "",
-          "check": "有没有回扣判断标准，不新增正文没论证过的内容"
+          "check": "有没有回扣判断标准，不新增正文没论证过的内容",
+          "model": "A serious policy should address the root causes of crime by reducing the conditions that make offending likely, such as unemployment and weak schooling. That does not remove the need for a justice system, because the individual who chooses to offend must still be held responsible and given a chance to change. Prevention and punishment work on different parts of the problem, and a response that keeps both is more complete than one that relies on either alone."
         }
       ],
       "words": [
