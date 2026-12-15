@@ -2,6 +2,396 @@
   "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
+      "id": "tech-crime",
+      "date": "2026-12-15",
+      "no": "T04 · 科技与犯罪",
+      "title": "科技减少还是助长犯罪",
+      "topic": "双边讨论 · 科技与犯罪",
+      "prompt": "Does the use of technology reduce or increase crime? Discuss both views and give your opinion.",
+      "wordcnt": "原文四段（末段含两小节）· 320 词（开头 89 / 主体 61·89 / 结论 81）",
+      "verdict": [
+        "四段框架和双边立场是成立的，最后落在「技术改变机会，净效果取决于监管和执法」，方向对。拖分的是语言层和收束：拼写、词形错得密集（[[turely]]、[[morden]]、[[oppotunities]]、[[populazation]]、[[capertured]]、[[believe]]）；主谓一致和冠词漏得多（[[technology ... decrease]]、[[the use of technology avoid]]、[[digitalization expand]]、[[Technology change]]、[[In contemporary world]]）；第 1 段用 [[double-edged sword]] 代替明确回答，还夹了一句语气含糊的 [[some use of tech may trigger the possibility]]。第 4 段写成两段，前一段已经总结过，后一段又用 [[In conclusion]] 再总结一次，读起来像车轱辘话。",
+        "最短提分路径：先清拼写和词形（[[turely decrease]]→{{truly reduces}}，[[morden]]→{{modern}}，[[oppotunities]]→{{opportunities}}，[[believe]]→{{belief}}，[[capertured]]→{{caught}}，[[research effectiveness]]→{{investigations}}）。再把两个主体段的衔接摆正：[[Admittedly]] 是让步，不能拿来引出支持方，改成 {{On the one hand}}，第三段改用 {{On the other hand}}。第 1 段把 [[double-edged sword]] 换成明确判断：{{technology changes the opportunities available to both offenders and the police, so its net effect depends on regulation and enforcement}}。最后把第 4 段两段并成一段，删掉重复的总结，并补一句「技术改变的是机会，不是动机」。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "两边观点都覆盖，立场也给了，任务基本完成；但开头用 double-edged sword 代替明确回答，some use of tech may trigger the possibility 太虚；第 2 段只有 61 词，deterrence 和 faster investigation 只点到没展开；第 4 段两段重复总结，没有增加新信息。",
+            "up": "开头先回答题目：技术改变犯罪机会，净效果取决于监管和执法；第 2 段补一句风险上升→威慑潜在罪犯；第 4 段合并成一段，删掉重复总结，补「技术只改变机会，不制造动机」。"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 5.5",
+            "why": "四段大结构清楚，但段内衔接用错：第 2 段 Admittedly 是让步却用来引出支持方，Besides 后接结果，For instance 后不是例子而是泛泛因果；第 4 段实际写成两段，In conclusion 出现得突兀；opportunities for crime 和 regulation/enforcement 在四段里反复出现。",
+            "up": "第 2、3 段改用 On the one hand / On the other hand 成对；Besides 换 This also，For instance 后换成具体情形或删掉；第 4 段合并；opportunities 用 new openings / crime opportunities 轮换，regulation 只在结论收一次。"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 5.5",
+            "why": "有 incidence of crime、trace and prosecute、secure defaults、close the gaps that fraud exploits、keep pace with technical change 这些好表达；但拼写、词形错误密集，搭配也有多处不成立或被中式直译（the use of technology avoid the crime、trigger the possibility、exposed privacy area、research effectiveness、solid enforcements、breed syndicates）。",
+            "up": "先清拼写；avoid the crime 改 prevent crime，trigger the possibility 改 create new openings for，exposed privacy area 改 exposed personal data，research effectiveness 改 investigations，solid enforcements 改 enforcement，breed syndicates 改 enable large-scale online fraud。"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5.5",
+            "why": "主谓一致漏 -s 多处（development ... decrease、the use ... avoid、digitalization expand、Technology change、the populazation ... keep）；冠词缺失（In contemporary world、the technology 泛指、camera、than past）；词形和标点硬伤多（a firm believe、identified easier、句号逗号后无空格、逗号拼接）。",
+            "up": "重点查三单：development reduces、the use avoids、digitalisation expands、technology changes、the spread keeps；泛指 technology 不加 the；补 In the contemporary world、than in the past；easier 改 more easily；拆开逗号拼接并补空格。"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "清拼写和词形",
+            "d": "turely→truly；morden→modern；oppotunities→opportunities；populazation→spread；capertured→caught；believe→belief；research effectiveness→investigations。最显眼、最便宜，先改。"
+          },
+          {
+            "n": 2,
+            "t": "修主谓一致和冠词",
+            "d": "development decrease→reduces；the use avoid→avoids；digitalization expand→digitalisation expands；Technology change→changes；In contemporary world→In the contemporary world；泛指 technology 不加 the。"
+          },
+          {
+            "n": 3,
+            "t": "第 1 段亮明立场",
+            "d": "double-edged sword 太空，换成 technology changes the opportunities available to both offenders and the police, so its net effect depends on regulation and enforcement；删掉 some use of tech may trigger the possibility 这句含糊话。"
+          },
+          {
+            "n": 4,
+            "t": "摆正两个主体段的衔接",
+            "d": "Admittedly→On the one hand；However→On the other hand；Besides→This also；For instance 后面换真正的例子或删掉。"
+          },
+          {
+            "n": 5,
+            "t": "合并结论并删重复",
+            "d": "第 4 段两段并成一段，删掉重复的总结；只保留一次「技术改变机会，制度决定净效果」；结尾用 retain the benefits while... 收束。"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 亮出双边与判断",
+          "steps": [
+            "同一项技术同时给执法者和犯罪者新工具",
+            "争论不能停在「技术好或坏」",
+            "它改变的是犯罪机会和被抓风险，不是动机",
+            "净效果取决于监管和执法是否跟得上"
+          ],
+          "frame": "((While)) some people maintain that technology prevents crime through modern surveillance, others argue that it creates new openings for online crime. ((I would argue that)) technology {{changes the opportunities available to both offenders and the police}}, so its net effect depends on {{whether regulation and enforcement keep pace with it}}."
+        },
+        {
+          "n": 2,
+          "label": "第 2 段 · 科技减少犯罪",
+          "steps": [
+            "摄像头、电子支付和定位留下数字记录",
+            "罪犯更容易被追查和识别",
+            "被抓风险上升，部分潜在罪犯被威慑",
+            "有记录可查，调查更快，传统犯罪更难做"
+          ],
+          "frame": "((On the one hand,)) cameras, card payments and location data {{leave a digital trail}} that makes offenders {{easier to trace and identify}}. ((As a result,)) {{the risk of being caught rises}}, which deters some potential offenders and helps the police {{reconstruct events more quickly}}."
+        },
+        {
+          "n": 3,
+          "label": "第 3 段 · 科技助长犯罪",
+          "steps": [
+            "网络降低接触成本，暴露更多个人数据",
+            "罪犯能远程、匿名接触大量受害者",
+            "诈骗和数据盗用可规模化，跨境团伙难追查",
+            "执法跟不上，技术反而扩大犯罪机会"
+          ],
+          "frame": "((On the other hand,)) the same networks {{lower the cost of reaching victims}}. Digitalisation exposes far more personal data, and offenders can reach {{large numbers of victims remotely and anonymously}}. ((When enforcement lags behind,)) these tools {{expand crime opportunities rather than reduce them}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 科技改变机会，制度决定结果",
+          "steps": [
+            "技术改变犯罪机会，不直接制造犯罪动机",
+            "安全默认设置、清晰规则和调查能力能补上漏洞",
+            "保留技术便利，同时让监管和执法跟上变化",
+            "净效果取决于制度，不取决于技术本身"
+          ],
+          "frame": "((In conclusion,)) technology {{changes the opportunities for crime rather than the motives behind it}}, so its net effect depends on {{secure design, clear rules and effective enforcement}}. The sensible response is to {{retain the benefits}} while making regulation and policing keep pace with it."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "语法",
+          "old": "In contemporary world",
+          "new": "In the contemporary world",
+          "note": "world 前要冠词；固定搭配 in the contemporary world。"
+        },
+        {
+          "p": 1,
+          "tag": "语法",
+          "old": "the fast development of technology turely decrease the incidence of crime",
+          "new": "the rapid development of technology truly reduces the incidence of crime",
+          "note": "development 是单数，谓语用 reduces；turely 拼错，应为 truly；fast development 偏口语，可换更正式的 rapid development。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "considerable debates",
+          "new": "considerable debate",
+          "note": "debate 在这个意义上是不可数名词，considerable debate 不加 s；想说多场辩论可用 heated debate。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "the use of technology avoid the crime through morden monitor technology",
+          "new": "technology prevents crime through modern surveillance",
+          "note": "主语 the use 是单数，avoid 少了 -s；avoid the crime 搭配不对，prevent crime 更准；morden 拼错；monitor technology 改成 surveillance（监控）。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "some use of tech may trigger the possibility of Internet crime",
+          "new": "some uses of technology may create new openings for online crime",
+          "note": "some use of tech 太口语；trigger 不接 possibility，trigger 接 crime / a wave of；Internet crime 大小写不统一，全文改用 online crime。"
+        },
+        {
+          "p": 1,
+          "tag": "立场",
+          "old": "I hold a firm believe that the technology is a double-edged sword.",
+          "new": "I would argue that technology changes the opportunities available to criminals and the police, so its net effect depends on regulation and enforcement.",
+          "note": "believe 是动词，名词是 belief，hold a firm belief 才成立；泛指 technology 不加 the；double-edged sword 是套话，没回答题目问的 reduce or increase，直接给出判断。"
+        },
+        {
+          "p": 1,
+          "tag": "句式",
+          "old": "The arguments shouldn't stop the tech itself, whereas we should discuss how technology can be used in changing the oppotunities of crime and enhancing stricter regulations.",
+          "new": "The debate should therefore focus not on technology itself but on how it changes opportunities for crime and how regulation and enforcement can keep pace with it.",
+          "note": "stop the tech itself 意思不清；whereas 表对比，这里前后不是对比，而是「不要……而要……」；oppotunities 拼错；enhancing stricter regulations 堆词，改 keep pace with 最自然。"
+        },
+        {
+          "p": 1,
+          "tag": "标点",
+          "old": "debates.While",
+          "new": "debates. While",
+          "note": "句号后要空格；全文多处句号、逗号后没空格（crime.Therefore、sword.The、declined.The、past, therefore,the 等），一并补齐；逗号不能当句号用。"
+        },
+        {
+          "p": 2,
+          "tag": "逻辑",
+          "old": "Admittedly, with the emerging technologies having more relevant usage in addressing crime",
+          "new": "On the one hand, as emerging technologies are increasingly used to tackle crime",
+          "note": "Admittedly 是让步，暗示后面要反驳；但你这一段在讲「科技减少犯罪」这一方，不是让步。用 On the one hand 与第三段 On the other hand 成对；having more relevant usage 是中式表达。"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "the traditional offense obviously has declined",
+          "new": "conventional offences have become less common",
+          "note": "offence 可数，泛指用复数 offences；traditional offence 不自然，用 conventional offences；obviously 是空强调，declined 已含此意。"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "The populazation of camera, digital payment, and the location",
+          "new": "The spread of cameras, card payments and location tracking",
+          "note": "populazation 不是词，应为 popularization，但此处用 spread 更自然；camera 可数要复数；location 不是手段，location tracking / location data 才对。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "largely keep records that can be retraced and identified easier than past",
+          "new": "leaves digital records that make offenders easier to trace and identify than in the past",
+          "note": "主语是 the spread，谓语用 leaves；这里说的是技术留下数字记录，不是 keep records；retrace 接路线或步骤，追人用 trace；than in the past 要有 in。"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "therefore,the risk of being capertured is climbing up",
+          "new": "As a result, the risk of being caught is rising",
+          "note": "capertured 不成词，应为 captured 或更简单的 caught；climbing up 偏口语，rise 更正式；therefore 后逗号要空格，也可换 As a result。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "Besides, partially potential crime will be threatened",
+          "new": "This also deters some potential offenders",
+          "note": "威胁的对象是人不是 crime；potential offender 被威慑用 deter；partially 修饰不了 potential，用 some。"
+        },
+        {
+          "p": 2,
+          "tag": "中式",
+          "old": "the research effectiveness will be faster than before",
+          "new": "investigations become faster",
+          "note": "research 是学术研究，破案用 investigation；effectiveness 是「有效性」，不能说 faster；这是中式「效率更快」的直译。"
+        },
+        {
+          "p": 3,
+          "tag": "用词",
+          "old": "However, the primary justification for the increase of internet crime is that",
+          "new": "On the other hand, the main reason for the rise in online crime is that",
+          "note": "justification 是「正当理由」，不是「原因」；increase of internet crime 改 rise in online crime；However 与第二段 On the one hand 对不上，改 On the other hand。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "the digitalization expand the exposed privacy area",
+          "new": "digitalisation exposes far more personal data",
+          "note": "digitalization 单数，谓语用 expands；exposed privacy area 是「暴露的隐私面积」直译，改成 expose personal data；这里用一般现在时陈述事实。"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "that crimerreach a large number of victims remotely and anonymously",
+          "new": "and allows criminals to reach large numbers of victims remotely and anonymously",
+          "note": "crime 和 reach 之间漏了空格写成 crimerreach，而且从句 that 后面缺主语；用 and allows criminals to reach 接上文。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "Moreover, it is possible to breed large-scale cybercrime syndicates that engage in online fraud and other criminal activities.",
+          "new": "The same networks also make it easier to organise large-scale fraud and other cybercrimes.",
+          "note": "breed syndicates 搭配别扭，技术是「使……更容易」不是「繁殖」团伙；it is possible to 太虚；criminal activities 与 cybercrime 语义重复。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "If law enforcement fails to keep pace, technology may instead expand opportunities for crimes.",
+          "new": "When enforcement lags behind, these tools expand crime opportunities rather than reduce them.",
+          "note": "opportunities for crimes 改成 crime opportunities 更紧凑；crimes 泛指不用复数；may instead 语气拖沓。"
+        },
+        {
+          "p": 3,
+          "tag": "逻辑",
+          "old": "For instance, the weak oversight caused identity theft ,besides,these groups often operate across borders, making them difficult to trace and prosecute.",
+          "new": "Weak oversight also makes identity theft easier, and groups operating across borders are harder to trace and prosecute.",
+          "note": "For instance 后面接的不是例子，是泛泛因果；weak oversight 是「让……更容易」不是直接 caused；两个句子用逗号加 besides 硬拼，要拆句；these groups 指代不清。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "As a result, solid enforcements and regulations should be tightened.",
+          "new": "As a result, enforcement and regulation need to be strengthened.",
+          "note": "enforcement / regulation 作制度讲不可数；solid 搭配不对；tighten 多接规则或标准，strengthen enforcement 最自然；另外这句和结论重复，结论里说一次就够。"
+        },
+        {
+          "p": 4,
+          "tag": "语法",
+          "old": "Technology change the opportunities instead of creating the motivation,so the outcome depends on the safe design and enforcement.",
+          "new": "Technology changes the opportunities for crime rather than the motives behind it, so the outcome depends on secure design and effective enforcement.",
+          "note": "主语 Technology 单数，谓语 changes；motivation 是「积极性、动力」，犯罪动机用 motive；安全设计说 secure design；enforcement 前要形容词。"
+        },
+        {
+          "p": 4,
+          "tag": "句式",
+          "old": "The sensible response is to keep the benefits and make regulation and policing keep pace with technical change.",
+          "new": "The sensible response is to retain the benefits while making regulation and policing keep pace with technological change.",
+          "note": "keep ... keep 重复；用 retain ... while making 拉开；technical change 改 technological change 更常搭配。"
+        },
+        {
+          "p": 4,
+          "tag": "结构",
+          "old": "In conclusion, technology cuts both ways: it deters traditional offenses but breeds large-scale cybercrime syndicates. Ultimately, its net impact depends on strong regulation and effective enforcement rather than technology itself.",
+          "new": "In conclusion, technology deters conventional crime while enabling large-scale online fraud, so its net effect depends on regulation and enforcement rather than on the tools themselves.",
+          "note": "第 4 段写成了两段，前一段已经收束一次，后一段又用 In conclusion 再收一次，读起来像车轱辘话；合并成一段。冒号改成 while 连接；breeds syndicates 夸张，改成 enabling large-scale online fraud；删掉重复的 ultimately。"
+        },
+        {
+          "p": 4,
+          "tag": "标点",
+          "old": "Secure defaults,clear rules",
+          "new": "Secure defaults, clear rules",
+          "note": "逗号后要空格；这句本身写得好，保留在结论里。"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "犯罪机会",
+          "bad": "opportunities for crime / expand opportunities for crimes（四段反复）",
+          "good": [
+            "new openings for crime",
+            "crime opportunities",
+            "the scope for offending",
+            "gaps that fraud exploits"
+          ]
+        },
+        {
+          "cn": "监管与执法",
+          "bad": "regulations / enforcement / regulations should be tightened（反复）",
+          "good": [
+            "regulation and enforcement",
+            "rules and policing",
+            "oversight and investigation",
+            "the ability to investigate online activity"
+          ]
+        },
+        {
+          "cn": "技术",
+          "bad": "the tech / the technology（全文十多次且冠词错）",
+          "good": [
+            "technology（泛指不加 the）",
+            "these tools",
+            "digital systems",
+            "the same networks",
+            "online platforms"
+          ]
+        },
+        {
+          "cn": "传统犯罪",
+          "bad": "traditional offense / traditional offenses",
+          "good": [
+            "conventional offences",
+            "street theft and burglary",
+            "offline crime"
+          ]
+        },
+        {
+          "cn": "上升与规模",
+          "bad": "increase of internet crime / climbing up / faster than before",
+          "good": [
+            "the rise in online crime",
+            "the risk of being caught rises",
+            "easy to repeat at scale",
+            "investigations become faster"
+          ]
+        },
+        {
+          "cn": "使……更容易",
+          "bad": "it is possible to / caused",
+          "good": [
+            "make it easier to",
+            "allow criminals to",
+            "enable groups to",
+            "leave room for"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "Technology changes the opportunities available to both offenders and the police, so its net effect depends on whether regulation and enforcement keep pace with it.",
+          "zh": "技术同时改变犯罪者和警方的机会，所以净效果取决于监管和执法能否跟上。"
+        },
+        {
+          "en": "Cameras, card payments and location data leave a digital trail that makes offenders easier to trace and identify than in the past.",
+          "zh": "摄像头、卡支付和定位数据留下数字痕迹，让罪犯比过去更容易被追踪和识别。"
+        },
+        {
+          "en": "Digitalisation exposes far more personal data, and offenders can use it to contact large numbers of victims remotely and anonymously.",
+          "zh": "数字化暴露了多得多的个人数据，罪犯可远程、匿名地接触大量受害者。"
+        },
+        {
+          "en": "Secure defaults, clear rules and the ability to investigate online activity can close the gaps that fraud exploits.",
+          "zh": "安全的默认设置、清晰的规则和调查网络活动的能力，能补上诈骗利用的漏洞。"
+        },
+        {
+          "en": "The sensible response is to retain the benefits while making regulation and policing keep pace with technological change.",
+          "zh": "合理的做法是保留技术带来的便利，同时让监管和执法跟上技术变化。"
+        }
+      ],
+      "rewrite": "In the contemporary world, the question of whether the rapid development of technology reduces the incidence of crime has generated considerable debate. ((While)) some people maintain that technology prevents crime through modern surveillance, others argue that it creates new openings for online crime. ((I would argue that)) technology changes the opportunities available to both offenders and the police, so {{its net effect depends on whether regulation and enforcement keep pace with it}}.\n\n((On the one hand,)) technology raises the cost of conventional crime. Cameras, card payments and location data {{leave a digital trail}} that makes offenders {{easier to trace and identify}} than in the past. ((As a result,)) {{the risk of being caught rises}}, which deters some potential offenders. ((Beyond deterrence,)) digital records also allow the police to {{reconstruct events and follow leads more quickly}}, so investigations no longer depend on witnesses alone. The decline in many conventional offences, such as street theft, is consistent with this logic.\n\n((On the other hand,)) the same networks {{lower the cost of reaching victims}}. Digitalisation exposes far more personal data, and offenders can use it to contact {{large numbers of victims remotely and anonymously}}. Online fraud and data theft are therefore {{easy to repeat at scale}}; a single operation can reach thousands of households. ((At the same time,)) groups operating across borders are harder to trace and prosecute. ((When enforcement lags behind,)) these tools {{expand crime opportunities rather than reduce them}}.\n\n((In conclusion,)) technology changes the opportunities for crime rather than the motives behind it, so its net impact depends on {{secure design and effective enforcement}}. Secure defaults, clear rules and the ability to investigate online activity can close the gaps that fraud exploits. The sensible response is to {{retain the benefits}} while making regulation and policing keep pace with technological change, {{rather than treating technology itself as either the cause of crime or its cure}}.",
+      "origin": "In contemporary world, the question of whether the fast development of technology turely decrease the incidence of crime has generated considerable debates.While some people maintain that the use of technology avoid the crime through morden monitor technology, I would argue that some use of tech may trigger the possibility of Internet crime.Therefore, I hold a firm believe that the technology is a double-edged sword.The arguments shouldn't stop the tech itself, whereas we should discuss how technology can be used in changing the oppotunities of crime and enhancing stricter regulations.\n\nAdmittedly, with the emerging technologies having more relevant usage in addressing crime, the traditional offense obviously has declined.The populazation of camera, digital payment, and the location largely keep records that can be retraced and identified easier than past, therefore,the risk of being capertured is climbing up.Besides, partially potential crime will be threatened and the research effectiveness will be faster than before.\n\nHowever, the primary justification for the increase of internet crime is that the digitalization expand the exposed privacy area that crimerreach a large number of victims remotely and anonymously.Moreover, it is possible to breed large-scale cybercrime syndicates that engage in online fraud and other criminal activities.If law enforcement fails to keep pace, technology may instead expand opportunities for crimes.For instance, the weak oversight caused identity theft ,besides,these groups often operate across borders, making them difficult to trace and prosecute. As a result, solid enforcements and regulations should be tightened.\n\nTechnology change the opportunities instead of creating the motivation,so the outcome depends on the safe design and enforcement.Secure defaults,clear rules and the ability to investigate online activity can close the gaps that fraud exploits.The sensible response is to keep the benefits and make regulation and policing keep pace with technical change.\n\nIn conclusion, technology cuts both ways: it deters traditional offenses but breeds large-scale cybercrime syndicates. Ultimately, its net impact depends on strong regulation and effective enforcement rather than technology itself.",
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达"
+    },
+    {
       "id": "history-relevance",
       "date": "2026-12-15",
       "no": "T2-03 · 历史与现实",
