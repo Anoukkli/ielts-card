@@ -1,5 +1,5 @@
 {
-  "note": "批改报告集中存放处。每篇按「结论 → 逻辑链重塑 → 修改表达 → 重复词替换 → 可背句」排列，最直接的放最前面。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗。",
+  "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
       "id": "t2-0716",
@@ -297,6 +297,1296 @@
         ]
       },
       "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达"
+    },
+    {
+      "id": "plastic-ban",
+      "date": "2026-11-21",
+      "no": "T2 · 塑料包装",
+      "title": "塑料包装是否应全面禁止",
+      "topic": "同意与否 · 环保",
+      "prompt": "Plastic packaging should be banned completely. To what extent do you agree or disagree?",
+      "wordcnt": "原文五段 · 立场不完全同意",
+      "verdict": [
+        "思路是对的：不完全同意，理由落在「一刀切不可行 + 有替代方案」。三处卡住：立场没给程度；题目说 packaging 你通篇写 bags；让步之后没有反驳，直接跳结论。",
+        "最短提分路径：把 [[bags 换成 packaging]]，立场加一句 [[at best a blunt instrument]]，补一段「禁令为什么不可行」，让步后立刻用 [[charges 的例子]] 反驳。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "立场有但没程度；题目是 packaging，通篇只写 bags；环境这个最强反方论点让步后没有回应",
+            "up": "首段界定范围并给程度；补一段禁令为何不可行；让步后用「收费已见效」的例子反驳，而不是跳过"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6",
+            "why": "第二段整段替反方说话，第三段没接就跳「不实际」；让步段和结论功能重叠",
+            "up": "第二段改成「禁令为什么不可行」，环境危害放第三段做让步+反驳，结论对举收口"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6",
+            "why": "decompose 意图对但搭配弱；lack of practicality 太泛；缺精准动词",
+            "up": "学 [[fall hardest on]] / [[razor-thin margins]] / [[at best a blunt instrument]] / [[signal virtue]]"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 6",
+            "why": "both small business 单复数；shows how this works in practice plastic bags provide 断句；toxic gases The severe 缺句号",
+            "up": "一个句子一个谓语；举例单独成句；句号别省"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "界定题目范围",
+            "d": "packaging 不只是 bags，首段就用 plastic packaging，全程扣住题目"
+          },
+          {
+            "n": 2,
+            "t": "立场加程度",
+            "d": "an outright ban is at best a blunt instrument，比 impractical 更有分寸"
+          },
+          {
+            "n": 3,
+            "t": "补「禁令不可行」段",
+            "d": "落两个机制：对低收入家庭和小零售商冲击最大；可降解替代还没规模化"
+          },
+          {
+            "n": 4,
+            "t": "让步后立刻反驳",
+            "d": "承认塑料有害，但用「收费已大幅减少用袋量」证明渐进政策比纸面禁令更有效"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 立场带程度",
+          "steps": [
+            "proposal 引出争议，不说「有争议」套话",
+            "承认环境危害是真的、在恶化",
+            "但一刀切只是 blunt instrument",
+            "给出替代路径：收费+回收+材料替代"
+          ],
+          "frame": "((While I accept that)) the environmental damage is real and worsening, ((I would argue that)) an outright ban is at best {{a blunt instrument}}."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 禁令为什么不可行（原稿缺这段）",
+          "steps": [
+            "分配问题：禁令冲击最大的是低收入家庭",
+            "塑料对他们仍是便宜实用的必需品",
+            "小零售商利润极薄，也扛不住",
+            "替代方案没准备好：可降解材料仍贵、没规模化",
+            "突然禁令只是表态，材料还没量产"
+          ],
+          "frame": "((The most immediate objection is distributive.)) A blanket prohibition would {{fall hardest on low-income households}}; small retailers already operate on {{razor-thin margins}}."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 让步+反驳",
+          "steps": [
+            "先承认塑料垃圾确实有害",
+            "但否认「全面禁止是最有效的回应」",
+            "有地方用收费而非禁令，用袋量大幅下降",
+            "同样的钱花在回收清理上，比纸面禁令清除更多海中塑料"
+          ],
+          "frame": "((None of this is to deny that)) plastic waste causes real harm. What it does deny is that a total prohibition is {{the most effective response}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 对举收口",
+          "steps": [
+            "回扣立场：应逐步减少而非全面禁止",
+            "只有替代品可负担、可规模化，消费者才会改变习惯",
+            "禁令只是表态，渐进政策才真的减废"
+          ],
+          "frame": "((On balance, then,)) plastic packaging should be {{phased down, not banned outright}}; a ban would {{signal virtue}}, while a phased policy would actually reduce waste."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "范围",
+          "old": "plastic bags",
+          "new": "plastic packaging",
+          "note": "题目说 packaging，通篇写 bags 会扣任务回应"
+        },
+        {
+          "p": 1,
+          "tag": "立场",
+          "old": "a total ban is impractical",
+          "new": "an outright ban is at best a blunt instrument",
+          "note": "加程度，比笼统说 impractical 有分寸"
+        },
+        {
+          "p": 2,
+          "tag": "逻辑",
+          "old": "both small business and poor customers can afford them without financial burden",
+          "new": "fall hardest on low-income households, for whom plastic remains a cheap necessity",
+          "note": "原文逻辑反了：正因为便宜，低收入群体才更依赖，禁令冲击他们最大"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "grocery shopping in supermarket shows how this works in practice plastic bags provide...",
+          "new": "A case in point is grocery shopping, where plastic bags provide a durable way to carry heavy items",
+          "note": "两句黏在一起，拆开；举例独立成句"
+        },
+        {
+          "p": 2,
+          "tag": "词形",
+          "old": "small business",
+          "new": "small businesses / small retailers",
+          "note": "可数名词要有复数"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "difficult to decompose, causing considerable environmental burdens to the earth",
+          "new": "made of non-renewable resources whose breakdown takes centuries",
+          "note": "补机制：为什么难降解，而不是只贴标签"
+        },
+        {
+          "p": 3,
+          "tag": "标点",
+          "old": "toxic gases The severe pollution",
+          "new": "toxic gases. The severe pollution",
+          "note": "两句之间缺句号"
+        },
+        {
+          "p": 4,
+          "tag": "展开",
+          "old": "Although... completely banning is not practical",
+          "new": "None of this is to deny that plastic waste causes real harm. What it does deny is...",
+          "note": "让步之后要有反驳，不能让步完就没了"
+        },
+        {
+          "p": 5,
+          "tag": "结论",
+          "old": "a complete ban is not the ultimate answer",
+          "new": "plastic packaging should be phased down, not banned outright",
+          "note": "用对举收口，比「不是最终答案」更明确"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "塑料",
+          "bad": "plastic bags（通篇重复）",
+          "good": [
+            "plastic packaging",
+            "single-use bags",
+            "disposable packaging",
+            "carrier bags"
+          ]
+        },
+        {
+          "cn": "不可行",
+          "bad": "impractical（太泛）",
+          "good": [
+            "a blunt instrument",
+            "unworkable in practice",
+            "difficult to enforce",
+            "premature"
+          ]
+        },
+        {
+          "cn": "冲击最大",
+          "bad": "affect（太弱）",
+          "good": [
+            "fall hardest on",
+            "disproportionately affect",
+            "hit ... most"
+          ]
+        },
+        {
+          "cn": "替代方案",
+          "bad": "alternatives",
+          "good": [
+            "biodegradable substitutes",
+            "material substitution",
+            "compostable options"
+          ]
+        },
+        {
+          "cn": "只是表态",
+          "bad": "—",
+          "good": [
+            "signal virtue",
+            "a ban that exists only on paper",
+            "a cosmetic measure"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "Few proposals attract as much uncritical public approval as the call to ban plastic packaging outright.",
+          "zh": "很少有提议像全面禁塑这样得到不假思索的赞同。"
+        },
+        {
+          "en": "A blanket prohibition would fall hardest on low-income households.",
+          "zh": "一刀切的禁令对低收入家庭冲击最大。"
+        },
+        {
+          "en": "A ban would signal virtue, while a phased policy would actually reduce waste.",
+          "zh": "禁令只是表个态，渐进政策才真的减少浪费。"
+        },
+        {
+          "en": "Only when affordable alternatives are available at scale will consumers change their habits.",
+          "zh": "只有可负担的替代品规模化之后，消费者才会改变习惯。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "((Few proposals attract as much)) {{uncritical public approval}} as the call to ban plastic packaging outright. ((While I accept that)) the environmental damage is real and worsening, ((I would argue that)) an outright ban is at best {{a blunt instrument}}, and that {{a phased mix of charges, recycling and material substitution}} would serve the same purpose more reliably.\n\n((The most immediate objection is distributive.)) A blanket prohibition would {{fall hardest on low-income households}}, for whom plastic remains a cheap and practical necessity; it would also be hard on small retailers, which already operate on {{razor-thin margins}}. ((Nor are the alternatives ready)): biodegradable substitutes remain costly, so a sudden ban would {{signal virtue}} long before those materials could be {{produced at scale}}.\n\n((None of this is to deny that)) plastic waste causes real harm. ((What it does deny is that)) a total prohibition is the most effective response. Jurisdictions that have introduced charges on single-use bags have {{cut their use sharply}} without banning them outright; the same revenue, spent on recycling and clean-up, would remove more plastic from the sea than {{a ban that exists only on paper}}.\n\n((On balance, then,)) plastic packaging should be {{phased down, not banned outright}}; only when affordable alternatives are available at scale will consumers change their habits. A ban would {{signal virtue}}; a phased policy would {{actually reduce waste}}.",
+      "origin": "In recent years, the question of whether plastic bags should be banned has generated considerable debate. While some maintain that they should be completely prohibited, I would argue that a total ban is impractical as plastic bags still play an essential role in modern life.\n\nOne clear advantage lies in the affordability and convenience of plastic bags. Since they are so cheap to produce that both small business and poor customers can afford them without financial burden, grocery shopping in supermarket shows how this works in practice plastic bags provide a durable way to carry heavy items, whereas paper bags easily break in the rain.\n\nThe principal drawback is that plastic bags are difficult to decompose, causing considerable environmental burdens to the earth. This is largely because they are made of non-renewable resources whose natural breakdown takes centuries, and burning them releases toxic gases The severe pollution in marine ecosystems illustrates the cost where countless sea animals die from ingesting plastic debris.\n\nAlthough the severe environmental threats posed by plastic waste cannot be ignored, completely banning plastic bags is not a practical solution. The public cannot realistically abandon them overnight, so it is more practical to seek biodegradable materials that mitigate their environmental impact.\n\nTo conclude, although the environmental pollution caused by plastic bags cannot be underestimated, I firmly believe that a complete ban is not the ultimate answer. Instead, developing and promoting biodegradable alternatives is a more sustainable approach, as it allows us to retain the daily convenience while protecting our ecosystem."
+    },
+    {
+      "id": "social-media",
+      "date": "2026-11-29",
+      "no": "T2 · 社交媒体",
+      "title": "社交媒体对年轻人弊大于利",
+      "topic": "同意与否 · 科技/青少年",
+      "prompt": "Social media does more harm than good to young people. To what extent do you agree?",
+      "wordcnt": "原文四段 · 同意弊大于利",
+      "verdict": [
+        "骨架是你的强项，This is largely because / A case in point is / This demonstrates that 一处没动。真正卡住的是两处逻辑和一批错词。",
+        "第一处，第2段开头写「好处的理由是弊大于利」，立场打架；第二处，题目比的是害和好哪个大，你只列了害，没和好处称过重。改法：[[the primary justification for this view]] + 补一句 [[this benefit is far smaller than the damage]]。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "立场清楚；比较题却只列害处没称过重；例子只写 girls，题目是 young people",
+            "up": "开头让步已经算一次比较；再在第2段补一句好处远小于伤害；例子改成 many young people, especially girls"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 7",
+            "why": "连接词是全篇强项，保留；但第2段一句塞了信息过载→攀比→焦虑→自卑→自我放弃，链条太长；This is illustrates by 指代断",
+            "up": "长链拆两句；修 This is illustrated by many adolescents tending to...；结尾称重重"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6",
+            "why": "visual 是视觉的、你想说 virtual；social scale / anxiety trend / self-abandonment 都不是搭配；a illusion 冠词错",
+            "up": "学 virtual interaction / widen their social circle / anxiety among the young generation / an illusion"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 6",
+            "why": "冠词、所有格、被动、to 后接原形成片错；逗号句号后没空格",
+            "up": "lead sb to do、tend to do、prefer A to B 三套固定结构记牢；标点后补空格"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "修立场打架",
+            "d": "the primary justification of the benefit → the primary justification for this view"
+          },
+          {
+            "n": 2,
+            "t": "补称重一句",
+            "d": "Admittedly, social media does help young people stay in touch, but this benefit is far smaller than the damage it does."
+          },
+          {
+            "n": 3,
+            "t": "拆长链+修指代",
+            "d": "把焦虑那条因果拆成两句；This is illustrates by → This is illustrated by ... tending to become"
+          },
+          {
+            "n": 4,
+            "t": "清搭配和基础硬伤",
+            "d": "visual→virtual、social scale→social circle、a illusion→an illusion、mental healthy→mental health"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 让步+立场",
+          "steps": [
+            "引出争议：社交媒体对年轻人是否弊大于利",
+            "让步：能跨越距离扩大社交圈",
+            "立场：弊大于利，落在青少年身上"
+          ],
+          "frame": "((While some maintain that)) social media can widen young people's social circle regardless of distance, ((I would argue that)) it does more harm than good to teenagers."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 核心弊：心理健康",
+          "steps": [
+            "主旨：严重损害心理健康",
+            "机制：平台堆满财富与成功的形象",
+            "引发物质攀比，助长年轻人焦虑",
+            "例子：外貌焦虑让年轻人尤其女孩自卑，在形成审美前就放弃自己",
+            "小结：扭曲了年轻人看待自己的方式"
+          ],
+          "frame": "((The primary justification for this view is that)) social media severely damages young people's mental health. ((This is largely because)) the platforms are overloaded with images of wealth and success, which invites materialistic comparison."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 次弊：真实交往被侵蚀",
+          "steps": [
+            "过度使用侵蚀真实世界的关系和社交技能",
+            "机制：屏幕交流剥夺面对面沟通",
+            "影响读肢体语言和解决冲突的能力",
+            "例证：青少年更社交孤立，偏爱线上而非真实聚会",
+            "小结：数字上连接，情感上断开"
+          ],
+          "frame": "((A further consideration is that)) excessive use of social media erodes young people's real-world connections and social skills. ((This happens because)) interacting through screens deprives teenagers of {{face-to-face communication}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 称重+建议",
+          "steps": [
+            "让步：社交媒体确实连接了全球的人",
+            "权衡：心理和认知伤害的分量更重",
+            "理由：更严格的监管和数字素养教育亟待跟上"
+          ],
+          "frame": "((To conclude, although)) social media connects people globally, the case for its severe psychological and cognitive damage remains stronger."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "逻辑",
+          "old": "the primary justification of the benefit",
+          "new": "the primary justification for this view",
+          "note": "模板说好处的理由，内容却说损害，立场打架，最伤分"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "does harm for young generation",
+          "new": "does harm to the younger generation",
+          "note": "do harm to 是固定搭配；题目用 young people"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "enlarge their social scale",
+          "new": "widen their social circle",
+          "note": "social scale 没这个说法"
+        },
+        {
+          "p": 2,
+          "tag": "基础",
+          "old": "young people's mental healthy",
+          "new": "mental health",
+          "note": "healthy 是形容词，这里要名词"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "platforms are overload with various information",
+          "new": "platforms are overloaded with images of wealth and success",
+          "note": "信息过载推不出物质攀比，换成别人的光鲜生活，因果才接上"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "the anxiety trend of young generation",
+          "new": "anxiety among the young generation",
+          "note": "anxiety trend 不是搭配"
+        },
+        {
+          "p": 2,
+          "tag": "基础",
+          "old": "leading to lots of girls feel",
+          "new": "leading many young people, especially girls, to feel",
+          "note": "lead sb to do，to 后接原形；lots of 偏口语"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "a sense of inferiority and self-abandonment / a illusion",
+          "new": "feel inferior and give up on themselves / an illusion",
+          "note": "self-abandonment 意思偏；元音前用 an"
+        },
+        {
+          "p": 3,
+          "tag": "基础",
+          "old": "This is illustrates by many adolescents tend to being more social isolated",
+          "new": "This is illustrated by many adolescents tending to become more socially isolated",
+          "note": "被动用 illustrated；tend to do；socially 副词修饰 isolated"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "preferring visual interaction rather than",
+          "new": "preferring virtual interaction to",
+          "note": "视觉的 visual 用错了，要虚拟的 virtual；prefer A to B"
+        },
+        {
+          "p": 4,
+          "tag": "基础",
+          "old": "it's severe damage",
+          "new": "its severe damage",
+          "note": "所有格不是 it is 缩写"
+        },
+        {
+          "p": 4,
+          "tag": "基础",
+          "old": "there is evident why",
+          "new": "it is evident why",
+          "note": "evident 是形容词，需要形式主语 it"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "损害",
+          "bad": "does harm to",
+          "good": [
+            "damage",
+            "severely damage",
+            "inflict harm on",
+            "take a toll on"
+          ]
+        },
+        {
+          "cn": "社交圈",
+          "bad": "social scale（错）",
+          "good": [
+            "social circle",
+            "peer group",
+            "real-world relationships"
+          ]
+        },
+        {
+          "cn": "线上互动",
+          "bad": "visual interaction（错）",
+          "good": [
+            "virtual interaction",
+            "online interaction",
+            "screen-based communication"
+          ]
+        },
+        {
+          "cn": "焦虑",
+          "bad": "anxiety trend（错）",
+          "good": [
+            "anxiety among young people",
+            "growing anxiety",
+            "feelings of inadequacy"
+          ]
+        },
+        {
+          "cn": "弊大于利",
+          "bad": "more harm than good",
+          "good": [
+            "does more harm than good",
+            "the harm outweighs the good",
+            "carries greater weight"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "The primary justification for this view is that social media severely damages young people's mental health.",
+          "zh": "这一观点最主要的理由是社交媒体严重损害年轻人的心理健康。"
+        },
+        {
+          "en": "This is illustrated by many adolescents tending to become more socially isolated, preferring virtual interaction to real-life gatherings.",
+          "zh": "这一点体现在许多青少年变得更孤立，比起真实聚会更偏好线上互动。"
+        },
+        {
+          "en": "Admittedly, social media does help young people stay in touch, but this benefit is far smaller than the damage it does.",
+          "zh": "诚然社交媒体确实帮年轻人保持联系，但这份好处远小于它造成的伤害。"
+        },
+        {
+          "en": "Ultimately, this highlights that while social media connects people digitally, it disconnects them emotionally.",
+          "zh": "说到底这说明，社交媒体在数字上连接了人，却在情感上让人疏离。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "In recent years, the question of whether social media does more harm than good to the younger generation has generated considerable debate. ((While some maintain that)) social media can widen young people's social circle regardless of distance, ((I would argue that)) it does more harm than good to teenagers.\n\n((The primary justification for this view is that)) social media severely damages young people's mental health. ((This is largely because)) the platforms are {{overloaded with images of wealth and success}}, which invites {{materialistic comparison}} and fuels anxiety among the young generation. ((A case in point is)) the appearance anxiety created by social media, leading many young people, especially girls, to {{feel inferior and give up on themselves}} before they have formed their own sense of beauty. ((This demonstrates that)) social media {{distorts the way young people see themselves}}.\n\n((A further consideration is that)) excessive use of social media erodes young people's real-world connections and social skills. ((This happens because)) interacting through screens deprives teenagers of face-to-face communication, influencing their ability to read body language and resolve conflicts. ((This is illustrated by)) many adolescents {{tending to become more socially isolated}}, preferring virtual interaction to real-life gatherings. ((Ultimately, this highlights that)) while social media connects people digitally, it {{disconnects them emotionally}}.\n\n((To conclude, although)) social media connects people globally, the case for its severe psychological and cognitive damage remains stronger. ((Considering these factors,)) there is evident why stricter regulations and digital literacy education are urgently needed for the younger generation.",
+      "origin": "In recent year, the question of whether social media does harm for young generation has generated considerable debate.While some maintain that social media can enlarge their social scale without the space limit, I would argue that it indeed has negative impact on teenagers.\n\nThe primary justification of the benefit is that social media severely damages young people's mental healthy.This is largely because the platforms are overload with various information,especially some content of materialistic comparison,causing the anxiety trend of young generation.A case in point is that the appearance anxiety created by social media,leading to lots of girls feel a sense of inferiority and self-abandonment before the formation of self-aesthetic value,which demonstrates that social media creates a illusion to the psychology of young generation .\n\nA further consideration is that excessive use of social media erodes young peoples' real-world connections and social skills.This happens because interacting through screen deprives teenagers of face-to-face communication,influencing their ability to read body languages and resolve conflicts.This is illustrates by many adolescents tend to being more social isolated,preferring visual interaction rather than real-life gatherings.Ultimately,this highlights that while social media connects people digitally,it disconnects them emotionally.\n\nTo conclude,although social media connects people globally,the case for it's severe psychological and cognitive damage remains stronger.Considering these factors,there is evident why stricter regulations and digital literacy education are urgently needed for younger generation."
+    },
+    {
+      "id": "food-tax",
+      "date": "2026-11-30",
+      "no": "T2 · 健康食品税",
+      "title": "对不健康食品征税改善健康",
+      "topic": "同意与否 · 健康/政府",
+      "prompt": "Governments should tax unhealthy food to improve public health. Do you agree or disagree?",
+      "wordcnt": "原文五段 · 部分同意（税+教育结合）",
+      "verdict": [
+        "框架对，四部分都在。两处逻辑没闭合：你提出「不公平」这个最强反方论点，却没回应就跳到「缺乏知识」；例子只报糖用量下降，没给机制。",
+        "改法：第3段末尾加 [[this argues for careful design rather than dropping the policy]]；税的例子补一句 [[manufacturers reformulated their drinks before it took effect]]，让步就闭合、例子就有分量。用词不用堆大词，先把错搭配清掉。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "立场清楚；反方最强论点（累退税对穷人不公）提出后没回应；例子无机制；结论靠断言",
+            "up": "第3段末尾一句回收让步：这主张精细设计而非放弃政策；收入补贴蔬果抵消负担；糖税例子补厂商改配方机制"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6.5",
+            "why": "四段结构在，段内句子堆叠、逗号拼接多；despite its limitation 指代不清",
+            "up": "第4段因果说清：税改变价格，不改变理解，所以只靠税人会转向更便宜的垃圾食品，用对比句写"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6",
+            "why": "生造搭配 wellness / scientific matching / dietary structures / green food；economic punishments 语气过重",
+            "up": "换 curb unhealthy eating / nutritional balance / eating habits / fresh fruit and vegetables；税是价格工具不是惩罚"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 6",
+            "why": "主谓一致（rates has / arguments is）、可数不可数、冠词、从句连接成片错",
+            "up": "Rising obesity has；Their core argument is；a financial disincentive；disagree with this view"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "闭合让步",
+            "d": "提出不公平后必须回应：argues for careful design rather than dropping the policy，再说收入如何抵消负担"
+          },
+          {
+            "n": 2,
+            "t": "例子补机制",
+            "d": "糖税不只说用量下降，补厂商在税生效前改配方，顺带解释效果为何渐进"
+          },
+          {
+            "n": 3,
+            "t": "修第4段因果",
+            "d": "A tax changes the price without changing what people understand，把并列改成对比"
+          },
+          {
+            "n": 4,
+            "t": "清词形与主谓",
+            "d": "Rising obesity has / argument is / fewer products / the UK sugar levy / knowledge 不可数"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 限定立场",
+          "steps": [
+            "肥胖成公共问题，引出征税争议",
+            "有人支持、有人认为无效且不公",
+            "立场：税有帮助，但只在配套政策、且保护穷人的前提下"
+          ],
+          "frame": "((I agree that)) such a tax can help, ((but only as part of)) a wider policy and only if the money protects poorer households."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 价格机制+例子",
+          "steps": [
+            "税先通过价格起作用",
+            "涨价后部分人少买",
+            "厂商有理由改配方以免丢销量",
+            "英国糖税例子：生效前厂商就降了糖量",
+            "单次影响小，但覆盖每个购物者"
+          ],
+          "frame": "((A tax works first through price.)) When a product becomes more expensive, some shoppers buy less of it, and manufacturers have a reason to {{change the recipe rather than lose sales}}."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 公平这个最强反方",
+          "steps": [
+            "真正站得住的反对点是公平",
+            "税占穷家庭预算比例更大，同样的饮食可能付更多",
+            "若逼他们转向更便宜的垃圾食品，就是惩罚而非改善",
+            "但这主张精细设计，不是放弃政策",
+            "收入用来补贴蔬果，负担可被抵消"
+          ],
+          "frame": "((The objection that matters is fairness.)) ((Yet)) this {{argues for careful design rather than for dropping the policy}}."
+        },
+        {
+          "n": 4,
+          "label": "第四段 ·  educação的边界+结论",
+          "steps": [
+            "价格本身教不会人什么是均衡饮食",
+            "没学过做饭、或生鲜稀缺的人，只能吞下更高成本",
+            "税要配教育、清晰标签、更好的校餐",
+            "结论：设计得当的税抬高最差产品定价、促厂商改配方、为穷人买单"
+          ],
+          "frame": "((Price alone cannot teach)) anyone what a balanced diet looks like. ((Taxation therefore needs to be paired with)) education and clearer labelling, so that cost and understanding change together."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "语法",
+          "old": "The rising obesity rates has",
+          "new": "Rising obesity has / Obesity rates have",
+          "note": "主语和谓语数要一致"
+        },
+        {
+          "p": 1,
+          "tag": "拼写",
+          "old": "why I leantowrd the combination",
+          "new": "why I lean towards the combination",
+          "note": "拼写；lean towards 是搭配"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "taxing to unhealthy food can be effective deterrents",
+          "new": "a tax on unhealthy food acts as an effective deterrent",
+          "note": "tax 直接跟宾语；主语是政策用单数，act as 才是起作用"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "Their core arguments is",
+          "new": "Their core argument is",
+          "note": "主谓一致"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "as financial disincentive / buying less unhealthy purchases",
+          "new": "as a financial disincentive / buying fewer unhealthy products",
+          "note": "可数单数要冠词；fewer 接可数复数"
+        },
+        {
+          "p": 2,
+          "tag": "用词",
+          "old": "English sugar tax, which have witnessed the drop declines in the usage of sugar",
+          "new": "the UK sugar levy, which has been followed by a fall in sugar consumption, largely because manufacturers reformulated their drinks before it took effect",
+          "note": "英国政策叫 levy；which 指代单数；drop 和 decline 重复；补机制"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "curb the wellness of eating unhealthy food",
+          "new": "curb unhealthy eating",
+          "note": "wellness 是健康状态，不是危害"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "Those who disagree this view",
+          "new": "Those who disagree with this view",
+          "note": "disagree 是不及物动词"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "consequence in low-income family",
+          "new": "consequences for low-income families",
+          "note": "consequence 后接 for；family 要复数"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "as poor family rely on high-fat food to matain energy more often, their tax afford may be heavy",
+          "new": "since poor families often rely on high-fat food for energy and the burden may be heavy for them",
+          "note": "逗号粘连；maintain 拼写；afford 是动词不能当名词"
+        },
+        {
+          "p": 3,
+          "tag": "中式",
+          "old": "expensive green and healthy food, they substitute equally unhealthy and cheaper choice",
+          "new": "expensive fresh fruit and vegetables but substitute cheaper products that are just as unhealthy",
+          "note": "green food 是「绿色食品」直译；substitute 后接被替换的对象"
+        },
+        {
+          "p": 4,
+          "tag": "逻辑",
+          "old": "economic punishments alone cannot solve the cognitive problems",
+          "new": "a tax changes the price without changing what people understand",
+          "note": "税是价格工具不是惩罚；前后是并列不是因果"
+        },
+        {
+          "p": 4,
+          "tag": "词形",
+          "old": "healthy knowledges / healthy educations",
+          "new": "knowledge / health education",
+          "note": "两个都是不可数名词"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "satisfy their taste that ignore the scientific matching",
+          "new": "satisfy their taste and ignore nutritional balance",
+          "note": "从句缺主语；scientific matching 不是英文说法"
+        },
+        {
+          "p": 5,
+          "tag": "逻辑",
+          "old": "it's flawed and efficient",
+          "new": "it is flawed but necessary",
+          "note": "逻辑矛盾，你想说的是有缺陷但必要"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "税",
+          "bad": "tax（可反复）",
+          "good": [
+            "levy",
+            "price tool",
+            "fiscal measure",
+            "deterrent"
+          ]
+        },
+        {
+          "cn": "不健康饮食",
+          "bad": "unhealthy food",
+          "good": [
+            "food high in sugar, salt or fat",
+            "junk food",
+            "unhealthy eating"
+          ]
+        },
+        {
+          "cn": "起作用",
+          "bad": "can be effective",
+          "good": [
+            "act as a deterrent",
+            "work through price",
+            "have an effect on consumption"
+          ]
+        },
+        {
+          "cn": "绿色食品",
+          "bad": "green food（直译错）",
+          "good": [
+            "fresh fruit and vegetables",
+            " nutritious options",
+            " healthier alternatives"
+          ]
+        },
+        {
+          "cn": "不公",
+          "bad": "unfair",
+          "good": [
+            "regressive",
+            "falls hardest on poorer households",
+            "disproportionate burden"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "A tax works first through price.",
+          "zh": "税首先通过价格起作用。"
+        },
+        {
+          "en": "The sugar levy in the United Kingdom is a useful example, since several drinks companies lowered their sugar content before the tax took effect.",
+          "zh": "英国糖税是个好例子，因为几家饮料公司在税生效前就降低了含糖量。"
+        },
+        {
+          "en": "This is a serious objection, yet it argues for careful design rather than for dropping the policy.",
+          "zh": "这是个严肃的反对意见，但它主张的是精细设计，而不是放弃这项政策。"
+        },
+        {
+          "en": "Designed with care, however, it raises the price of the worst products, pushes manufacturers to reformulate and pays for the help poorer families need.",
+          "zh": "只要设计得当，它会抬高最差产品的价格、促使厂商改配方，并为贫困家庭需要的帮助买单。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "Obesity has become a public health problem in many countries, and several governments now consider taxing food and drink high in sugar, salt or fat. ((I agree that)) such a tax can help, ((but only as part of)) a wider policy and only if the money protects poorer households.\n\n((A tax works first through price.)) When a product becomes more expensive, some shoppers buy less of it, and manufacturers have a reason to {{change the recipe rather than lose sales}}. ((The sugar levy in the United Kingdom is)) a useful example, since several drinks companies {{lowered their sugar content before the tax took effect}}. ((The effect on each purchase is small, but)) it reaches every shopper.\n\n((The objection that matters is fairness.)) A tax on food takes a larger share of a poor family's budget than of a rich one's, and poor families may pay more for the same diet. ((If)) it pushes them towards other cheap and unhealthy products, it {{punishes them without improving their health}}. ((Yet)) this {{argues for careful design rather than for dropping the policy}}. If the revenue funds cheaper fruit and vegetables, the burden can be offset.\n\n((Price alone cannot teach)) anyone what a balanced diet looks like. People who were never taught to cook, or who live where fresh food is scarce, may simply absorb the higher cost. ((Taxation therefore needs to be paired with)) education and with clearer labelling and better school meals, so that cost and understanding change together.\n\n((Taxing unhealthy food is not a complete solution, and)) it can be unfair. ((Designed with care, however,)) it raises the price of the worst products, pushes manufacturers to reformulate and pays for the help poorer families need. ((That is more likely to improve public health than)) taxation or education alone.",
+      "origin": "The rising obesity rates has long been a matter of public concern. Some people believe that the government should impose a tax on unhealthy food to improve public health, whereas others argue that this policy is ineffective and unfair. This essay will consider both perspectives and explain why I leantowrd the combination of taxation and education.\n\nSupporters of this position contend that taxing to unhealthy food can be effective deterrents. Their core arguments is that higher prices can largely act as financial disincentive, resulting in consumers buying less unhealthy purchases like high-sugar foods. Evidence for this can be seen in English sugar tax, which have witnessed the drop declines in the usage of sugar. From this perspective, it seems fiscal intervention is helpful to curb the wellness of eating unhealthy food, despite its limitation.\n\nThose who disagree this view point to the unintended financial consequence in low-income family. In their account, this tax acts as a regressive tax,as poor family rely on high-fat food to matain energy more often, their tax afford may be heavy. Evidence for this can be seen in situations where poor people do not switch to expensive green and healthy food ,they substitute equally unhealthy and cheaper choice.\n\nThe primary justification for my stance is that economic punishments alone cannot solve the cognitive problems. This is largely because the root cause the unbalanced diet is often a lack of healthy knowledges. Without healthy educations, people tend to choose junk food to satisfy their taste that ignore the scientific matching. This demonstrates that governments must combine taxation with public health campaigns to improve the dietary structures.\n\nIn summary, while a junk food tax deserves consideration, I remain convinced that it's flawed and efficient. Only by addressing both financia and cognitive barriers to healthy eating can we build a genuinely healthy society."
+    },
+    {
+      "id": "wfh",
+      "date": "2026-12-01",
+      "no": "T2 · 居家办公",
+      "title": "居家办公利大于弊",
+      "topic": "利弊权衡 · 科技/工作",
+      "prompt": "More people are working from home. Do the advantages outweigh the disadvantages?",
+      "wordcnt": "原文五段 · 利大于弊",
+      "verdict": [
+        "你自己的直觉没错，就是车轱辘话。第二段把「省钱」说了两遍，第二段和第四段又重复「舒适环境改善情绪 AND 提效率」。观点堆得多，但没逐层证明。",
+        "核心动作三条：把例子换成真正新增信息（[[跨地区招聘]]）；给弊端一条真机制（[[新员工难融入]]）；权衡用明确标准（[[收益持续 vs 弊端可缓解]]），而不是重复优点。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6",
+            "why": "观点堆得多没逐层证明；例子（设计师程序员在家办公）只证明存在，不证明更有利；结论「沟通规则」没对应孤独弊端",
+            "up": "例子换成跨地区招聘证明能改善招聘质量；结论改成定期线下办公/见面，与第3段弊端准确对应"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6",
+            "why": "第二段从灵活直接跳七八个结果，员工公司收益混在一起；第三段两个弊端并列没推进；第四段权衡重复优点",
+            "up": "只留主线不必通勤→省钱→每周重复；交流减少→临时求助少→新员工难融入；权衡用 however + 可缓解性"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6",
+            "why": "lonness / alliviate / nagative / emploees / invesgations 拼写错；表达重复",
+            "up": "学 carry greater weight / recover time / new recruits / integrate into a team / settle into their roles"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 6",
+            "why": "which 从句断、save 主谓、may causing、companies has、逗号粘连",
+            "up": "一条主线一个谓语；which they have → which means they have；may cause 而不是 may causing"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "砍掉重复",
+            "d": "删掉第二段第二次省钱、第四段重复的舒适环境，只留一条主线"
+          },
+          {
+            "n": 2,
+            "t": "换例子",
+            "d": " designers/programmers 换成跨地区招聘：本地招不到→跨城市招→获得原本没有的专业能力"
+          },
+          {
+            "n": 3,
+            "t": "补比较标准",
+            "d": "时间和金钱的收益持续反复，孤独可通过固定线下日缓解，所以利大于弊"
+          },
+          {
+            "n": 4,
+            "t": "对应结论",
+            "d": "clear communication guidelines → regular face-to-face interaction，与弊端对齐"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 限定立场",
+          "steps": [
+            "引出居家办公成为常见趋势",
+            "让步：会减少社交互动",
+            "立场：对能远程完成的工作，时间和成本的收益大于弊端"
+          ],
+          "frame": "((While this trend can reduce social interaction,)) I would argue that its advantages, particularly the savings in time and cost, {{outweigh the disadvantages}} for jobs that can be performed remotely."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 核心利：省钱省时",
+          "steps": [
+            "不必通勤",
+            "员工省时间、省交通费；公司可缩小办公空间",
+            "收益每个工作周都重复出现，是持续实际的利益",
+            "例子：跨地区招聘，本地招不到 specialist，远程招聘无需搬迁费"
+          ],
+          "frame": "((The strongest argument for remote work is that)) it offers {{practical savings to employees and employers alike}}. ((Because these savings recur throughout the working week,)) their value accumulates over time."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 核心弊：职场关系变弱",
+          "steps": [
+            "交流主要靠信息和预定会议",
+            "临时提问、观察同事、建立非正式关系的机会减少",
+            "新员工尤其难获得及时帮助、融入团队",
+            "但混合办公可保留指导与社交，不必放弃灵活性"
+          ],
+          "frame": "((The main reservation concerns)) the quality of workplace relationships. ((This can be particularly difficult for)) new recruits, who often learn by observing experienced colleagues. ((These costs should not be dismissed, but nor are they inevitable.))"
+        },
+        {
+          "n": 4,
+          "label": "结论 · 权衡",
+          "steps": [
+            "承认社交与协作成本真实存在，尤其对新人",
+            "但时间和金钱的收益持续且可观",
+            "孤独可通过精心设计的混合安排控制",
+            "前提：雇主把定期面对面当作工作模式的必要部分"
+          ],
+          "frame": "((On balance,)) the advantages outweigh the disadvantages, ((provided that)) employers treat regular face-to-face interaction as {{an essential part rather than an optional extra}}."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 2,
+          "tag": "重复",
+          "old": "which save both the personal and company's cost / save space for the company",
+          "new": "offers practical savings to employees and employers alike",
+          "note": "省钱说了两遍，合并成一条，alike 同时覆盖双方"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "Since the remote working can alleviate the commuting stress and save space for the company",
+          "new": "Without a daily commute, workers recover time that would otherwise be spent travelling",
+          "note": "Since 引导完整从句；recover time 更准确"
+        },
+        {
+          "p": 2,
+          "tag": "口语",
+          "old": "Plus, it's beneficial for remote workers to create...",
+          "new": "—",
+          "note": "Plus 太口语，删掉，靠逻辑连接"
+        },
+        {
+          "p": 2,
+          "tag": "例子",
+          "old": "Many designers and programmers are now working at home to promote their work online illustrates the point",
+          "new": "A firm can recruit a specialist from another city without relocation costs, gaining skills unavailable locally",
+          "note": "原例只证明存在，不证明更有利；换成新增信息"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "remote workers can be isolated from other members ,which they have less face-to-face communications",
+          "new": "employees have fewer opportunities to ask quick questions or build informal relationships",
+          "note": "which 从句断开；逗号粘连"
+        },
+        {
+          "p": 3,
+          "tag": "逻辑",
+          "old": "working online is inefficient to the communication on project synchronization",
+          "new": "spontaneous questions and informal conversations become less frequent",
+          "note": "把笼统说低效改成具体机制"
+        },
+        {
+          "p": 3,
+          "tag": "拼写",
+          "old": "lonness / may causing / can't adopt to this form / emploees / nagative consequences resulted",
+          "new": "loneliness / may cause / cannot adapt to this form / employees / negative consequences resulting",
+          "note": "一批拼写和动词形式错"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "Some companies has initiated invesgations... showing the nagative consequences",
+          "new": "These costs should not be dismissed, but nor are they inevitable",
+          "note": "不编调查，改成合理判断；companies have"
+        },
+        {
+          "p": 4,
+          "tag": "重复",
+          "old": "the former carries more weight, because... comfortable environments... improve their bad feelings",
+          "new": "the savings in time and money are both recurring and substantial, while the loss of personal contact can be limited",
+          "note": "第四段重复了第二段的舒适环境，换成真正的比较标准"
+        },
+        {
+          "p": 5,
+          "tag": "对应",
+          "old": "companies implement clear communication guidelines",
+          "new": "employers maintain regular opportunities for personal interaction",
+          "note": "沟通规则只回应沟通效率，没回应孤独；改成定期见面"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "利大于弊",
+          "bad": "outweigh the disadvantages",
+          "good": [
+            "carry greater weight",
+            "the advantages outweigh the drawbacks",
+            "be more substantial"
+          ]
+        },
+        {
+          "cn": "省钱",
+          "bad": "save cost",
+          "good": [
+            "offer practical savings",
+            "reduce rental costs",
+            "spend less on transport"
+          ]
+        },
+        {
+          "cn": "员工",
+          "bad": "workers（反复）",
+          "good": [
+            "employees",
+            "staff",
+            "new recruits",
+            "the workforce"
+          ]
+        },
+        {
+          "cn": "交流减少",
+          "bad": "less communication",
+          "good": [
+            "fewer informal conversations",
+            "weaker workplace relationships",
+            "lose personal contact"
+          ]
+        },
+        {
+          "cn": "可缓解",
+          "bad": "can be solved",
+          "good": [
+            "not inevitable",
+            "can be limited",
+            "be reduced through a hybrid arrangement"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "The strongest argument for remote work is that it offers practical savings to employees and employers alike.",
+          "zh": "远程工作最有力的理由是它给员工和雇主双方都带来实际节省。"
+        },
+        {
+          "en": "Because these savings recur throughout the working week, their value accumulates over time.",
+          "zh": "因为这些节省每周都会重复出现，价值会随时间积累。"
+        },
+        {
+          "en": "These costs should not be dismissed, but nor are they inevitable.",
+          "zh": "这些代价不应被忽视，但也并非不可避免。"
+        },
+        {
+          "en": "On balance, the advantages outweigh the disadvantages, provided that employers treat regular face-to-face interaction as an essential part rather than an optional extra.",
+          "zh": "权衡下来利大于弊，前提是雇主把定期面对面当作必要部分而非可有可无的补充。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "In recent years, working from home has become an established option across many professions. ((Although)) it can weaken day-to-day contact among colleagues, ((I believe)) its benefits, particularly the time and money it saves, {{carry greater weight}} for roles that do not require a physical presence.\n\n((The strongest argument for remote work is that)) it offers {{practical savings to employees and employers alike}}. Without a daily commute, workers {{recover time that would otherwise be spent travelling}}, which can instead be devoted to rest, family responsibilities or {{uninterrupted work}}. They also spend less on transport, while companies with fewer employees on site may rent smaller premises and {{redirect the savings towards pay, training or equipment}}. ((Because these savings recur throughout the working week,)) their value accumulates over time and extends well beyond short-term convenience.\n\n((The main reservation concerns)) the quality of workplace relationships. When most exchanges take place through written messages or scheduled video calls, {{spontaneous questions and informal conversations}} become less frequent. ((This can be particularly difficult for)) new recruits, who often learn by observing experienced colleagues and {{seeking advice as problems arise}}. ((These costs should not be dismissed, but nor are they inevitable.)) A hybrid schedule, with regular days in the office, can preserve opportunities for mentoring and social contact while {{retaining much of the flexibility}} that remote work provides.\n\n((In conclusion,)) remote working does involve genuine social and collaborative costs, especially for employees new to an organisation. ((Nevertheless,)) the savings in time and money are both recurring and substantial, while the loss of personal contact can be limited through a carefully designed hybrid arrangement. ((On balance,)) the advantages outweigh the disadvantages, ((provided that)) employers treat regular face-to-face interaction as {{an essential part rather than an optional extra}}.",
+      "origin": "In recent years, working from home has generated considerable debate regarding its impacts. While this trend indeed brings certain drawbacks, such as a lack of social interaction, I would argue that its advantages, particularly time flexibility and cost savings, far outweigh the disadvantages.\n\nOne clear advantage lies in its high flexibility,which save both the personal and company's cost .Since the remote working can alleviate the commuting stress and save space for the company.Plus,it's beneficial for remote workers to create a more comfortable environment that will reduce their psychological stress and increase their productivity.Many designers and programmers are now working at home to promote their work online illustrates the point.\n\nThe principal drawback is that remote workers can be isolated from other members ,which they have less face-to-face communications. This is largely because working online is inefficient to the communication on project synchronization . A serious limitation is the feeling of lonness at home,may causing some psychological problems for someone who can't adopt to this form.Some comanies has initiated invesgations of psychological health to their remoted emploees,showing the nagative consequences resulted in long-term working at home.\n\nWeighing the convenience of working from home against the psychological stress caused by isolation, the former carries more weight, because once people can freely create the best suitable and comfortable working environments for themselves ,it can improve their bad feelings to some extend. Therefore, the autonomy provided by remote work ultimately outweighs the lack of office interaction.\n\nIn summary, while the lack of face-to-face interaction presents a valid challenge, the advantages regarding time flexibility and reduced commuting stress are far more substantial. It is a modern working style that deserves to be embraced, provided that companies implement clear communication guidelines."
+    },
+    {
+      "id": "gap-year",
+      "date": "2026-12-02",
+      "no": "T2 · 间隔年",
+      "title": "大学前间隔年利大于弊",
+      "topic": "利弊权衡 · 教育",
+      "prompt": "Students should take a gap year before starting university. Do the advantages outweigh the disadvantages?",
+      "wordcnt": "当时只顺逻辑链与模板段落，未贴完整原文",
+      "verdict": [
+        "这篇没贴原文，是当时按利弊型四段式顺出来的逻辑链和模板段落。重点记一条：间隔年最适合用 [[长期的方向收益 对比 短期的过渡成本]]，不是「开阔眼界、放松心情」这种泛好处。",
+        "立场定为 [[有明确计划的间隔年利大于弊，但不应要求所有学生一律参加]]。你后面写第二段，核心就一句：用这一年减少未来几年选错方向的风险。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档、再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "写作前诊断",
+            "why": "利弊题必须告诉读者用什么标准判断哪边更重；泛泛的好处撑不起利大于弊",
+            "up": "比较标准换成长期方向收益 vs 短期过渡成本；立场加「有明确计划」这个前提"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "写作前诊断",
+            "why": "好处段和弊端段要各有一条主线，不能并列堆；让步反驳要对准弊端",
+            "up": "好处主线走「更清楚选专业」，弊端主线走「打断节奏」，反驳手段对准「规划」"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "写作前诊断",
+            "why": "避免 open my eyes / relax 这类泛表达；需要能落到大学学习的准确词",
+            "up": "学 make a better-informed choice / test interests against real experience / interrupt academic momentum"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "写作前诊断",
+            "why": "模板段落本身给了正确骨架，照骨架填内容即可",
+            "up": "Although... I believe...；The strongest argument is that；provided that..."
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "定比较标准",
+            "d": "长期的方向收益 vs 短期的过渡成本，别用开阔眼界这种泛说法"
+          },
+          {
+            "n": 2,
+            "t": "好处段走一条线",
+            "d": "工作或志愿→检验兴趣→选专业更有依据→降低选错方向的风险"
+          },
+          {
+            "n": 3,
+            "t": "弊端归因到无计划",
+            "d": "a poorly planned gap year 才会打断节奏，不要说所有间隔年都让人失去学习能力"
+          },
+          {
+            "n": 4,
+            "t": "反驳手段对准规划",
+            "d": "提前确认入学资格、工作或志愿计划、固定回校日期"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 背景+限定立场",
+          "steps": [
+            "让步：间隔年可能推迟学业进度",
+            "立场：有明确目的时利大于弊，不说所有学生都受益"
+          ],
+          "frame": "((Although)) taking a year out may delay students' academic progress, ((I believe)) its advantages {{carry greater weight}} when the time is used with a clear purpose."
+        },
+        {
+          "n": 2,
+          "label": "第二段 · 核心好处：更清楚选专业",
+          "steps": [
+            "参加工作或志愿服务",
+            "接触真实任务，检验原来的兴趣",
+            "更了解自己适合什么",
+            "选专业时更有依据",
+            "降低入学后选错方向、失去动力、中途换专业的可能",
+            "一年的投入换来整个大学阶段更明确的方向"
+          ],
+          "frame": "((The strongest argument for a gap year is that)) it allows students to {{make better-informed choices}} about university. ((This is largely because)) work or voluntary experience enables them to {{test their interests against real tasks}}."
+        },
+        {
+          "n": 3,
+          "label": "第三段 · 核心弊端+反驳",
+          "steps": [
+            "无明确安排的间隔年",
+            "长期没有阅读写作和定期任务",
+            "学习节奏减弱",
+            "回校更难适应课程要求，还晚一年毕业",
+            "但规划能控制：确认入学资格、工作计划、固定回校日期"
+          ],
+          "frame": "((The main reservation is that)) a poorly planned gap year may {{interrupt academic momentum}} and delay graduation. ((However, these costs are not inevitable.)) A structured plan and a fixed return date can give the year direction."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 明确比较",
+          "steps": [
+            "选专业和学习动力的收益可持续整个大学阶段",
+            "延迟毕业、不适应主要是短期问题",
+            "短期问题可通过规划缓解",
+            "有明确计划和目标回校日期时，利大于弊"
+          ],
+          "frame": "((In conclusion,)) the delay and loss of momentum are {{short-term and manageable}}, ((whereas)) better course choices and stronger motivation can {{benefit students throughout their degrees}}."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 2,
+          "tag": "泛化",
+          "old": "open my eyes / broaden horizons",
+          "new": "make better-informed choices about a degree",
+          "note": "「开阔眼界」太泛，撑不起利大于弊，要落到大学学习"
+        },
+        {
+          "p": 2,
+          "tag": "展开",
+          "old": "take a gap year is relaxing",
+          "new": "test career interests against real experience",
+          "note": "放松不是可论证的好处，改成用实际经历检验兴趣"
+        },
+        {
+          "p": 2,
+          "tag": "例子",
+          "old": "travel around the world",
+          "new": "work in a small company and discover which area suits them",
+          "note": "例子要证明选专业更有依据，旅游证明不了"
+        },
+        {
+          "p": 3,
+          "tag": "归因",
+          "old": "a gap year makes students lose learning ability",
+          "new": "a poorly planned gap year may interrupt academic momentum",
+          "note": "不要说所有间隔年都有害，归因到缺乏规划"
+        },
+        {
+          "p": 3,
+          "tag": "反驳",
+          "old": "travelling can solve all problems",
+          "new": "a structured plan, relevant work and a fixed return date",
+          "note": "反驳手段要对准弊端的成因，也就是规划"
+        },
+        {
+          "p": 4,
+          "tag": "比较",
+          "old": "advantages are more",
+          "new": "short-term and manageable vs benefit students throughout their degrees",
+          "note": "权衡要给标准：短期可控成本对比长期持续收益"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "好处泛说",
+          "bad": "broaden horizons",
+          "good": [
+            "make a better-informed choice",
+            "gain a clearer sense of direction",
+            "test interests against real experience"
+          ]
+        },
+        {
+          "cn": "选专业",
+          "bad": "choose a major",
+          "good": [
+            "make an informed choice about a degree",
+            "commit to a particular course",
+            "enter an unsuitable course"
+          ]
+        },
+        {
+          "cn": "打断学习",
+          "bad": "stop studying",
+          "good": [
+            "interrupt academic momentum",
+            "lose study momentum",
+            "struggle to return to lectures"
+          ]
+        },
+        {
+          "cn": "有规划",
+          "bad": "well planned",
+          "good": [
+            "a structured gap year",
+            "with specific goals",
+            "a fixed return date"
+          ]
+        },
+        {
+          "cn": "短期问题",
+          "bad": "short-term problems",
+          "good": [
+            "short-term and manageable",
+            "temporary setbacks",
+            "can be limited by planning"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "The value of a gap year lies not in resting for a year, but in using that year to reduce the risk of choosing the wrong direction for years to come.",
+          "zh": "间隔年的价值不在于休息一年，而在于用这一年减少未来几年选错方向的风险。"
+        },
+        {
+          "en": "Work or voluntary experience enables students to test their interests against real tasks before committing to a particular course.",
+          "zh": "工作或志愿经历让学生在选择某门课程之前，用真实任务检验自己的兴趣。"
+        },
+        {
+          "en": "A poorly planned gap year may interrupt academic momentum and delay graduation.",
+          "zh": "缺乏规划的间隔年可能打断学习节奏并推迟毕业。"
+        },
+        {
+          "en": "The advantages outweigh the disadvantages, provided that the year has specific goals and a fixed return date.",
+          "zh": "只要这一年有明确目标和固定回校日期，利就大于弊。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "((Although)) taking a year out may delay students' academic progress, ((I believe)) its advantages {{carry greater weight}} when the time is used with a clear purpose.\n\n((The strongest argument for a gap year is that)) it allows students to {{make better-informed choices about university}}. ((This is largely because)) work or voluntary experience enables them to {{test their interests against real tasks}} before committing to a particular course. ((For example,)) a student interested in business could work in a small company and discover which area suits them before choosing a degree. ((This demonstrates that)) a gap year may reduce the risk of {{entering an unsuitable course and changing direction later}}.\n\n((The main reservation is that)) a poorly planned gap year may {{interrupt academic momentum}} and delay graduation. ((When)) students spend a year without regular study or clear goals, ((they may)) find it harder to return to lectures, reading and deadlines. ((However, these costs are not inevitable.)) A structured plan, relevant work experience and a fixed return date can give the year direction while limiting the loss of academic momentum.\n\n((In conclusion,)) the delay and loss of momentum associated with a gap year are {{short-term and manageable}}, ((whereas)) better course choices and stronger motivation can {{benefit students throughout their degrees}}. ((The advantages therefore outweigh the disadvantages, provided that)) the year has specific goals and a fixed return date.",
+      "origin": "（这一篇当时只顺了逻辑链和按利弊型模板排的四段骨架，没有贴出你的完整原文，所以这里不伪造原文。参考上面的逻辑链和范文，自己写一遍再对照。）"
     }
   ]
 }
