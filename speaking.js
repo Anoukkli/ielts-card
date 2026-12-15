@@ -9,6 +9,8 @@
   var TOTAL = 164;
   var DATA = null, ST = null;
   var CUR = null; // { part, group, k, card }
+  var EDIT = null; // 正在编辑的示范草稿 [{ r, t }]
+  var LAST_TA = null; // 编辑时最后聚焦的文本框
 
   function appEl() { return document.getElementById('app'); }
   function $(s, r) { return (r || document).querySelector(s); }
@@ -32,12 +34,107 @@
     if (ST) return;
     try { ST = JSON.parse(localStorage.getItem(KEY) || 'null') || {}; } catch (e) { ST = {}; }
     if (!ST.mark) ST.mark = {};
+    if (!ST.demo || typeof ST.demo !== 'object') ST.demo = {};
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) { toast('存不进去：检查浏览器存储设置'); }
   }
   function isMarked(id) { return !!ST.mark[id]; }
   function markedCount() { return Object.keys(ST.mark).length; }
+
+  /* ---------------- edited demo ---------------- */
+  function cardSegs(c) {
+    var e = ST && ST.demo && ST.demo[c.id];
+    if (e && e.length && typeof e[0].t === 'string') return e;
+    return c.segs || [];
+  }
+  function hasEdit(id) {
+    var e = ST && ST.demo && ST.demo[id];
+    return !!(e && e.length);
+  }
+  function fireInput(ta) {
+    var ev;
+    try { ev = new Event('input', { bubbles: true }); }
+    catch (e) { ev = document.createEvent('Event'); ev.initEvent('input', true, true); }
+    ta.dispatchEvent(ev);
+  }
+  function growTA(ta) {
+    try {
+      ta.style.height = 'auto';
+      var h = ta.scrollHeight;
+      ta.style.height = (h > 40 ? h + 2 : 72) + 'px';
+    } catch (e) {}
+  }
+  // 选区落在 **…** 或 __…__ 里面时，自动扩到整块
+  function expandToWrapped(v, s, e) {
+    for (var n = 0; n < 4; n++) {
+      var pre = v.slice(0, s), post = v.slice(e);
+      var pair = null;
+      ['**', '__'].forEach(function (m) {
+        if (pair) return;
+        var opens = pre.split(m).length - 1;
+        if (opens % 2 === 1) {
+          var io = pre.lastIndexOf(m);
+          var ic = post.indexOf(m);
+          if (io >= 0 && ic >= 0) pair = [io, e + ic + m.length];
+        }
+      });
+      if (!pair) break;
+      s = pair[0]; e = pair[1];
+    }
+    return [s, e];
+  }
+  function wrapSel(ta, mark) {
+    if (!ta) { toast('先点一下要改的那一段'); return; }
+    var v = ta.value, s = ta.selectionStart, e = ta.selectionEnd;
+    if (s === e) { toast('先选中要标记的文字，再点按钮'); return; }
+    var ex = expandToWrapped(v, s, e);
+    s = ex[0]; e = ex[1];
+    var before = v.slice(0, s), mid = v.slice(s, e), after = v.slice(e);
+    var outer = '';
+    if (mid.length >= 4 && mid.slice(0, 2) === '**' && mid.slice(-2) === '**') outer = '**';
+    else if (mid.length >= 4 && mid.slice(0, 2) === '__' && mid.slice(-2) === '__') outer = '__';
+    var plain = mid.replace(/\*\*|__/g, '');
+    var out = outer === mark ? (before + plain + after) : (before + mark + plain + mark + after);
+    ta.value = out;
+    var cs = before.length + (outer === mark ? 0 : mark.length);
+    try { ta.focus(); ta.setSelectionRange(cs, cs + plain.length); } catch (err) {}
+    fireInput(ta);
+  }
+  function clearSel(ta) {
+    if (!ta) { toast('先点一下要改的那一段'); return; }
+    var v = ta.value, s = ta.selectionStart, e = ta.selectionEnd;
+    if (s === e) { toast('先选中要清除标记的文字'); return; }
+    var ex = expandToWrapped(v, s, e);
+    s = ex[0]; e = ex[1];
+    var before = v.slice(0, s), mid = v.slice(s, e), after = v.slice(e);
+    var plain = mid.replace(/\*\*|__/g, '');
+    ta.value = before + plain + after;
+    try { ta.focus(); ta.setSelectionRange(before.length, before.length + plain.length); } catch (err) {}
+    fireInput(ta);
+  }
+  function saveEdit() {
+    if (!EDIT || !CUR) return;
+    var id = CUR.card.id, orig = CUR.card.segs || [];
+    var segs = EDIT.segs.map(function (x) { return { r: x.r, t: String(x.t).replace(/\s+$/, '') }; });
+    var same = segs.length === orig.length && segs.every(function (x, i) {
+      return x.r === orig[i].r && x.t.trim() === String(orig[i].t).trim();
+    });
+    if (same) delete ST.demo[id]; else ST.demo[id] = segs;
+    save();
+    EDIT = null; LAST_TA = null;
+    renderCard(false);
+    toast(same ? '和原版一样，没有保存' : '示范已保存（只存在这台设备）');
+  }
+  function resetEdit() {
+    if (!CUR) return;
+    if (window.confirm && !window.confirm('恢复成原来的示范？你改的内容会丢掉。')) return;
+    delete ST.demo[CUR.card.id];
+    save();
+    EDIT = null; LAST_TA = null;
+    renderCard(false);
+    toast('已恢复原版');
+  }
 
   /* ---------------- data ---------------- */
   async function ensureData() {
@@ -96,6 +193,7 @@
   /* ---------------- hub ---------------- */
   async function open(hash) {
     load();
+    EDIT = null; LAST_TA = null;
     var ok = await ensureData();
     if (!ok) return;
     var hs = String(hash || '');
@@ -184,6 +282,7 @@
   /* ---------------- card ---------------- */
   function openIn(part, group, k) {
     stopSpeak();
+    EDIT = null; LAST_TA = null;
     var list = cardsOf(part, group);
     if (k < 0 || k >= list.length) return;
     CUR = { part: part, group: group, k: k, list: list, card: list[k] };
@@ -192,6 +291,7 @@
 
   function openLinear(id) {
     stopSpeak();
+    EDIT = null; LAST_TA = null;
     var list = DATA.cards;
     var k = 0;
     for (var i = 0; i < list.length; i++) { if (list[i].id === id) { k = i; break; } }
@@ -201,6 +301,7 @@
 
   function renderCard(masked) {
     var c = CUR.card, list = CUR.list, k = CUR.k;
+    if (EDIT) masked = false;
     var chain = (c.chain || []).map(function (n, i) {
       return '<span class="sp-step"><b>' + esc(roleTag(n.r)) + '</b>' +
         (n.c ? '<em>' + esc(n.c) + '</em>' : '') + '</span>';
@@ -219,10 +320,49 @@
         (x.w ? '<div class="sp-cw">' + esc(x.w) + '</div>' : '') + '</div>';
     }).join('');
 
-    var segs = (c.segs || []).map(function (s) {
-      return '<div class="sp-seg"><div class="sp-role">' + esc(roleTag(s.r)) + '</div>' +
-        '<div class="sp-txt">' + fmt(s.t) + '</div></div>';
-    }).join('');
+    var edited = hasEdit(c.id);
+    var segsData = EDIT ? EDIT.segs : cardSegs(c);
+    var demoHtml, navHtml = '';
+
+    if (EDIT) {
+      var edSegs = EDIT.segs.map(function (s, i) {
+        return '<div class="sp-edseg"><div class="sp-role">' + esc(roleTag(s.r)) + '</div>' +
+          '<textarea class="sp-ta" data-i="' + i + '" rows="2" spellcheck="false" autocomplete="off" autocapitalize="sentences">' + esc(s.t) + '</textarea></div>';
+      }).join('');
+      demoHtml = '<div class="sp-sec"><div class="sp-k sp-krow">示范 · 编辑中' +
+        '<span class="sp-tools"><button class="sp-eye" id="spCancel2" type="button">取消</button></span></div>' +
+        '<div class="sp-editor" id="spEditor">' +
+        '<div class="sp-edbar"><span class="sp-edhint">先在下面选中文字，再点：</span>' +
+        '<button class="sp-chipbtn" id="spHl" type="button">重点</button>' +
+        '<button class="sp-chipbtn" id="spTpl" type="button">模板</button>' +
+        '<button class="sp-chipbtn" id="spClr" type="button">清除</button></div>' +
+        '<div class="sp-edsegs">' + edSegs + '</div>' +
+        '<div class="sp-eda">' +
+        '<button class="sp-btn2 primary" id="spSave" type="button">保存修改</button>' +
+        '<button class="sp-btn2" id="spCancel" type="button">取消</button>' +
+        (edited ? '<button class="sp-btn2 danger" id="spReset" type="button">恢复原版</button>' : '') +
+        '</div>' +
+        '<div class="sp-tip">**文字** = 重点表达（橙色加粗）；__文字__ = 模板句（下划线）。保存后只改这台设备上的示范。</div>' +
+        '</div></div>';
+    } else {
+      var segs = segsData.map(function (s) {
+        return '<div class="sp-seg"><div class="sp-role">' + esc(roleTag(s.r)) + '</div>' +
+          '<div class="sp-txt">' + fmt(s.t) + '</div></div>';
+      }).join('');
+      demoHtml = '<div class="sp-sec"><div class="sp-k sp-krow">示范' + (edited ? ' · 已编辑' : '') +
+        '<span class="sp-tools">' +
+        '<button class="sp-eye" id="spMask">' + (masked ? '显示示范' : '遮住示范') + '</button>' +
+        '<button class="sp-eye" id="spPlay">▶ 听</button>' +
+        '<button class="sp-eye" id="spEdit">✎ 编辑</button>' +
+        '</span></div>' +
+        '<div class="sp-demo' + (masked ? ' masked' : '') + '" id="spDemo">' + segs + '</div>' +
+        (masked ? '<div class="sp-masktip">先照逻辑链自己说一遍，再点这里看示范</div>' : '') + '</div>';
+      navHtml = '<div class="sp-nav">' +
+        '<button class="sp-navbtn" id="spPrev"' + (k <= 0 ? ' disabled' : '') + '>‹ 上一题</button>' +
+        '<button class="sp-navbtn mark' + (isMarked(c.id) ? ' on' : '') + '" id="spMark">' + (isMarked(c.id) ? '✓ 已背' : '标为已背') + '</button>' +
+        '<button class="sp-navbtn" id="spNext"' + (k >= list.length - 1 ? ' disabled' : '') + '>下一题 ›</button>' +
+      '</div>';
+    }
 
     appEl().innerHTML =
       top(c.id, (k + 1) + ' / ' + list.length) +
@@ -238,22 +378,42 @@
       '<div class="sp-sec"><div class="sp-k">纠错 · ' + (c.corr || []).length + ' 处</div>' +
         '<div class="sp-corr">' + corr + '</div></div>' +
 
-      '<div class="sp-sec"><div class="sp-k sp-krow">示范' +
-        '<span class="sp-tools"><button class="sp-eye" id="spMask">' + (masked ? '显示示范' : '遮住示范') + '</button>' +
-        '<button class="sp-eye" id="spPlay">▶ 听</button></span></div>' +
-        '<div class="sp-demo' + (masked ? ' masked' : '') + '" id="spDemo">' + segs + '</div>' +
-        (masked ? '<div class="sp-masktip">先照逻辑链自己说一遍，再点这里看示范</div>' : '') + '</div>' +
-
-      '<div class="sp-nav">' +
-        '<button class="sp-navbtn" id="spPrev"' + (k <= 0 ? ' disabled' : '') + '>‹ 上一题</button>' +
-        '<button class="sp-navbtn mark' + (isMarked(c.id) ? ' on' : '') + '" id="spMark">' + (isMarked(c.id) ? '✓ 已背' : '标为已背') + '</button>' +
-        '<button class="sp-navbtn" id="spNext"' + (k >= list.length - 1 ? ' disabled' : '') + '>下一题 ›</button>' +
-      '</div>';
+      demoHtml + navHtml;
 
     bindBack(function () {
+      if (EDIT) {
+        if (window.confirm && !window.confirm('放弃正在编辑的内容？')) return;
+        EDIT = null; LAST_TA = null;
+      }
       if (CUR.group != null) renderList(CUR.part, CUR.group);
       else renderHub();
     });
+
+    if (EDIT) {
+      LAST_TA = null;
+      $$('.sp-ta').forEach(function (ta) {
+        var i = +ta.getAttribute('data-i');
+        ta.addEventListener('input', function () {
+          EDIT.segs[i].t = ta.value;
+          growTA(ta);
+        });
+        ['focus', 'click', 'keyup', 'select', 'touchend'].forEach(function (ev) {
+          ta.addEventListener(ev, function () { LAST_TA = ta; });
+        });
+        growTA(ta);
+      });
+      document.getElementById('spHl').onclick = function () { wrapSel(LAST_TA, '**'); };
+      document.getElementById('spTpl').onclick = function () { wrapSel(LAST_TA, '__'); };
+      document.getElementById('spClr').onclick = function () { clearSel(LAST_TA); };
+      document.getElementById('spSave').onclick = saveEdit;
+      document.getElementById('spCancel').onclick = function () { EDIT = null; LAST_TA = null; renderCard(false); };
+      var c2 = document.getElementById('spCancel2');
+      if (c2) c2.onclick = function () { EDIT = null; LAST_TA = null; renderCard(false); };
+      var rst = document.getElementById('spReset');
+      if (rst) rst.onclick = resetEdit;
+      return;
+    }
+
     var prev = document.getElementById('spPrev'), next = document.getElementById('spNext');
     prev.onclick = function () { if (CUR.k > 0) step(-1); };
     next.onclick = function () { if (CUR.k < CUR.list.length - 1) step(1); };
@@ -265,6 +425,11 @@
     };
     document.getElementById('spMask').onclick = function () { renderCard(!masked); };
     document.getElementById('spPlay').onclick = playDemo;
+    document.getElementById('spEdit').onclick = function () {
+      EDIT = { segs: cardSegs(c).map(function (s) { return { r: s.r, t: String(s.t) }; }) };
+      LAST_TA = null;
+      renderCard(false);
+    };
     if (masked) {
       document.getElementById('spDemo').onclick = function () { renderCard(false); };
     }
@@ -272,6 +437,7 @@
 
   function step(d) {
     stopSpeak();
+    EDIT = null; LAST_TA = null;
     var k = CUR.k + d;
     if (k < 0 || k >= CUR.list.length) return;
     CUR.k = k; CUR.card = CUR.list[k];
@@ -280,7 +446,7 @@
 
   function playDemo() {
     try { speechSynthesis.cancel(); } catch (e) {}
-    var text = CUR.card.segs.map(function (s) { return plain(s.t); }).join(' ');
+    var text = cardSegs(CUR.card).map(function (s) { return plain(s.t); }).join(' ');
     try {
       var u = new SpeechSynthesisUtterance(text);
       u.lang = 'en-US'; u.rate = 0.92;
@@ -331,7 +497,7 @@
       '.sp-sec{margin-top:16px}',
       '.sp-k{font-size:11px;color:var(--dim);letter-spacing:.08em;margin-bottom:7px}',
       '.sp-krow{display:flex;align-items:center;justify-content:space-between}',
-      '.sp-tools{display:flex;gap:6px}',
+      '.sp-tools{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}',
       '.sp-eye{border:1px solid var(--line);background:var(--card2);color:var(--dim);border-radius:999px;padding:4px 10px;font-size:11px;font-family:inherit;letter-spacing:0}',
       '.sp-chain{display:flex;flex-wrap:wrap;align-items:center;gap:5px 4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}',
       '.sp-step{display:inline-flex;flex-direction:column;background:var(--card2);border-radius:9px;padding:5px 9px;line-height:1.35}',
@@ -356,6 +522,19 @@
       '.sp-demo.masked .sp-txt{filter:blur(7px);opacity:.25;user-select:none}',
       '.sp-demo.masked .sp-seg{cursor:pointer}',
       '.sp-masktip{font-size:11.5px;color:var(--dim);text-align:center;margin-top:8px}',
+      '.sp-editor{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px 12px}',
+      '.sp-edbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px;position:sticky;top:0;z-index:4;background:var(--card);padding:4px 0}',
+      '.sp-edhint{font-size:11px;color:var(--dim);margin-right:2px}',
+      '.sp-chipbtn{border:1px solid var(--line);background:var(--card2);color:var(--fg);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:600;font-family:inherit}',
+      '.sp-chipbtn:active{transform:scale(.96)}',
+      '.sp-edseg{padding:8px 0;border-bottom:1px dashed var(--line)}',
+      '.sp-edseg:last-child{border-bottom:0}',
+      '.sp-ta{display:block;width:100%;box-sizing:border-box;min-height:72px;resize:vertical;border:1px solid var(--line);background:var(--card2);color:var(--fg);border-radius:10px;padding:9px 11px;font-size:16px;line-height:1.65;font-family:inherit}',
+      '.sp-ta:focus{outline:none;border-color:var(--accent)}',
+      '.sp-eda{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}',
+      '.sp-btn2{flex:1;min-width:88px;border:1px solid var(--line);background:var(--card2);color:var(--fg);border-radius:12px;padding:11px 8px;font-size:14px;font-weight:600;font-family:inherit}',
+      '.sp-btn2.primary{background:var(--accent);border-color:var(--accent);color:#fff}',
+      '.sp-btn2.danger{color:var(--bad)}',
       '.sp-nav{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px;margin:18px 0 4px}',
       '.sp-navbtn{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:14px;padding:12px 6px;font-size:13px;font-weight:600;font-family:inherit}',
       '.sp-navbtn:disabled{opacity:.35}',
