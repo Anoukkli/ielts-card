@@ -11,6 +11,7 @@
   var UNIV = null, UM_FILTER = ''; // P3 万能思路（universal.json）
   var CUR = null; // { part, group, k, card, backFn }
   var EDIT = null; // 正在编辑的示范草稿 [{ r, t }]
+  var PLAYING = false; // ▶听 是否播放中
   var LAST_TA = null; // 编辑时最后聚焦的文本框
 
   function appEl() { return document.getElementById('app'); }
@@ -28,7 +29,11 @@
     clearTimeout(t._sp);
     t._sp = setTimeout(function () { t.classList.remove('show'); }, 2200);
   }
-  function stopSpeak() { try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {} }
+  function stopSpeak() {
+    if (window.TTS) { window.TTS.stop(); } else { try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {} }
+    var b = document.getElementById('spPlay');
+    if (b) { b.textContent = '▶ 听'; b.classList.remove('on'); }
+  }
 
   /* ---------------- state ---------------- */
   function load() {
@@ -657,13 +662,28 @@
   }
 
   function playDemo() {
-    try { speechSynthesis.cancel(); } catch (e) {}
+    var b = document.getElementById('spPlay');
+    if (PLAYING) { stopSpeak(); PLAYING = false; return; }
     var text = cardSegs(CUR.card).map(function (s) { return plain(s.t); }).join(' ');
-    try {
-      var u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-US'; u.rate = 0.92;
-      speechSynthesis.speak(u);
-    } catch (e) { toast('这台设备不支持朗读'); }
+    PLAYING = true;
+    if (b) { b.textContent = '■ 停'; b.classList.add('on'); }
+    function end() {
+      PLAYING = false;
+      var bb = document.getElementById('spPlay');
+      if (bb) { bb.textContent = '▶ 听'; bb.classList.remove('on'); }
+    }
+    if (window.TTS) {
+      window.TTS.speak(text, { id: CUR.card.id, onEnd: end });
+      var cfg = window.TTS.getConfig();
+      toast('正在播放' + (cfg.voice === 'uk' ? '英式' : '美式') + '神经语音 · 设置里可切换');
+    } else {
+      try {
+        speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-US'; u.rate = 0.92; u.onend = end;
+        speechSynthesis.speak(u);
+      } catch (e) { end(); toast('这台设备不支持朗读'); }
+    }
   }
 
   function bindBack(fn) {
@@ -711,6 +731,7 @@
       '.sp-krow{display:flex;align-items:center;justify-content:space-between}',
       '.sp-tools{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}',
       '.sp-eye{border:1px solid var(--line);background:var(--card2);color:var(--dim);border-radius:999px;padding:4px 10px;font-size:11px;font-family:inherit;letter-spacing:0}',
+      '.sp-eye.on{background:var(--accent);border-color:var(--accent);color:#fff}',
       '.sp-chain{display:flex;flex-wrap:wrap;align-items:center;gap:5px 4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}',
       '.sp-step{display:inline-flex;flex-direction:column;background:var(--card2);border-radius:9px;padding:5px 9px;line-height:1.35}',
       '.sp-step b{font-size:12.5px;font-weight:700;color:var(--fg)}',
