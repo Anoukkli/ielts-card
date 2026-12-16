@@ -2,6 +2,443 @@
   "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
+      "id": "child-obesity",
+      "date": "2026-12-16",
+      "no": "T02 · 儿童肥胖",
+      "title": "儿童肥胖是否应由政府解决",
+      "topic": "部分同意 · 健康/政府",
+      "prompt": "Some people believe that childhood obesity should be tackled by governments. To what extent do you agree or disagree?",
+      "wordcnt": "原文四段 · 300 词（开头 66 / 主体 78·92 / 结论 64）",
+      "verdict": [
+        "四段结构和「部分同意」的立场都立住了：政府改食品和运动环境，家庭和学校管每天的餐桌和操场，结论落在三方互补。Admittedly → However 这组让步转折这次用对了，因为你先承认政府有责任，再转到「但它管不到每天的选择」，这个层次不用改。拖分的主要是语言层：拼写错得密（[[surrouded]]、[[avlible]]、[[strenthens]]、[[resbonsibilities]]、[[resbosibility]]、[[habbits]]），主谓一致和词形不对（[[routines ... lies]]、[[will be weaken]]、[[should be complement]]、[[should be responsible to]]），搭配立不住（[[positive environment]]、[[take a firm belief]]、[[sports equipments]]、[[living conditions]]、[[lead children toward health]]），第 1 段 [[not only ... but also should]] 前后主语不一致，第 3 段开头用逗号把两个独立句拼在一起。",
+        "最短提分路径：先清拼写（[[surrouded]]→{{surroundings}}，[[avlible]]→{{available}}，[[strenthens]]→{{strengthens}}，[[resbonsibilities]]→{{responsibilities}}，[[resbosibility]]→{{responsibility}}，[[habbits]]→{{habits}}）。再修主谓一致和词形（[[routines ... lies]]→{{lie}}，[[will be weaken]]→{{will be weakened}}，[[should be complement]]→{{should complement}}）。然后把两个硬搭配改掉，[[responsible to the childhood obesity]]→{{responsible for tackling childhood obesity}}，[[positive environment]]→{{the environment in which children make choices}}。第 1 段把 not only 后半句补全主语，第 3 段首句拆成两句并把 [[will be weaken]] 一并修掉。开头和结论各补一句点明「政府必要但不充分」，TR 就能从 6 上到 6.5–7。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回评分标准，先看哪一档，再看出路，最后按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6.5",
+            "why": "四段都有任务，部分同意的立场明确，第 2 段落到监管、标准和学校餐与运动设施，第 3 段落到家庭和学校的具体动作，全文 300 词达标。但「to what extent」的程度没有直接说出来，开头用 lead children toward health 收尾，立场说得虚；第 3 段后果句 If families maintained ... will be weakened 时态混乱，削弱了论证力度。",
+            "up": "开头明确程度，I partly agree, because governments can reshape the environment but cannot control daily choices；第 3 段把后果写实，If families keep unhealthy habits, even a well-funded policy will lose much of its effect；结论补一句 government action is necessary but not sufficient，回扣题目。"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6.5",
+            "why": "四段层次清楚，衔接词在位（Admittedly / However / Therefore / For instance / Moreover / In conclusion），最后一段 Families and schools then turn those conditions into daily habits 接得很顺。丢分在句间关系用逗号硬拼，第 3 段开头 routines ... schools, it's the practical actions ... 两个独立句只用逗号连接；第 1 段 not only 之后 but also should 缺主语，读成政府自己又行动一次；全文标点后基本不空格，增加阅读障碍。",
+            "up": "第 3 段首句用 and / 分号拆开，并补 these are 指代；not only 倒装只作用于前半句，后半句补 but families and schools should also ...；全文逗号、句号后统一加一个空格；保留 Admittedly / However 这组让步转折。"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 5.5",
+            "why": "有 obesity、rigorous industry standards、physical and cognitive growth、balanced diet、set a good example 这些准学术表达；但拼写错误成片（surrouded / avlible / strenthens / resbonsibilities / resbosibility / habbits），自造词和错配多（healthy-oriented environment、positive environment、sports equipments、living conditions、take a firm belief、should be complement、lead children toward health），governments 和 daily 反复出现。",
+            "up": "清拼写；固定几组搭配，responsible for tackling childhood obesity、a supportive environment、hold the view that、sports facilities、turn conditions into daily habits、should complement each other；用 the authorities / policymakers / public bodies 换 governments，用 routine 换部分 daily。"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5.5",
+            "why": "主谓一致（routines ... lies 用 lie）、被动语态（will be weaken 缺 -ed）、be + 动词原形（should be complement）、not only 倒装后的并列结构、if 虚拟与 will 混用，都是 6 分以下的硬伤；另外句号后不大写（one another.governments）、标点后不空格反复出现。",
+            "up": "逐句查主谓一致和被动；should 后直接跟动词原形；If 条件句二选一，真实条件用 keep ... will be，虚拟条件用 kept ... would be；not only 后半句补主语；句号后首字母大写、逗号后加空格。"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "清拼写",
+            "d": "surrouded→surroundings；avlible→available；strenthens→strengthens；resbonsibilities→responsibilities；resbosibility→responsibility；habbits→habits。最便宜也最显眼，先改这个。"
+          },
+          {
+            "n": 2,
+            "t": "修主谓一致与词形",
+            "d": "routines ... lies→lie；will be weaken→will be weakened；should be complement→should complement；when three act→when all three act；one another.governments→one another. Governments。"
+          },
+          {
+            "n": 3,
+            "t": "换掉立不住的搭配",
+            "d": "responsible to→responsible for tackling；positive environment→the environment in which children make choices；take a firm belief→hold the view；sports equipments→sports facilities；living conditions→the conditions in which children eat and exercise；lead children toward health→guide children towards healthier habits。"
+          },
+          {
+            "n": 4,
+            "t": "拆逗号拼接、补全 not only",
+            "d": "第 3 段首句拆成两句（and these are the practical actions that governments cannot regulate day by day）；第 1 段 not only 后半句补 but families and schools should also take action；全文标点后空格。"
+          },
+          {
+            "n": 5,
+            "t": "收束开头与结论",
+            "d": "开头点明 partly agree 的程度；第 3 段后果句改 If families keep unhealthy habits, the effect of public policy will be weakened；结论补一句 government action is necessary but not sufficient，回扣 to what extent。"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 亮出部分同意",
+          "steps": [
+            "儿童肥胖同时牵涉饮食、运动和食品环境，不是单一原因",
+            "政府能改环境：限制营销、规范标签、改善学校餐和运动设施",
+            "但家庭和学校决定每天吃什么、动不动",
+            "所以只是部分同意：政府有责任，但不能替代日常选择"
+          ],
+          "frame": "((While)) some people hold the view that childhood obesity should be tackled by governments, ((I would argue that)) public policy can only {{reshape the environment in which children make choices}}. Governments can restrict marketing and set standards, ((but)) they cannot {{determine what a child eats at home or whether exercise becomes a daily habit}}."
+        },
+        {
+          "n": 2,
+          "label": "主体一 · 政府能改环境",
+          "steps": [
+            "个人选择受周围食品和运动环境影响",
+            "政府能限制向儿童营销高糖食品、要求更清楚的标签",
+            "能出资改善学校餐和运动设施，让健康选择更容易、更便宜",
+            "环境改好，健康选择才成为默认选项，政府不能把责任全推给个人"
+          ],
+          "frame": "((The primary justification for government action is that)) individual choices are {{shaped by the surrounding food and activity environment}}. ((By restricting the marketing of high-sugar foods to children, requiring clearer labels and funding school meals and sports facilities,)) governments can {{make healthy options easier and more affordable}}. ((Once the environment changes,)) the healthier choice becomes the {{default rather than the difficult option}}."
+        },
+        {
+          "n": 3,
+          "label": "主体二 · 但政府管不到每天的餐桌和操场",
+          "steps": [
+            "孩子每天吃什么、是否运动，主要发生在家庭和学校",
+            "政府无法逐餐监督，也管不了放学后的时间",
+            "家庭若维持不良习惯，公共政策效果会被削弱",
+            "家庭和学校必须把规则落成日常行为，政策才真正生效"
+          ],
+          "frame": "((However,)) most meals are eaten at home and most free time is spent away from public supervision, ((so)) no ministry can {{check what goes into a child's plate every evening}}. ((If families keep unhealthy habits,)) even a well-funded policy will {{lose much of its effect}}. Families and schools therefore have to {{turn the conditions created by policy into daily routines}}, because rules only work when someone {{acts on them every day}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 三方互补，政府必要但不充分",
+          "steps": [
+            "三方责任不同，是互补不是互相替代",
+            "政府负责创造健康食品环境：监管营销、设标准、出资学校设施",
+            "家庭和学校把条件变成孩子每天保持的习惯",
+            "任何一方都做不好别人的活，三方一起才最有效"
+          ],
+          "frame": "((In conclusion,)) the responsibilities of the three parties are {{different but complementary rather than interchangeable}}. Governments {{create a healthier food environment}} by regulating marketing, setting standards and funding school facilities, ((while)) families and schools {{turn those conditions into daily habits a child keeps}}. ((Neither side can do the other's work well,)) so responsibility for children's health is {{strongest when all three act at the same time}}. Government action is therefore {{necessary but not sufficient}}."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "children's obesity",
+          "new": "childhood obesity",
+          "note": "题目和固定说法都是 childhood obesity，children's obesity 生硬；后文想换词可用 obesity among children。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "the issue of children's obesity has become an increasingly severe phenomenon",
+          "new": "childhood obesity has become an increasingly serious problem",
+          "note": "issue 和 phenomenon 叠在一起，语义重复；phenomenon 指「现象」，讲严重程度用 serious problem 更自然，也顺手去掉重复的 children's obesity。"
+        },
+        {
+          "p": 1,
+          "tag": "词形",
+          "old": "generated considerable debates",
+          "new": "generated considerable debate",
+          "note": "表示「大量讨论」时 debate 不可数，不加 s；想说多场辩论用 heated debates。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "ought to be responsible to the childhood obesity",
+          "new": "ought to be responsible for tackling childhood obesity",
+          "note": "responsible to sb 是对某人负责，对某事负责用 responsible for；for 后面接名词，所以要补 tackling / dealing with；childhood obesity 前不加 the。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "Some people take a firm belief that",
+          "new": "Some people hold the view that",
+          "note": "take a belief 不成立；hold a belief / hold the view that 才自然，firm 在这里是多余修饰。"
+        },
+        {
+          "p": 1,
+          "tag": "用词",
+          "old": "improve the positive environment",
+          "new": "improve the environment in which children make choices",
+          "note": "positive 是「积极的、正面的」，不是「好的环境」；直接把环境说清楚，和题目的环境因素扣上。"
+        },
+        {
+          "p": 1,
+          "tag": "句式",
+          "old": "families and schools but also should take actions",
+          "new": "but families and schools should also take action",
+          "note": "not only 放句首时倒装只管前半句，but 后面是另一个分句，要重新给主语 families and schools，否则 but also should 读成政府又行动一次；take action 的 action 不可数。"
+        },
+        {
+          "p": 1,
+          "tag": "中式",
+          "old": "lead children toward health",
+          "new": "guide children towards healthier habits",
+          "note": "lead sb toward health 是中式直译；health 是状态不是方向，towards healthier habits / a healthier lifestyle 才落地。"
+        },
+        {
+          "p": 1,
+          "tag": "标点",
+          "old": "society,the ... environment,families ... obesity.Some",
+          "new": "society, the ... environment, families ... obesity. Some",
+          "note": "逗号和句号后要空一格；这是书面格式问题，不改也影响阅读判断。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "creating a healthy-oriented environment",
+          "new": "creating a supportive environment",
+          "note": "healthy-oriented 是自造合成词，母语者不这样说；用 supportive environment 或 an environment that supports healthy choices。"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "the personal choice is easier to be influenced by",
+          "new": "individual choices are shaped by",
+          "note": "泛指「个人选择」用复数；is easier to be influenced 多绕了一层，直接用 are shaped by / are affected by 更稳。"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "surrouded atmosphere",
+          "new": "surroundings",
+          "note": "surround 拼错成 surrouded；atmosphere 指氛围，这里指孩子身边的环境，用 surroundings。"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "including the advertisements,the rules of food industry, and the infrastructure",
+          "new": "including advertising, the rules that govern the food industry, and public infrastructure",
+          "note": "泛指广告用 advertising，不加 the；the rules of food industry 缺冠词且中式，改成 the rules that govern the food industry；infrastructure 泛指不加 the。"
+        },
+        {
+          "p": 2,
+          "tag": "句式",
+          "old": "Effective governance requires continuous monitoring, coupled with rigorous industry standards,which is helpful to reduce the production of unhealthy food",
+          "new": "Effective regulation requires continuous monitoring and rigorous industry standards, which help reduce the availability of unhealthy food",
+          "note": "which 的先行词是 monitoring 和 standards 两件事，谓语用 help；is helpful to reduce 啰嗦；reduce the production 指向生产端，政府更直接管的是让不健康食品更难买到；governance 偏「治理」，这里用 regulation 更具体。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "improving the living conditions of children,like school meals and sports equipments",
+          "new": "improving the conditions in which children eat and exercise, such as school meals and sports facilities",
+          "note": "school meals 和运动设施不是 living conditions（生活条件）；equipment 不可数，sports equipment 指器材，场地设施用 sports facilities；举例用 such as 不用 like。"
+        },
+        {
+          "p": 2,
+          "tag": "语法",
+          "old": "urgently needs the governments' investments and policies",
+          "new": "urgently needs government investment and policies",
+          "note": "government 作定语修饰名词不加所有格 's；investment 表「投入」时不可数，不加 s。"
+        },
+        {
+          "p": 2,
+          "tag": "拼写",
+          "old": "avlible",
+          "new": "available",
+          "note": "拼写错误，应为 available。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "it's avlible for children to have a healthier choice",
+          "new": "it becomes easier for children to make healthier choices",
+          "note": "it's = it is 表状态生硬，政策生效后是「变得更容易」，用 it becomes easier for sb to do；choice 搭配 make，不用 have。"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "the daily eating and sports routines of children lies in families and schools",
+          "new": "the daily eating and sports routines of children lie in families and schools",
+          "note": "主语是 routines 复数，谓语用 lie；lie in = 存在于 / 落在。"
+        },
+        {
+          "p": 3,
+          "tag": "句式",
+          "old": "families and schools, it's the practical actions that governments have no ability to regulate day by day",
+          "new": "families and schools, and these are the practical actions that governments cannot regulate day by day",
+          "note": "两个独立句不能只用逗号连接，加 and these are；it's ... that 强调句口语感强，改成 these are；have no ability to regulate 啰嗦，用 cannot regulate。"
+        },
+        {
+          "p": 3,
+          "tag": "语法",
+          "old": "If families maintained bad habits,the effectiveness of public policies will be weaken",
+          "new": "If families keep unhealthy habits, the effect of public policy will be weakened",
+          "note": "条件句时态混了，maintained 是虚拟过去，will be 是真实将来；这里说一般情况，统一用真实条件 keep ... will be。被动是 weakened，不是 weaken；bad habits 偏口语，用 unhealthy habits；effect 比 effectiveness 直接。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "solidify the foundation of children's daily behaviors",
+          "new": "build the foundation of children's daily habits",
+          "note": "solidify 是「使固化」，用于液体或立场，不接 foundation；基础用 build / lay。behaviors 是行为表现，习惯用 habits。"
+        },
+        {
+          "p": 3,
+          "tag": "拼写",
+          "old": "strenthens",
+          "new": "strengthens",
+          "note": "拼写错误，应是 strengthens（strength + en）。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "organize enough sports classes for regular exercise",
+          "new": "provide sufficient PE lessons so that exercise becomes routine",
+          "note": "学校「开设课程」用 offer / provide，organize classes 偏活动组织；enough 口语，书面用 sufficient / adequate；for regular exercise 目的状语太挤，用 so that 从句写清楚。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "reduces the risks of obesity",
+          "new": "reduces the risk of obesity",
+          "note": "risk of 固定搭配，泛指风险用单数 the risk；risks 指多种具体风险。"
+        },
+        {
+          "p": 3,
+          "tag": "指代",
+          "old": "set a good example for them",
+          "new": "set a good example for children",
+          "note": "them 离先行词 children 远，改名词更清楚；set an example for sb 搭配本身是对的，也可以说 model healthy habits。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "resbonsibilities",
+          "new": "responsibilities",
+          "note": "拼写错误，responsibility 中间是 spons，不是 sons。"
+        },
+        {
+          "p": 4,
+          "tag": "语法",
+          "old": "the resbonsibilities are different and should be complement each other rather than replacing one another",
+          "new": "the responsibilities of the three parties are different and should complement each other rather than replace one another",
+          "note": "should 后接动词原形，be 多余；rather than 后与 complement 并列，用原形 replace；the responsibilities 指代不清，补 of the three parties。"
+        },
+        {
+          "p": 4,
+          "tag": "标点",
+          "old": "one another.governments create",
+          "new": "one another. Governments create",
+          "note": "句号后首字母大写，并空一格。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "daily habbits",
+          "new": "daily habits",
+          "note": "habbit 拼错了，habit 只有一个 b。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "resbosibility",
+          "new": "responsibility",
+          "note": "又拼错一次，responsibility 中间是 spons。"
+        },
+        {
+          "p": 4,
+          "tag": "语法",
+          "old": "when three act at the same time",
+          "new": "when all three act at the same time",
+          "note": "three 单独作主语表人时要加 all / the；all three 指政府、家庭、学校三方。"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "政府",
+          "bad": "governments（全文反复出现）",
+          "good": [
+            "the authorities",
+            "policymakers",
+            "public bodies",
+            "the state"
+          ]
+        },
+        {
+          "cn": "儿童肥胖",
+          "bad": "children's obesity / the childhood obesity",
+          "good": [
+            "childhood obesity",
+            "obesity among children",
+            "the rising rate of childhood obesity"
+          ]
+        },
+        {
+          "cn": "环境",
+          "bad": "healthy-oriented environment / positive environment",
+          "good": [
+            "a supportive environment",
+            "an environment that supports healthy choices",
+            "a healthier food environment"
+          ]
+        },
+        {
+          "cn": "监督 / 管",
+          "bad": "regulate / monitoring（重复）",
+          "good": [
+            "oversee",
+            "supervise",
+            "enforce rules",
+            "keep a check on"
+          ]
+        },
+        {
+          "cn": "日常习惯",
+          "bad": "daily behaviors / daily habits（混用）",
+          "good": [
+            "daily habits",
+            "everyday routines",
+            "patterns of behaviour"
+          ]
+        },
+        {
+          "cn": "学校运动设施",
+          "bad": "sports equipments",
+          "good": [
+            "sports facilities",
+            "playgrounds and gyms",
+            "sports equipment（不可数，指器材）"
+          ]
+        },
+        {
+          "cn": "责任",
+          "bad": "responsibility（结尾连用）",
+          "good": [
+            "duty",
+            "role",
+            "share of the responsibility"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "While some people hold the view that childhood obesity should be tackled by governments, public policy can only reshape the environment in which children make choices.",
+          "zh": "有人主张儿童肥胖应由政府解决，但公共政策能做的只是重塑孩子做选择的环境。"
+        },
+        {
+          "en": "Individual choices are shaped by their surroundings, so governments can make healthy options easier and more affordable by restricting marketing and funding school meals.",
+          "zh": "个人选择受周围环境影响，所以政府可以通过限制营销、出资学校餐，让健康选择更容易、更便宜。"
+        },
+        {
+          "en": "No ministry can check what goes into a child's plate every evening, and if families keep unhealthy habits, even a well-funded policy will lose much of its effect.",
+          "zh": "没有哪个部门能每天晚上检查孩子的餐盘；如果家庭维持不良习惯，再充足的政策投入也会大打折扣。"
+        },
+        {
+          "en": "Families and schools have to turn the conditions created by policy into daily routines, because rules only work when someone acts on them every day.",
+          "zh": "家庭和学校必须把政策创造的条件落成日常习惯，因为规则只有在有人每天执行时才生效。"
+        },
+        {
+          "en": "The responsibilities of the three parties are complementary rather than interchangeable, and responsibility for children's health is strongest when all three act at the same time.",
+          "zh": "三方责任是互补而不是可互换的，三者同时发力时，儿童健康的责任才落实得最好。"
+        }
+      ],
+      "rewrite": "In contemporary society, {{childhood obesity}} has become an increasingly serious problem, which has generated considerable debate over whether governments ought to be responsible for tackling it. ((While)) some people hold the view that it should be solved by governments, ((I would argue that)) public policy can only {{reshape the environment in which children make choices}}. Governments can improve that environment through rules on marketing and labelling, ((but)) they cannot {{determine what a child eats at home or whether exercise becomes a daily habit}}.\n\n((The primary justification for government action is that)) individual choices are shaped by their surroundings, including advertising, the rules that govern the food industry and public infrastructure. ((By combining continuous monitoring with rigorous industry standards,)) effective regulation can {{limit the marketing of high-sugar foods to children}} and make unhealthy products {{less available and less appealing}}. ((Moreover,)) improving the conditions in which children eat and exercise, such as school meals and sports facilities, urgently needs {{government investment and clear policies}}. ((Once these measures are in place,)) it becomes easier for children to {{make healthier choices}}.\n\n((However,)) the daily eating and sports routines of children lie in families and schools, and these are the everyday actions that governments cannot regulate from day to day. ((If families keep unhealthy habits,)) the effect of public policy will be weakened, because no rule can force better choices at home. ((Therefore,)) families and schools have to {{build the foundation of children's daily habits}}. A balanced diet supplies the nutrients children need for physical and cognitive growth, ((while)) schools should provide sufficient PE lessons so that exercise becomes routine and {{reduces the risk of obesity}}. Both parents and teachers can {{set a good example for children}} by following the habits they ask for.\n\n((In conclusion,)) the responsibilities of the three parties are {{different but complementary rather than interchangeable}}. Governments {{create a healthier food environment}} by regulating marketing, setting standards and funding school facilities, ((while)) families and schools {{turn those conditions into daily habits a child keeps}}. ((Neither side can do the other's work well,)) so responsibility for children's health is {{strongest when all three act at the same time}}. Government action is therefore {{necessary but not sufficient}}.",
+      "origin": "In contemporary society,the issue of children's obesity has become an increasingly severe phenomenon, which has generated considerable debates on whether governments ought to be responsible to the childhood obesity.Some people take a firm belief that it should be solved by governments, while I argue that not only should governments improve the positive environment,families and schools but also should take actions to lead children toward health.\n\nAdmittedly,governments play a vital role in creating a healthy-oriented environment for children,since the personal choice is easier to be influenced by surrouded atmosphere,including the advertisements,the rules of food industry, and the infrastructure.Effective governance requires continuous monitoring, coupled with rigorous industry standards,which is helpful to reduce the production of unhealthy food.Moreover, improving the living conditions of children,like school meals and sports equipments,urgently needs the governments' investments and policies.By enforcing these measures,it's avlible for children to have a healthier choice.\n\nHowever, the daily eating and sports routines of children lies in families and schools, it's the practical actions that governments have no ability to regulate day by day.If families maintained bad habits,the effectiveness of public policies will be weaken.Therefore, families and schools must solidify the foundation of children's daily behaviors.For instance,a balanced diet supplies nutrients children need for physical and cognitive growth, while schools should organize enough sports classes for regular exercise that strenthens their bodies and reduces the risks of obesity.Both parents and teachers can set a good example for them.\n\nIn conclusion, the resbonsibilities are different and should be complement each other rather than replacing one another.governments create a healthier food environment by regulating marketing,setting standards and funding school facilities.Families and schools then turn those conditions into daily habbits that a child keeps.Neither side can do the other's work well, and resbosibility for children's health is strongest when three act at the same time.",
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达"
+    },
+    {
       "id": "tech-crime",
       "date": "2026-12-15",
       "no": "T04 · 科技与犯罪",
