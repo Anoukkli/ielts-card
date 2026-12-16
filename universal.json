@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "source": "依据 P3 94 题示范整理；句子全部出自原卡，题号可回卡看整段。P1、P2 是个人题，不用套这套。",
+ "source": "依据 P3 100 题示范整理；句子全部出自原卡，题号可回卡看整段。P1、P2 是个人题，不用套这套。",
  "lead": "P3 新题千变万化，但人做决定的理由就那几本账。听到题，先问一句：这道题在满足 / 消耗哪一本账？",
  "guide": {
   "howTitle": "一题怎么用（主 + 搭 + 例 + 收）",
@@ -342,7 +342,8 @@
     "P3-56",
     "P3-90",
     "P3-91",
-    "P3-92"
+    "P3-92",
+    "P3-97"
    ],
    "secondary": [
     "P3-03",
@@ -364,7 +365,8 @@
     "P3-76",
     "P3-80",
     "P3-82",
-    "P3-84"
+    "P3-84",
+    "P3-98"
    ]
   },
   {
@@ -671,7 +673,9 @@
     "P3-54",
     "P3-65",
     "P3-73",
-    "P3-89"
+    "P3-89",
+    "P3-96",
+    "P3-97"
    ]
   },
   {
@@ -955,7 +959,7 @@
       },
       {
        "q": "P3-46",
-       "t": "stick to something if you find your real passion",
+       "t": "discover what they truly love and pursue their passion in the coming years",
        "topic": "尝试"
       }
      ]
@@ -1090,7 +1094,9 @@
     "P3-77",
     "P3-81",
     "P3-82",
-    "P3-83"
+    "P3-83",
+    "P3-98",
+    "P3-99"
    ],
    "secondary": [
     "P3-04",
@@ -1117,7 +1123,9 @@
     "P3-70",
     "P3-72",
     "P3-78",
-    "P3-79"
+    "P3-79",
+    "P3-95",
+    "P3-100"
    ]
   },
   {
@@ -1352,7 +1360,10 @@
     "P3-79",
     "P3-80",
     "P3-87",
-    "P3-88"
+    "P3-88",
+    "P3-95",
+    "P3-96",
+    "P3-100"
    ],
    "secondary": [
     "P3-14",
@@ -1369,7 +1380,8 @@
     "P3-77",
     "P3-83",
     "P3-85",
-    "P3-93"
+    "P3-93",
+    "P3-99"
    ]
   },
   {
@@ -2359,6 +2371,48 @@
    "topic": "政府健康",
    "m": "健",
    "s": "规"
+  },
+  {
+   "id": "P3-95",
+   "q": "Do you often help other people?",
+   "topic": "经常助人",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-96",
+   "q": "Do you think people help each other as much as they did in the past?",
+   "topic": "助人变化",
+   "m": "社",
+   "s": "便"
+  },
+  {
+   "id": "P3-97",
+   "q": "Do most people think news about celebrities is boring?",
+   "topic": "名人新闻无聊",
+   "m": "压",
+   "s": "便"
+  },
+  {
+   "id": "P3-98",
+   "q": "What can people do when they feel bored?",
+   "topic": "无聊时做什么",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-99",
+   "q": "Why do most children think education is boring?",
+   "topic": "教育无聊",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-100",
+   "q": "Why do some young people feel bored when talking with old people?",
+   "topic": "代际聊天无聊",
+   "m": "社",
+   "s": "成"
   }
  ]
 }

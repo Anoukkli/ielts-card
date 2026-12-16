@@ -6,7 +6,7 @@
   'use strict';
 
   var KEY = 'ielts.speak.v1';
-  var TOTAL = 170;
+  var TOTAL = 189;
   var DATA = null, ST = null;
   var UNIV = null, UM_FILTER = ''; // P3 万能思路（universal.json）
   var CUR = null; // { part, group, k, card, backFn }
@@ -257,7 +257,7 @@
       rows +
       '<button class="sp-blk" id="spuGuide"><div class="sp-blk-main"><div class="sp-blk-t">先理清：怎么套进任何一道题</div>' +
       '<div class="sp-blk-s">主 + 搭 + 例 + 收 · 三种问法 · 题干信号表 · 段首骨架</div></div><div class="sp-blk-r">›</div></button>' +
-      '<button class="sp-blk" id="spuMap"><div class="sp-blk-main"><div class="sp-blk-t">94 题：主思路 / 搭思路对照</div>' +
+      '<button class="sp-blk" id="spuMap"><div class="sp-blk-main"><div class="sp-blk-t">100 题：主思路 / 搭思路对照</div>' +
       '<div class="sp-blk-s">每道题先走哪本账、拿哪本搭 · 可按思路筛</div></div><div class="sp-blk-r">' + UNIV.map.length + '</div></button>' +
       '<div class="sp-tip">表达卡 = 中文提示 + 1 句主句 + 最多 3 个换词；点题号可回原卡看整段示范。</div>';
     bindBack(renderHub);
@@ -303,7 +303,7 @@
       '<div class="spu-egs">' + egs + '</div></div></div>' +
       '<div class="sp-sec"><div class="spu-h">卡里现成的段首骨架</div><div class="spu-box">' + skel + '</div></div>' +
       '<div class="sp-sec"><div class="spu-h">怎么背（别背整篇）</div><div class="spu-box">' + memo + '</div></div>' +
-      '<div class="sp-tip">依据 P3 94 题示范整理；题号可点进原卡看整段。</div>';
+      '<div class="sp-tip">依据 P3 100 题示范整理；题号可点进原卡看整段。</div>';
     bindBack(renderUniversal);
     wireQids(renderGuide);
   }
@@ -443,7 +443,7 @@
       '<div class="sp-blk-s">按 P1 → P2 → P3 顺序过一遍</div></div><div class="sp-blk-r">' + TOTAL + '</div></button>' +
       '<div class="spu-sec-t">P3 工具</div>' +
       '<button class="sp-blk" id="spUniv"><div class="sp-blk-main"><div class="sp-blk-t">万能思路 · 八本账</div>' +
-      '<div class="sp-blk-s">94 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
+      '<div class="sp-blk-s">100 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
       '<div class="sp-tip">已背 ' + markedCount() + ' / ' + TOTAL + '。进度只存在这台设备，不占背单词配额。</div>';
 
     bindBack(function () { if (window.__ieltsHome) window.__ieltsHome(); });
@@ -695,7 +695,7 @@
   function summaryText() {
     load();
     var n = markedCount();
-    return '170 张 · 已背 ' + n;
+    return '189 张 · 已背 ' + n;
   }
 
   /* ---------------- css ---------------- */
