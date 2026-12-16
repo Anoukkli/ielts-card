@@ -198,6 +198,7 @@
 <script src="writing.js"></script>
 <script src="patterns.js"></script>
 <script src="speaking.js"></script>
+<script src="reading.js"></script>
 <script src="ideas.js"></script>
 <script src="essay.js"></script>
 <script src="sprint.js"></script>
@@ -445,6 +446,9 @@ function home(){
       <button class="btn" id="startSpeak">
         <span>口语冲刺</span><small>${window.SPEAKING ? window.SPEAKING.summaryText() : '164 张 · 逻辑链 + 示范'}</small>
       </button>
+      <button class="btn" id="startRead">
+        <span>阅读速记冲刺</span><small>${window.READING ? window.READING.summaryText() : '34 篇 · 场景速记 + 题眼 + 三张速查表'}</small>
+      </button>
       <button class="btn" id="openSettings">
         <span>设置</span><small>每日 ${CFG.quota} 张${CFG.spell ? ' · 拼写' : ''}</small>
       </button>
@@ -467,6 +471,7 @@ function home(){
   $('startReport').onclick = () => window.REPORT && window.REPORT.start();
   $('startPat').onclick = () => window.PATTERNS && window.PATTERNS.start();
   $('startSpeak').onclick = () => window.SPEAKING && window.SPEAKING.start();
+  $('startRead').onclick = () => window.READING && window.READING.start();
   $('openSettings').onclick = settings;
   $('refresh').onclick = (e) => { e.preventDefault(); location.reload(); };
   renderStreak();
@@ -1068,6 +1073,7 @@ async function boot(){
   home();
   if(location.hash === '#write' && window.WRITING) window.WRITING.start();
   if(location.hash.indexOf('#speak') === 0 && window.SPEAKING) window.SPEAKING.start(location.hash);
+  if(location.hash.indexOf('#read') === 0 && window.READING) window.READING.start(location.hash);
   if(location.hash.indexOf('#cloze') === 0 && window.ESSAY){
     var __c = location.hash.slice(6).replace(/^=/, '').split('/');
     window.ESSAY.cloze(__c[0] || '', __c[1] || '');
