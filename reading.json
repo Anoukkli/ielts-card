@@ -1,0 +1,1201 @@
+{
+ "updated": "2026-12-16",
+ "source": "12月雅思阅读复盘笔记.md（19 篇）+ 阅读速记卡.txt（16 篇）；两篇重复（铅笔、Talbot Park）已合并。",
+ "legend": [
+  {
+   "k": "a",
+   "label": "答案词",
+   "desc": "填空/摘要要写到卷面的词",
+   "c": "a"
+  },
+  {
+   "k": "en",
+   "label": "核心术语",
+   "desc": "英文术语 + 中文释义",
+   "c": "en"
+  },
+  {
+   "k": "tf",
+   "label": "判断答案",
+   "desc": "TRUE 绿 / FALSE 红 / NOT GIVEN 灰",
+   "c": "tf"
+  },
+  {
+   "k": "sw",
+   "label": "同义替换",
+   "desc": "题干词 → 原文定位词",
+   "c": "sw"
+  },
+  {
+   "k": "q",
+   "label": "题号",
+   "desc": "Q1 / Q10 等定位",
+   "c": "q"
+  }
+ ],
+ "cats": [
+  {
+   "id": "animal",
+   "name": "动物与生态",
+   "desc": "动物行为、生理适应、生态关系"
+  },
+  {
+   "id": "nature",
+   "name": "自然与地理",
+   "desc": "地貌成因、自然物质、考古地理"
+  },
+  {
+   "id": "history",
+   "name": "历史与考古",
+   "desc": "历史发现、考古证据、古代器物"
+  },
+  {
+   "id": "health",
+   "name": "医学与健康",
+   "desc": "疾病防治、认知障碍、生理机制"
+  },
+  {
+   "id": "society",
+   "name": "社会与经济",
+   "desc": "城市社区、公共议题、消费经济"
+  },
+  {
+   "id": "culture",
+   "name": "语言与文化",
+   "desc": "语言、文学、艺术、音乐"
+  },
+  {
+   "id": "tech",
+   "name": "科技与工艺",
+   "desc": "技术演进、生产工艺、发明"
+  },
+  {
+   "id": "mind",
+   "name": "教育与心理",
+   "desc": "教育研究、认知心理、记忆"
+  }
+ ],
+ "cards": [
+  {
+   "id": "R01",
+   "title": "The History of Pencil",
+   "cn": "铅笔的历史",
+   "part": "P1-1",
+   "paras": [
+    {
+     "h": "一、发现与最初用途",
+     "text": "故事始于 1564 年英格兰 Borrowdale 的一次 lightning strike（雷击）。Graphite（石墨）从树根处露出，因当时 chemistry（化学）尚处 infancy（萌芽期），当地人把它误认作 lead（铅）。它很 soft（软），到处留下黑色痕迹，于是先被用来 mark sheep（给羊做记号）并计数。题点：Q1 填 [[tree]]（树），Q2 填 [[soft]]（软），Q3 填 [[sheep]]（羊）。Q10 说 \"graphite makes a pencil harder\" 是 [[FALSE]]，因为真正控制 hardness（硬度）的是 clay（黏土），不是 graphite。"
+    },
+    {
+     "h": "二、封装与制作方法演进",
+     "text": "Graphite 太软，必须加 encasement（包裹物）。Italy（意大利）最早用 string（绳子）或 sheepskin（羊皮）裹住石墨条，形成最早的 pencil（铅笔）；后来一位意大利工匠把 juniper wood（杜松木）hollow out（挖空）再嵌入石墨。1662 年德国人改进为：把两块木头 carved（挖槽），夹入石墨条，再 glued（粘合），这就是沿用至今的基本工艺。题点：Q5 填 [[string]]（绳子）；Q8 判断意大利最早造铅笔，选 [[TRUE]]；Q9 \"德国使用多种木材\"文中没有比较，选 [[NOT GIVEN]]。"
+    },
+    {
+     "h": "三、硬度、军事价值与当代用途",
+     "text": "现代铅笔芯其实是 finely ground graphite（磨细的石墨）与 clay powder（黏土粉）的混合物；clay 含量越高，笔芯越硬，所以 Q6 填 [[clay]]（黏土）。Borrowdale 的石墨纯度高，又被用作 cannonball moulds（炮弹模具）的内衬，具有 military importance（军事价值），因此被 Crown（王室）严格控制。冷战太空竞赛中，Russian astronauts（俄罗斯宇航员）偏爱 grease pencils（油性铅笔），因为不会断；美国宇航员使用 mechanical pencils（自动铅笔），但 lead tips（笔尖）易断。今天铅笔仍用于课堂、画室、餐厅点单和建筑制图，Q13 \"未来不太会再用铅笔\"为 [[FALSE]]。"
+    },
+    {
+     "h": "速记卡补充｜石墨铅笔",
+     "text": "现代铅笔的历史起源于16世纪英国 Cumberland 地区一个巨大的石墨 deposit (矿藏)。起初，当地人误以为这是一种铅，并用它来 identify (标记/识别) 自家的羊群。后来，这种矿物被重新命名为石墨。 由于石墨极其柔软，需要某种 encasement (包裹物/外壳) 来保持稳定。在英国，政府很快意识到这种石墨的国防价值——它非常适合作为制造炮弹模具的涂层。因此，政府接管了矿山以防盗窃，导致部分石墨不得不被 smuggle (走私) 出去。 虽然世界其他地方也有石墨，但它们的纯度和质量都不及 Borrowdale 石墨。原文指出，其他地方的矿藏 not of the same exceptional purity and quality (没有同样异常的纯度和质量)，这意味着 Borrowdale 石墨确实 superior to (优于) 所有其他形式的石墨（对应错题Q4）。 在技术演进方面，1560年意大利的 Bernacotti 夫妇制作了第一个木壳铅笔的 blueprint (蓝图/雏形)（将木头挖空）。不久之后，一种更优的 superior technique (优越技术) 被采用——即把两块木头挖槽，夹入石墨条后粘合。这实际上就是 improved on (改进了) 前人的方法，并且这种方法 in use to this day (沿用至今)（对应错题Q7）。 到了现代，制造工艺变得高度标准化。石墨和黏土被磨成粉末，经过清洁去除 impurities (杂质)。混合物干燥后，在窑中 heated (加热)，并 immersed (浸入) 熔化的蜡中以便书写顺滑。最后，将这些石墨条放入木板上的 grooves (凹槽) 中，再覆盖另一块木板并切割成铅笔。"
+    }
+   ],
+   "eye": [
+    "lightning→under a [[tree]]",
+    "dirty→[[soft]]",
+    "mark→[[sheep]]",
+    "hardness→[[clay]]（不是 graphite）",
+    "Russian→[[grease]] pencils",
+    "Q10 FALSE。"
+   ],
+   "src": "12月笔记 + 速记卡",
+   "qtypes": [
+    "句子填空（Q1–7）",
+    "判断题（Q8–13）"
+   ],
+   "cat": "tech"
+  },
+  {
+   "id": "R02",
+   "title": "Ahead of its Time",
+   "cn": "领先时代：新西兰头骨",
+   "part": "P1-2",
+   "paras": [
+    {
+     "h": "一、一场洪水后的意外发现",
+     "text": "新西兰 Ruamahanga River（鲁阿马汉加河）连续多日高水位后回落，Sam Tobin 在 river sand（河沙）上看到一块发白物体，起初以为是小 rock（石头），走近才认出是 bone（骨头），捡起后发现是变色的 human skull（人类头骨）。题点：Q1 河流经常泛滥，[[TRUE]]；Q2 他起初误认成别的东西，[[TRUE]]；Q3 他分不清是哪一部分骨骼，[[FALSE]]——他一眼认出是 skull；Q4 母亲对专家争论感到惊讶，文中没写，[[NOT GIVEN]]。"
+    },
+    {
+     "h": "二、警方与法医的地毯式鉴定",
+     "text": "Police（警方）先介入，但没找到身份线索；遗体被送到 Auckland Hospital（奥克兰医院），forensic pathologist Dr Ferris（法医病理学家）判断头骨属于 female（女性）；Dr Koelmeyer 认为年代较早，且 skull 呈 [[European]]（欧洲人）特征；Dr Watt 估计年龄 40–45 岁，并建议用 radiocarbon dating（放射性碳测年）。随后一块 bone [[sample]]（骨骼样本）送到 GNS，结果显示 conventional radiocarbon age 约 [[296]] years（约 296 年），比 Koelmeyer 预想的早约 200 年。题点：Q5 [[police]]，Q6 [[European]]，Q7 [[radiocarbon]]，Q8 [[sample]]，Q9 [[296]]。"
+    },
+    {
+     "h": "三、真正的谜团：年龄、种族、性别同时反常",
+     "text": "新西兰 Maori（毛利人）已生活至少 800 年，古老遗骸并不稀奇；稀奇的是，一具 European（欧洲）女性头骨怎会在 Captain Cook（库克船长）1769 年到来前，甚至 Tasman（塔斯曼）1642 年到来前，就出现在南太平洋。最早的欧洲女性随 Mendana（门达尼亚）1595 年从 Peru（秘鲁）出发的殖民船队而来，但船队遗骸是在 Solomon Islands（所罗门群岛）被 [[archaeologists]]（考古学家）发现的。1806 年首批有记录的欧洲女性 Hagerty 与 Edgar 则是从 Australia（澳大利亚）监狱逃出后抵达。最可能的解释是：17 世纪一艘西班牙或葡萄牙商船遇 [[shipwreck]]（海难），一名女性幸存上岸。题点：Q10 [[race]]（种族），Q11 [[archaeologists]]，Q12 [[Australia]]，Q13 [[shipwreck]]。"
+    }
+   ],
+   "eye": [
+    "police→Stage 2",
+    "Koelmeyer→[[European]]",
+    "Watt→[[radiocarbon]]",
+    "bone→[[sample]]",
+    "GNS→[[296]]",
+    "surprise→[[race / gender]]",
+    "shipwreck→Q13。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "判断题（Q1–4）",
+    "流程图（Q5–9）",
+    "笔记填空（Q10–13）"
+   ],
+   "cat": "history"
+  },
+  {
+   "id": "R03",
+   "title": "The Pearl",
+   "cn": "珍珠",
+   "part": "P1-3",
+   "paras": [
+    {
+     "h": "一、王权象征与古代用途",
+     "text": "Pearl（珍珠）自古是 wealth and power（财富与权力）的象征。Roman Empire（罗马帝国）的贵妇甚至戴珍珠入睡，醒来立刻提醒自己有多富有；在 Persia（波斯），pearl powder（珍珠粉）被当药，治 heart disease、epilepsy（癫痫），也被认为有 aphrodisiac（催情）作用。1612 年 Saxony（萨克森）公爵还立法，禁止 nobility、professors、doctors（贵族、教授、医生）及其妻子佩戴珍珠，以突出 royalty（王室）的独特。题点：Q1 古代珍珠与佩戴习俗 → [[A]]；Q5 [[B Ancient Rome]]；Q6 [[J Persia]]。"
+    },
+    {
+     "h": "二、三类珍珠的形成机制",
+     "text": "珍珠分 natural（天然）、cultured（养殖）与 imitation（仿制）。天然珍珠是 sand（沙粒）等 irritant（刺激物）进入 oyster、mussel、clam（牡蛎、贻贝、蛤）后，mollusk（软体动物）分泌 nacre（珍珠质）层层包裹；养殖珍珠则由人把 bead（珠核）或 donor shell（供体贝壳）植入 recipient shell（受体贝壳），所以核心显著更大；仿制珍珠只是 glass bead（玻璃珠）浸 fish-scale solution（鱼鳞液），咬了会滑，而真珍珠有 gritty（沙砾感）。Mallorca（马略卡岛，西班牙）以 imitation pearl 闻名。题点：Q4 区分天然与养殖的生长机制 → [[C]]；Q11 养殖珍珠中心更大，[[TRUE]]；Q7 [[K Spain]]；Q8 [[F Japan]]；Q9 [[C Australia]]。"
+    },
+    {
+     "h": "三、养殖成本、鉴定与产地",
+     "text": "珍珠养殖很慢：贝类成熟约 3 年，成珠再约 3 年；一个 5–10 年周期里约 50% 牡蛎存活，只有约 5% 达到顶级珠宝品质。题点：Q2 养殖困难 → [[E]]。价值看 size、shape、color、surface quality、orient、luster（大小、形状、颜色、表面、珠光、光泽），题点 Q3 → [[F]]；X-ray（X 光）可看有无 nucleus（珠核）来分辨养殖与天然。Japan 的 Akoya 珍珠光泽强，但尺寸通常小于 Australia 的 South Sea（南洋珠），Q13 [[TRUE]]；Q14 \"日本珍珠发光更深\"没有依据，[[NOT GIVEN]]；Q12 \"养殖与天然价值相同\" [[FALSE]]。历史上 Persian Gulf（波斯湾）的 Bahrain（巴林）盛产顶级天然珍珠，1930s 石油开发后产业中断；如今 India（印度）保留大量天然珍珠库存。题点：Q10 [[D Bahrain]]。"
+    }
+   ],
+   "eye": [
+    "ancient customs→A",
+    "difficulty→E",
+    "value→F",
+    "mechanism→C",
+    "Ancient Rome→B",
+    "Persia→J",
+    "imitation→K Spain",
+    "Akoya→F Japan",
+    "large→C Australia",
+    "best→D Bahrain。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落信息匹配（Q1–4）",
+    "选词摘要（Q5–10）",
+    "判断题（Q11–14）"
+   ],
+   "cat": "nature"
+  },
+  {
+   "id": "R04",
+   "title": "Can We Hold Back the Flood?",
+   "cn": "我们能挡住洪水吗？",
+   "part": "P2-1",
+   "paras": [
+    {
+     "h": "一、传统思路 Plan A 为什么失败",
+     "text": "中欧冬季洪水频发，France 的 Rhône（罗讷河）曾一次逼走 15,000 人。传统 river engineers（水利工程师）采用 Plan A：加高 banks（河堤）、拉直河道、把河流改造成 high-performance drains（高效排水沟），尽快把水排到海里。但河堤再高、河道再直，洪水还是回来；河流被缩短约 7%，流速最多快三分之一，下游 flow 更 violent、uncontrollable。题点：Q4 传统治水方法 → [[A]]；Q2\"弯曲河道与堤坝为何失效\" → [[B]]。"
+    },
+    {
+     "h": "二、Plan B：不是排水，而是给水留空间",
+     "text": "新思路是 disperse（分散）洪水到 fields、lakes、flood plains、aquifers（农田、湖泊、洪泛区、含水层），让水在 tortuous path（弯曲河道）中减速，恢复 wetlands（湿地）和 meanders（曲流）的蓄水功能。堤坝只有 weakest link（最薄弱环节）那么牢，水总会找到缺口。题点：Q5 荷兰、德国的努力 → [[F]]。"
+    },
+    {
+     "h": "三、各国怎么把 Plan B 落地",
+     "text": "UK（英国）环境署在 Oxford 附近 reflood 10 平方公里土地，并在 London 上游修 wetlands 和 relief channel（分洪道）；Austria（奥地利）恢复 Drave 河 60 公里 flood plain，可蓄约 10 million cubic metres（1000 万立方米），把洪峰推迟一小时以上，保护下游 Slovenia 与 Croatia——加上奥地利本国，正好\"三国受益\"。Netherlands（荷兰）在 1993、1995 年 Rhine（莱茵河）洪水后转向 porous cities（可渗水城市）；Berlin（柏林）用严格法规防 drains overloaded；Los Angeles（洛杉矶）的 Sun Valley 计划收集雨水，经 driveway、rooftop、gravel pits 补给地下水。题点：Q1 英国新做法 → [[D]]；Q3 洛杉矶看似不现实的想法 → [[G]]；Q6 三国受益项目 → [[E]]；Q7 [[Mississippi]]（密西西比河），Q8 [[London]]，Q9 [[The Netherlands]]，Q10 [[Berlin]]，Q11 [[Los Angeles / LA]]；Q12–13 选 [[B、D]]（阻止洪水扩大、为下游蓄水）。"
+    }
+   ],
+   "eye": [
+    "Plan A→A",
+    "twisty/dyke→B",
+    "LA→G",
+    "UK→D",
+    "three nations→E",
+    "Mississippi / London / The Netherlands / Berlin / LA。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落匹配（Q1–6）",
+    "摘要填空（Q7–11）",
+    "多选（Q12–13）"
+   ],
+   "cat": "nature"
+  },
+  {
+   "id": "R05",
+   "title": "Leaf-cutting Ants and Fungus",
+   "cn": "切叶蚁与真菌",
+   "part": "P2-2",
+   "paras": [
+    {
+     "h": "一、蚂蚁、真菌与第三个伙伴",
+     "text": "Leaf-cutting ants（切叶蚁）与 fungus（真菌）是 symbiosis（共生）的典型：蚂蚁提供切碎的新鲜叶片，真菌把本来有毒的植物组织分解成可吃养料。Lower attines（较低等的切叶蚁）巢小、技术原始，用 dead leaves、insects、feces（枯叶、昆虫、粪便）等 detritus（腐屑）培菌。题点：Q14 切叶蚁用有毒叶片 → [[A]]；Q15、Q16 lower attines 巢小、用枯叶 → [[B、B]]；Q22 两种巢的特征比较 → [[C]]。"
+    },
+    {
+     "h": "二、单一种植的风险与 Escovopsis",
+     "text": "切叶蚁的 fungus 是至少 23 million years（2300 万年）的 clonal monoculture（无性克隆单一品种），缺少 genetic diversity（遗传多样性），一旦遇到 pathogen（病原体）就很容易崩盘。Currie 发现，蚁巢里有一种极凶的 parasitic mold（寄生霉菌）[[Escovopsis]]，几天就能毁掉整个菌圃；但以前教科书一直说蚂蚁会\"除草\"，没人相信有寄生虫。题点：Q17 切叶蚁只养单一菌种 → [[A]]；Q18 通常能控制危险寄生虫 → [[A]]；Q20 Escovopsis 的破坏后果 → [[E]]；Q21 种单一菌种的风险 → [[D]]；Q24 新菌种的优势 → [[F]]。"
+    },
+    {
+     "h": "三、真正的“抗生素工厂”在蚂蚁体表",
+     "text": "Currie 把蚂蚁体表的白色附着物放到 microscope（显微镜）下，发现不是 inert wax（惰性蜡），而是活的 [[Streptomyces]]（链霉菌）bacterium（细菌）。它能产生 antibiotic（抗生素），抑制 Escovopsis 的 growth（生长）和 spore formation（孢子形成）。切叶蚁因此做到人类技术都难做到的两件事：长期 monoculture 不崩溃，且用抗生素极其克制，不诱发 resistance（耐药性）。题点：Q19 特殊抗虫策略 → [[C]]（两种蚂蚁都有）；Q23 蚂蚁比人类更早\"发明\"抗生素 → [[H]]；Q25 Currie 的观点后来被证实 → [[A]]；Q26 显微镜下发现对人类有用的物质 → [[C]]。"
+    }
+   ],
+   "eye": [
+    "leaf-cutters→A",
+    "lower attines→B",
+    "both→C",
+    "Escovopsis→E",
+    "monoculture risk→D",
+    "new fungus→F",
+    "Streptomyces→H",
+    "Q25 Currie verified→A",
+    "Q26 useful to humans→C。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "特征匹配（Q14–19）",
+    "段落匹配（Q20–24）",
+    "单选（Q25–26）"
+   ],
+   "cat": "animal"
+  },
+  {
+   "id": "R06",
+   "title": "Malaria Combat in Italy",
+   "cn": "意大利疟疾防治",
+   "part": "P2-3",
+   "paras": [
+    {
+     "h": "一、旧理论造成的代价",
+     "text": "19 世纪多数专家相信 malaria（疟疾）来自 miasma（瘴气），即 \"poisoning of the air\"（空气毒化），或只把它和 swamp water（沼泽水）联系起来，没有继续追到 insects（昆虫）身上。结果近 11 million Italians（1100 万意大利人）长期处于风险中，农村劳动者 life expectancy（预期寿命）只有 22.5 岁；幸存者常有 splenomegaly（脾肿大）。因为病例集中在南方，人们还误以为 malaria 是 [[hereditary]]（遗传的）。题点：Q14 [[insects / mosquitoes]]，Q15 [[miasma]]，Q16 [[life expectancy]]，Q17 [[hereditary]]，Q18 [[culprit / real culprit]]（真凶）。"
+    },
+    {
+     "h": "二、Grassi 把“蚊子”锁定为真凶",
+     "text": "1880s，Giovanni Battista Grassi 用健康志愿者做实验，让特定种类的 female mosquito（雌蚊）叮咬，证明它能把疟疾传给健康人；随后又发现 mosquito 本身也 infected（被感染），不仅是 carrier（携带者）。这推翻了旧理论，题点 Q22 \"病因研究的突破\" → [[B]]。Q19 志愿者来自意大利各地，文中没说 → [[NOT GIVEN]]；Q20 离开疟区仍可能活下来，原文有健康人进入疟区但不被叮咬仍保持健康 → [[TRUE]]；Q21 与原文相悖 → [[FALSE]]。"
+    },
+    {
+     "h": "三、quinine 与社会治理的组合拳",
+     "text": "1904 年 Italy 推出 quinine law（奎宁法）和 quinine tax（奎宁税），给大量农村人口发药。Quinine 有 side-effects（副作用），头痛被叫作 \"quinine-buzz\"；农民怀疑被强喂药，甚至把医生骂成 poisoners（下毒者）。政府同时建 rural health centres（农村卫生中心）、投入 education programmes（教育项目）。所以疟疾不只是 medical problem，更是 social and regional issue。题点：Q25 政策导致挫折 → [[D]]。"
+    },
+    {
+     "h": "四、被政治绑架的“根除”与生物战",
+     "text": "Mussolini 时期宣传\"已经根除疟疾\"，靠的是 land reclamation（围垦）、forced population removals（强制迁移）和 authoritarian clean-ups（威权式清理），本质是 propaganda（宣传）。1943–44 年撤退的 Nazi（纳粹）军队故意制造疟疾 epidemic（流行）。战后 Rockefeller Foundation（洛克菲勒基金会）试验 DDT，Missiroli 明知疫情将至却扣住 quinine，让疫情扩散以制造\"理想实验场\"；Littoria 一省记录 55,000 例。到 1962 年 malaria 基本从意大利消失，但自行车手 Fausto Coppi 1960 年在 Africa 感染、回国后被误诊死亡，说明疾病并未真正远离。题点：Q24 知情却不作为的专家 → [[E]]；Q23 对今天读者的启示 → [[F]]；Q26 疟疾对人体的影响 → [[A]]。"
+    }
+   ],
+   "eye": [
+    "bad air→[[miasma]]",
+    "short life→[[life expectancy]]",
+    "inherited→[[hereditary]]",
+    "real cause→[[culprit]]",
+    "breakthrough→B",
+    "Missiroli→E",
+    "modern readers→F",
+    "body→A。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "摘要填空（Q14–18）",
+    "判断题（Q19–21）",
+    "段落匹配（Q22–26）"
+   ],
+   "cat": "health"
+  },
+  {
+   "id": "R07",
+   "title": "Is Graffiti Art or Crime?",
+   "cn": "涂鸦：艺术还是犯罪？",
+   "part": "P2-4",
+   "paras": [
+    {
+     "h": "一、定义与历史价值",
+     "text": "Graffiti 来自 Italian graffito，意思是 \"scratching\"（刮刻），指未经允许在建筑、物体或自然表面刻写、喷涂。它不是新现象：古希腊、古罗马之前就有；在古代语境中，这些痕迹有 invaluable historical and archaeological significance（不可估量的历史和考古价值），能还原当时的 social history（社会史）。现代 graffiti 因 cheap and quick mark-making（廉价快速的标记工具）而变得 pervasive（无处不在）。题点：Q24 填 [[the social history]]。"
+    },
+    {
+     "h": "二、为什么要尽快清除",
+     "text": "一是防 copy-cat emulation（模仿犯罪）；二是有些内容具 racist（种族主义）或 offensive（冒犯性）；三是 paint、glue、ink（油漆、胶水、墨水）干了后更难清除；四是 graffiti 可能升级为更严重的 vandalism（故意破坏），最终造成 area deterioration and social decline（区域退化与社会衰败）。题点：Q19 尽快清除的原因 → [[B]]；Q16 对社区的累积破坏 → [[B]]。"
+    },
+    {
+     "h": "三、清除方法与安全要求",
+     "text": "Removal（清除）分 chemical（化学溶剂）与 mechanical（机械打磨，如 wire-brushing、grit-blasting）两类。化学溶剂可能是有毒 \"cocktails\"；机械打磨会磨损表面。操作者须遵守 health and safety legislation（健康与安全法规），穿戴 [[protective equipment]]（防护装备），防止 run-off、aerial mists、drips、splashes 伤及路人；不确定表面能否承受时，先做 small trial areas（小块试验）。题点：Q14 化学清除为何可能损坏表面 → [[D]]；Q20–21 选 [[B、D]]（先小范围试验；两种方法都有风险）；Q26 填 [[protective equipment]]。"
+    },
+    {
+     "h": "四、预防与防涂鸦涂层",
+     "text": "预防必须 site-specific（因地制宜）：CCTV（闭路电视）和 security patrols（安保巡逻）可震慑，但成本高；physical barriers（围墙、栏杆、门）能挡人，却可能破坏环境，甚至提供新\"画布\"。Anti-graffiti coating（防涂鸦涂层）形成 thin veneer（薄保护层），把 graffiti 与基材隔离，之后用 [[low pressure water]]（低压水）就能清除，降低反复清洗对表面的损害。题点：Q17 需不同预防措施 → [[E]]；Q18 针对业主的法律建议 → [[C]]；Q15 预防性涂层的益处 → [[G]]；Q22–23 有效预防措施 → [[B、D]]；Q25 填 [[tag]]（涂鸦签名），Q27 填 [[(low pressure) water]]。"
+    }
+   ],
+   "eye": [
+    "chemical damage→D",
+    "coating→G",
+    "social decline→B",
+    "different prevention→E",
+    "quick removal→B",
+    "trial→B",
+    "risk→D",
+    "social history / tag / protective equipment / low pressure water。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落匹配（Q14–19）",
+    "多选（Q20–23）",
+    "摘要填空（Q24–27）"
+   ],
+   "cat": "society"
+  },
+  {
+   "id": "R08",
+   "title": "How Deserts are Formed",
+   "cn": "沙漠如何形成",
+   "part": "P2-5",
+   "paras": [
+    {
+     "h": "一、定义与边界",
+     "text": "Desert（沙漠）是 precipitation（降水）极少、动植物生存条件 hostile（严酷）的 barren landscape（贫瘠地貌）。分类会综合 total precipitation、rain days、temperature、humidity（总降水、降水日数、气温、湿度）等因素；有些沙漠被 rivers、mountains、landforms（河流、山脉、地形）隔开，有些边界根本无法确定。题点：Q16 沙漠类型 → [[A]]；Q21 有些地区很难判断沙漠从哪里开始 → [[TRUE]]。"
+    },
+    {
+     "h": "二、过度放牧与风蚀",
+     "text": "半干旱地区主要经济活动是 raising livestock（放牧）。牲畜过多会减少 vegetation cover（植被覆盖），踩踏、碾碎土壤，随后土壤变干、erosion（侵蚀）加速。题点：Q22 放牧会增加土壤侵蚀 → [[TRUE]]。Sand and dust storms（沙尘暴）往往先从 desert margins（沙漠边缘）开始，因为细颗粒已经被吹走；强风使地表细颗粒振动、跃起、撞击其他颗粒，形成 chain reaction（连锁反应）。题点：Q14 颗粒的不规则运动 → [[C]]。"
+    },
+    {
+     "h": "三、耕作扩张与游牧",
+     "text": "人口密度上升使 cultivation（耕作）推进到更干旱地区，crop failures（歉收）常见；土地失去 plant cover 后就易受 wind and water erosion。Nomads（游牧民）逐水草而居，oases（绿洲）让人定居；但半干旱区耕作和某些游牧方式会加速 desertification（荒漠化）。20 世纪美国有大片农田变沙漠，随后才采取治理措施。题点：Q15 20 世纪良田变沙漠 → [[E]]；Q18 迁移对荒漠化的影响 → [[F]]；Q20 耕作导致致命后果的例子 → [[D]]。"
+    },
+    {
+     "h": "四、误区、媒体与技术",
+     "text": "常见误区是把 desertification 全归因于 \"lack of rainfall\"（降雨不足）；其实不少干旱区一有雨就能恢复，更多荒漠化由 human activities（人类活动）造成，West Africa（西非）的严重案例造成大量死亡，但问题是否已解决文中未说，Q24 [[NOT GIVEN]]。Q23 说\"降雨不足是最常见原因\" [[FALSE]]。媒体并非不关心，原文说 tremendous publicity（大量报道），Q25 [[FALSE]]；Satellites（卫星）已用来研究人和牲畜的影响，但其他技术仍需发展，Q26 \"尚未发明\" [[FALSE]]。题点：Q17 治理方法 → [[I]]；Q19 科学家对成因缺乏共识 → [[H]]。"
+    }
+   ],
+   "eye": [
+    "particles→C",
+    "20th-century farmland→E",
+    "types→A",
+    "solution→I",
+    "migration→F",
+    "disagreement→H",
+    "fatal farming→D",
+    "rainfall main cause FALSE",
+    "media uninterested FALSE",
+    "tech still needed FALSE。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落匹配（Q14–20）",
+    "判断题（Q21–26）"
+   ],
+   "cat": "nature"
+  },
+  {
+   "id": "R09",
+   "title": "The Reconstruction of Community in Talbot Park",
+   "cn": "奥克兰 Talbot Park 社区改造",
+   "part": "P2-6",
+   "paras": [
+    {
+     "h": "一、从“模范社区”到“公屋贫民窟”",
+     "text": "Talbot Park 位于 Auckland（奥克兰），曾被称为 state housing ghetto（公屋贫民窟），犯罪、vandalism（破坏公物）丛生。1960s 围绕 linear park（带状公园）建成，最初 family-friendly（适合家庭），孩子在 reserve 打 softball、cricket、leapfrog；但 1970s 后 new arrivals（新移民）迁入却没有 integrate（融入），形成 \"them and us\"（我们与他们）的对立，邻里交往减少，建筑 deteriorating（恶化），犯罪上升，公园变 wasteland（荒地）。2002 年 Housing New Zealand 才决定 upgrade（改造）。题点：Q15 B 段 → [[ix]]（最初邻里关系亲密）；Q16 C 段 → [[i]]（社区出现问题）。"
+    },
+    {
+     "h": "二、设计改造：高密度但不千篇一律",
+     "text": "改造后密度反而提高，于是采用 mix-and-match strategy（混合搭配策略）：请不同 architects（建筑师），让独立住宅、半独立住宅、低层公寓并置，避免 uniform（千篇一律）。室内 kitchen、bathroom 要舒适，又必须控制在 budget（预算）内；取消围墙，形成 see-through openness（可透视的开放感）。社区种族多元，有 Pacific Islanders、Maori、New Zealand Europeans，也有 Asia、Ukraine、Iran 背景居民，设计要回应 ethnic cultures（族裔文化）。题点：Q14 A 段 → [[x]]（建筑风格细节）；Q17 D 段 → [[iv]]（出人意料的高设计标准）；Q18 E 段 → [[ii]]（改造期间居民住在哪里）；Q19 F 段 → [[v]]（必须考虑多元族裔构成）；Q24 [[density]]，Q25 [[architects]]，Q26 [[budget]]。"
+    },
+    {
+     "h": "三、收入结构与“强化租务管理”",
+     "text": "居民多属 low socio-economic level（低社会经济水平）：5,000 户中 55% 是 state houses，28% 自住，17% 私租；收入集中在 $5,000–$15,000，远低于周边富裕区。设计之外，Housing NZ 更强调 intensive tenancy management（强化租务管理）：frequent inspections（频繁检查）、严格 rules（晚上 10 点后不得喧哗、公寓禁养猫狗、阳台不得晾衣、必须割草），还组织 morning teas、street barbecues 让邻里相识。James Lundy 强调设计要适配族裔文化；Graham Bodman 强调监管；Stuart Bracey 负责社区活动。题点：Q19 F 段 → [[v]]（必须考虑多元族裔构成）；Q20 G 段 → [[vii]]（协调与帮助租户）；Q21 [[D]]，Q22 [[A]]，Q23 [[C]]。"
+    }
+   ],
+   "eye": [],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落标题（Q14–20）",
+    "人物匹配（Q21–23）",
+    "摘要填空（Q24–26）"
+   ],
+   "cat": "society"
+  },
+  {
+   "id": "R10",
+   "title": "Bird Migration",
+   "cn": "鸟类迁徙",
+   "part": "P2-7",
+   "paras": [
+    {
+     "h": "一、身体条件与迁徙原因",
+     "text": "Birds（鸟类）有 lightweight hollow bones（轻质中空骨骼）、specialized feathers（特化羽毛）、高效 respiratory system（呼吸系统）和 heat-conserving plumage（保温羽层），迁徙前还会积累 fat（脂肪）作能量。迁徙的根本原因是找 adequate food（充足食物）：高纬度短生长季食物多，冬天食物断供，只能南迁。题点：Q14 A 段 → [[iv]]（允许迁徙的身体特征）；Q15 B 段 → [[v]]（迁徙主因）。"
+    },
+    {
+     "h": "二、为什么飞得“远超必要”",
+     "text": "很多鸟飞得比\"找食物和好天气\"所需的更远：British swallows 本可在 equatorial Africa（赤道非洲）过冬，却继续飞到 South Africa；arctic terns（北极燕鸥）每年往返 25,000 miles（英里），途中还 overfly（飞越）大片看似合适的栖息地。原因仍无人完全解答。题点：Q16 C 段 → [[ii]]（对更近觅食地的\"拒绝\"）；Q21–22 选 [[A、C]]（飞得更远；夜飞需水更少）。"
+    },
+    {
+     "h": "三、幼鸟如何“自带地图”",
+     "text": "最大的谜是 young birds 没有 parental guidance（父母引导）也能找到 wintering grounds。Cuckoo（杜鹃）把蛋生在别人巢里，幼鸟从没见过父母，却仍能独自飞到热带越冬，再回欧洲找同类。这说明它遗传了 inbuilt route map（先天路线图）和方向感。题点：Q17 D 段 → [[x]]（缺乏教学仍能迁徙）；Q23 填 [[parental guidance]]。"
+    },
+    {
+     "h": "四、导航、夜行与天气判断",
+     "text": "Birds 会看 sun、stars（太阳、星星）定方向，还能感知 earth's magnetic field（地球磁场，脑中有 magnetite 微小晶体）；它们像自带 [[compass]]（罗盘）。多数小型鸟夜间迁徙：可避 daytime predators（白天捕食者），减少 dehydration（脱水），还能利用 cool、stable air（凉爽稳定气流）。它们还能感知 barometric pressure（气压）的微小变化，在 visible signs（可见征兆）出现前预测天气；Lapwings 会在寒潮前西飞，又能在回暖前返回。Manx shearwater（曼岛鹱）跨大西洋被放飞仍能回家，说明导航能力惊人。题点：Q18 E 段 → [[vii]]（如何迁徙的研究发现）；Q19 F 段 → [[i]]（最佳迁徙时机）；Q20 G 段 → [[viii]]（逆风中的成功迁徙）；Q24 [[compass]]，Q25 [[predators]]，Q26 [[visible]]。"
+    }
+   ],
+   "eye": [
+    "A iv",
+    "B v",
+    "C ii",
+    "D x",
+    "E vii",
+    "F i",
+    "G viii",
+    "fly further A",
+    "night less water C",
+    "parental guidance / compass / predators / visible。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落标题（Q14–20）",
+    "多选（Q21–22）",
+    "句子填空（Q23–26）"
+   ],
+   "cat": "animal"
+  },
+  {
+   "id": "R11",
+   "title": "Coastal Archaeology of Britain",
+   "cn": "英国海岸考古",
+   "part": "P2-8",
+   "paras": [
+    {
+     "h": "一、为什么近几十年才受重视",
+     "text": "England（英格兰）海岸有丰富而多样的 coastal archaeology（海岸考古资源）。所谓 submerged forests（沉没森林）从 18 世纪就引起 antiquarians（古物研究者）兴趣，但直到 1980s 才开始 systematic attention（系统研究）。原因有二：climate change（气候变化）与 rising sea levels（海平面上升）引发公众关注；同时 coastal erosion（海岸侵蚀）和 human activity（人类活动）正在加速破坏遗址。题点：Q14 公众关注原因 → [[B]]（气候意识上升）。"
+    },
+    {
+     "h": "二、冰后期海平面上升与“陆地证据下海”",
+     "text": "末次冰期后 glaciers（冰川）融化，sea level 相对陆地上升，North Sea、English Channel（北海、英吉利海峡）吞没大片陆地，England 与 France 之间的 land bridge（陆桥）消失，Britain 才成岛。很多现在位于海岸的考古证据，原本是 terrestrial occupation（陆地生活）的遗存，后来因 unrelated processes（无关的地质过程）移到海岸，所以不能直接当作\"古人适应海洋\"的证据。题点：Q17 冰期后因海平面上升失去大片土地 → [[TRUE]]；Q18 海岸线周期性变化 → [[FALSE]]；Q19 海水可能很好保存证据 → [[TRUE]]。"
+    },
+    {
+     "h": "三、船、港口与盐业",
+     "text": "最醒目的用海证据是 boats（船）。Prehistoric sewn-plank boats（史前缝合木板船）集中在公元前第二个千年，之后出现 1,000-year gap（一千年记录空白），无法解释；我们对 boatbuilding（造船）知之甚少。题点：Q15 关于船的证据 → [[C]]；Q20 前现代船设计很简单 → [[FALSE]]；Q21 其他欧洲国家发现类似船 → [[NOT GIVEN]]。航空摄影可辨认浅水中的 elaborate wooden fish weirs（复杂木制鱼梁），题点 Q16 → [[D Fisheries]]。港口、渔业、salt production（制盐）和 mineral exploitation（矿产开采）都有遗迹，但 documents 很少，Q22 [[TRUE]]。"
+    },
+    {
+     "h": "四、威胁与管理难题",
+     "text": "Human threats 包括 historic towns、dockland redevelopment（老港区再开发）、tourism/marinas（旅游与游艇码头）；更大型 ferries（渡轮）的 wash（尾流）会冲刷脆弱沉积。最大 natural threat 是海平面上升。因为遗址尺度大、威胁会\"转移\"，保护一个点可能把风险推到别处，管理必须跨更长时间和更大空间。题点：Q23 大型客船造成更多破坏 → [[TRUE]]；Q24–26 选 [[B、D、F]]。"
+    }
+   ],
+   "eye": [
+    "climate→B",
+    "boats gap→C",
+    "air→D Fisheries",
+    "17 T 18 F 19 T 20 F 21 NG 22 T 23 T",
+    "24–26 B/D/F。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "单选（Q14–16）",
+    "判断题（Q17–23）",
+    "三选（Q24–26）"
+   ],
+   "cat": "history"
+  },
+  {
+   "id": "R12",
+   "title": "The Significant Role of Mother Tongue in Education",
+   "cn": "母语在教育中的重要作用",
+   "part": "P3-1",
+   "paras": [
+    {
+     "h": "一、背景：人口流动带来语言多样",
+     "text": "Population mobility（人口流动）让学校内 diversity（多样性）上升。Toronto（多伦多）58% 的 kindergarten pupils（幼儿园学生）来自家里不讲 English 的家庭。部分政党和团体把这种 diversity 视为 threat to host identity（对主流身份的威胁），担心保留母语会削弱对 mainstream culture（主流文化）的认同。题点：Q1 第二段主旨 → [[C]]（双语儿童能为国家财富作贡献）；Q10 \"多伦多幼儿园中英语为母语者不足一半\" → [[TRUE]]（因为 58% 不是英语母语）。"
+    },
+    {
+     "h": "二、研究结论：母语是资源，不是负担",
+     "text": "教育者和政策制定者应把 linguistic and cultural resources（语言文化资源）最大化。150 多项研究支持 Goethe（歌德）那句话：只懂一种语言的人，并不真正懂语言。Bilingual children（双语儿童）在两种语言中处理信息，思考更灵活；母语基础牢固，second language 的 literacy（读写能力）也更强。知识可以跨语言 transfer（迁移）：会母语\"看时间\"，不必重新学概念。题点：Q2 引用歌德 → [[A]]（增强论证）；Q3 母语扎实 → [[B]]（学业表现更好）；Q4 有人质疑母语教学 → [[D]]（占用宝贵课时）；Q14 跨语言迁移 → [[TRUE]]。[[三、双语教学是否拖累主流语言？]] 研究结论是否定的：设计良好的 bilingual programs（双语项目）能提升 minority language 的 literacy 与 subject knowledge（学科知识），又不损害 majority language（主流语言）。Belgium（比利时）的 Foyer program 用 mother tongue、Dutch、French 三语教学，是最清楚的例子。题点：Q5–9 摘要分别锁定 [[I ability、D rate、J area、F family、C dislocation]]；Q11 学校主流语言会损害母语 → [[FALSE]]；Q12 双语儿童更早学会看时间 → [[NOT GIVEN]]；Q13 阅读时两种语言会混淆 → [[NOT GIVEN]]。"
+    },
+    {
+     "h": "四、真正的风险是母语流失",
+     "text": "儿童在主流语言环境中很快 \"pick up\"（学会）口语，但母语也可能在入学 2–3 年内迅速丧失。若同一 linguistic group（语言群体）在 neighborhood 集中，母语能保住；若分散，孩子可能只剩 receptive skills（听懂能力），说则转用主流语言，到青少年期与父母形成 emotional chasm（情感鸿沟），甚至对家庭和学校文化都 alienation（疏离）。题点：Q5–9 中的 \"dislocation\" 正对应这种错位。"
+    }
+   ],
+   "eye": [
+    "bilingual ability / rate / area / family / dislocation",
+    "Toronto 58%→Q10 TRUE",
+    "Goethe→lend weight",
+    "suspicion→time away",
+    "Q11 F，Q12–13 NG，Q14 T。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "单选（Q1–4）",
+    "选词摘要（Q5–9）",
+    "判断题（Q10–14）"
+   ],
+   "cat": "culture"
+  },
+  {
+   "id": "R13",
+   "title": "John Franklin: The Discovery of Slowness",
+   "cn": "约翰·富兰克林：慢的发现",
+   "part": "P3-2",
+   "paras": [
+    {
+     "h": "一、历史上的 Franklin：海军、北极与失踪",
+     "text": "John Franklin（1786–1847）14 岁以 midshipman（海军候补少尉）加入 Navy（海军），参加 Copenhagen、Trafalgar（哥本哈根、特拉法加）海战。和平后转向 Arctic exploration（北极探险），想解开 Northwest Passage（西北航道）之谜。1819–22 年，他带 20 人从 Hudson Bay（哈德逊湾）陆路走到 Coppermine River 以东，步行 5,550 miles，测绘数百英里未知海岸。1845 年他率 Erebus、Terror 两船和 129 人出发，7 月进入 Lancaster Sound（兰开斯特海峡）后失踪 14 年。题点：Q1 探险前的职业 → [[A]]；Q5 探险后那段\"史无前例\"的经历 → [[B]]（travel writer、salon-goer、Governor of Van Diemen's Land）。"
+    },
+    {
+     "h": "二、小说家 Nadolny 如何“改造”他",
+     "text": "历史材料里的 Franklin 专注外部职责，极少 self-analysis（自我分析），性格 bland（平淡），正好给小说家留出空间。Sten Nadolny 在 The Discovery of Slowness（《慢的发现》）中给他加上一个没有史料依据的 defining trait（定义性特征）：[[slowness / calmness]]（缓慢/冷静）。小说开头写他童年 playing catch（接球）总慢半拍，被 bullies（霸凌者）嘲笑，却决心不跟随 \"their way\"（他们的节奏）；他对 Arctic 的迷恋，也被解释为想找一个适合自己的慢世界。题点：Q2 童年遭霸凌 → [[D]]；Q4 传记缺乏史实依据 → [[C]]；Q6 小说中心设定 → [[H]]；Q7 [[C personality]]，Q8 [[J bully]]，Q9 [[H timelessness]]。"
+    },
+    {
+     "h": "三、成年后的“慢”如何变成优势",
+     "text": "成年 Franklin 因 thought is slow（思维慢），说话不流利，于是预先 memorize \"entire fleets of words and batteries of response\"（成串词句与应答），说出来像 languid bric-a-brac（慵懒的杂拌语言）。水手最初嘲笑他，但他坚持 \"I use my own rhythm\"（我用自己的节奏），逐渐赢得 respect（尊重）；有一句评价是：\"Because Franklin is so slow, he never loses time.\"（正因慢，他从不误时。）题点：Q11 引用 \"ice is a slow mover\" 的目的 → [[D]]（探险者需要 patience）；Q12 他在船上怎么说话 → [[C]]（说预先背好的词句）；Q13 最终赢得什么 → [[C]]（尊重）。"
+    },
+    {
+     "h": "四、为什么这本书会流行",
+     "text": "The Discovery of Slowness 1983 年在德国出版，卖出逾百万册，译成 13 种语言，被誉为当代经典。它被环保、教会、管理学界、反限速团体当作反 high-speed culture（高速文化）的 manual / guidebook（手册）。Management 群体尤其喜欢书中关于 time-efficiency（时间效率）、punctiliousness（一丝不苟）、profitability（盈利能力）的句子。题点：Q3 畅销原因 → [[H]]；Q10 [[F guidebook]]；Q14 为何卖过百万 → [[A]]（包含人们想享受的生活特质）。"
+    }
+   ],
+   "eye": [
+    "Navy→A",
+    "bully→D",
+    "popularity→H",
+    "no historical evidence→C",
+    "after expedition→B",
+    "central scheme→H",
+    "personality / bully / timelessness / guidebook",
+    "Q11 D 12 C 13 C 14 A。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落匹配（Q1–6）",
+    "选词摘要（Q7–10）",
+    "单选（Q11–14）"
+   ],
+   "cat": "culture"
+  },
+  {
+   "id": "R14",
+   "title": "The Voynich Manuscript",
+   "cn": "伏尼契手稿",
+   "part": "P3-3",
+   "paras": [
+    {
+     "h": "一、一部“看着像密码”的手稿",
+     "text": "Yale University 的 Beinecke Library（拜内克图书馆）藏有莎士比亚 first folios、Gutenberg Bibles 等珍本；最 controversial（有争议）的藏品却是 MS408：一本约 240 页的 vellum manuscript（犊皮纸手稿），有奇怪植物、占星符号、人物图像和一种像 shorthand（速记）的文字。它的 age 与 authorship（年代与作者）都不明，文字至今无法破译。1912 年，美国书商 Wilfrid Voynich 从意大利一所 Jesuit college（耶稣会学院）买下它。题点：Q27 写作年代不确定 → [[NOT GIVEN]]；Q28 Voynich 把书捐给图书馆 → [[FALSE]]（是买下，不是捐）。"
+    },
+    {
+     "h": "二、第一次“成功解码”其实是 wishful thinking",
+     "text": "Voynich 认为作者是 13 世纪英国修士 Roger Bacon（罗杰·培根）；1921 年 William Newbold 宣称已找到 cipher key（密码钥匙），还说 Bacon 用 [[microscope]]（显微镜）看到了 living cells（活细胞）。后来学者发现，他的方法能产生无数种解释，属于 wishful thinking（一厢情愿）。题点：Q34 与 Voynich 猜测的作者相同 → [[C]]；Q35 [[microscope]]。"
+    },
+    {
+     "h": "三、Friedman 的统计分析与“人造语言”假设",
+     "text": "1944 年，William Friedman 带团队做最基础的 cryptanalysis（密码分析）：统计 character frequency（字符频率）。他们发现手稿有 70 多种符号，有些词出现频率异常，不像自然语言，于是提出它可能是 specially created artificial language（人造语言），词汇来自 concepts（概念）而非语音。Friedman 还预见 computer（计算机）会成为破译关键。题点：Q31 词频异常 → [[D]]；Q36 [[concepts]]，Q37 [[computer]]。"
+    },
+    {
+     "h": "四、计算机、频谱分析与“能否伪造”",
+     "text": "Gabriel Landini 用 spectral analysis（频谱分析）发现手稿中存在 genuine words（真实词）的迹象，不像随机乱码；也有人认为其 entropy（熵）支持人造语言。Gordon Rugg 则用 Cardan grille（卡尔丹格栅）从 [[table]]（表格）中快速挑选符号，造出具有伏尼契特征的文本，证明它在几个月内可以被人为 hoax（伪造）——但\"可伪造\"不等于\"已证明伪造\"。还有学者认为作者可能精神失常。题点：Q32 与二手报道不同、公众可直接接触手稿 → [[A]]（Rugg 语）；Q33 作者可能精神不正常 → [[E]]（Churchill）；Q38 [[spectral analysis]]，Q39 [[table]]；Q29 兴趣超出学者与密码专家 → [[TRUE]]；Q30 只有不到 70 种符号 → [[FALSE]]（70 多种）；Q40 作者主旨 → [[C]]（描述反复破译的尝试）。"
+    }
+   ],
+   "eye": [
+    "age NG",
+    "donated F",
+    "access T",
+    "symbols F",
+    "frequency→Friedman",
+    "Rugg→A",
+    "sanity→Churchill",
+    "Bacon→Newbold",
+    "microscope / concepts / computer / spectral analysis / table",
+    "主旨 C。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "判断题（Q27–30）",
+    "人物匹配（Q31–34）",
+    "摘要填空（Q35–39）",
+    "主旨单选（Q40）"
+   ],
+   "cat": "history"
+  },
+  {
+   "id": "R15",
+   "title": "The Future of the World’s Language",
+   "cn": "世界语言的未来",
+   "part": "P3-4",
+   "paras": [
+    {
+     "h": "一、语言灭绝的速度",
+     "text": "全球约 6,500 living languages（现存语言）中，约一半可能在本世纪末消失；仅 11 种语言覆盖全球一半人口，95% 的语言只由 5% 的人使用。语言多样性储存在 tiny pockets of speakers（极小的说话者群体）中。Mark Turin 发起 WOLP（World Oral Literature Project，世界口头文学项目），想阻止语言滑向 brink of extinction（灭绝边缘）。题点：Q27 [[D minority]]（少数人使用），Q28 [[J disappearance]]（消失），Q29 [[C funding]]（资金），Q30 [[B significance]]（意义），Q31 [[F difference]]（差异）。"
+    },
+    {
+     "h": "二、从 1,000 页语法到三语词典",
+     "text": "WOLP 用 video cameras、voice recorders（摄像、录音）记录 \"oral literature\"（口头文学），建立 digital archive（数字档案），并提供 grants（资助）。Turin 在 Nepal（尼泊尔）随机选中 Thangmi（唐米语）；他先写了 1,000 页 English grammar（英文语法），发现社区没人能用，于是改成 Thangmi–Nepali–English trilingual word list（三语词表）。Nepal 有 100 种语言，但年轻人转向 Nepali，老人去世前没把知识传下。题点：Q32 人类学家/语言学家会仔细选点 → [[FALSE]]（原文说很 random）；Q33 Thangmi 与其他语言相似处很少 → [[NOT GIVEN]]；Q34 1,000 页文档不适合社区 → [[TRUE]]；Q35 尼泊尔学校缺资源 → [[NOT GIVEN]]。"
+    },
+    {
+     "h": "三、希伯来语复兴与语言复兴的可能",
+     "text": "Turin 批评很多 linguists（语言学家）只研究法语撇号之类的小问题，却对濒危语言不投入。他认为语言消失也带走 cultural world view（文化世界观）。Hebrew（希伯来语）在 19 世纪的 revival（复兴）说明，长期死亡、只属于小群体的语言也可能被 resurrect（复活）并被大量人口接受。题点：Q37 第九段讨论什么 → [[A]]（推动人们相信濒危语言能存续的力量）；Q36 为什么提法语撇号 → [[A]]（研究者角色有限）。"
+    },
+    {
+     "h": "四、全球化悖论与社区自救",
+     "text": "Turin 提出 globalisation paradox（全球化悖论）：globalisation 一边侵蚀 diversity，一边提供记录语言的工具和通道。WOLP 不可能独自\"保住\"语言，真正能让语言活下去的是社区自己；现代化不等于必须丢掉母语。题点：Q38 WOLP 前景 → [[D]]（有机会保护濒危语言）；Q39 全球化观点 → [[B]]（利弊并存）；Q40 给社区的建议 → [[C]]（跟上现代社会但不丢语言）。"
+    }
+   ],
+   "eye": [
+    "minority / disappearance / funding / significance / difference",
+    "selection random F",
+    "similarities NG",
+    "1000-page unsuitable T",
+    "schools NG",
+    "apostrophe→A",
+    "WOLP→D",
+    "globalisation→B",
+    "keep language C。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "选词摘要（Q27–31）",
+    "判断题（Q32–35）",
+    "单选（Q36–40）"
+   ],
+   "cat": "culture"
+  },
+  {
+   "id": "R16",
+   "title": "The New Zealand Writer Margaret Mahy",
+   "cn": "新西兰作家玛格丽特·马伊",
+   "part": "P3-5",
+   "paras": [
+    {
+     "h": "一、独特地位与采访印象",
+     "text": "Margaret Mahy 写了约 50 年，以 innovative fiction（创新小说）和 original characterisation（原创人物塑造）在新西兰文学中占据独特位置。她的儿童小说语言像 \"linguistic fireworks\"（语言烟花），青少年 supernatural fiction（超自然小说）则探索 human behaviour。作者认为她最清楚的继承者是 Elizabeth Knox，共同点是 sheer singularity（纯粹的独特性）。记者采访时觉得她慷慨、周到，但不太愿意把话题中心放在自己身上。题点：Q27 她与 Knox 互相批评 → [[NOT GIVEN]]；Q28 她探索新西兰文学传统主题 → [[NO]]；Q30 她善待采访者 → [[YES]]；Q31 她谈自己经历很自在 → [[NO]]。"
+    },
+    {
+     "h": "二、灵感来自日常，背景却天差地别",
+     "text": "Mahy 靠写作谋生，很少做 formal research（正式研究），灵感来自 immediate environment（身边环境）：公交车上的字、便条里的拼写错误、猫和毛皮帽的相似。她的故事背景却 delightfully varied（变化多端）：既有 high seas、Antarctica（公海、南极），也有 library、chair 背后这种 unassuming places（不起眼的地方）。题点：Q32 [[everyday]]（日常地点）；Q33 [[exotic and ordinary]]（奇异与普通并存）。"
+    },
+    {
+     "h": "三、人物、魔法与“可预测但完整”的结局",
+     "text": "她偏爱 agents of upheaval and disturbance（制造动荡的角色）：pirates、robbers、lions（海盗、强盗、狮子），同时又有 librarians、mothers、children（图书管理员、母亲、孩子），打破刻板印象。青少年主角常拥有 magical abilities（魔法能力），结局虽 predictable（可预测），却让读者觉得 complete（圆满），因为道德问题得到解决。题点：Q34 [[magical]]；Q35 [[unsurprising]]（不意外但令人满足）。"
+    },
+    {
+     "h": "四、新书、旧作与“读者完成的书”",
+     "text": "The Magician of Hoad（《霍德城魔法师》）写了 15 年，初稿膨胀到 800 页，至少两次 substantial rewrites（大改），现在只剩原来一半；评论者认为它经过 restructure（结构重组）。Bubble Trouble 1991 年首次出版，如今是新插画版，被不同代家庭朗读，说明她的跨代 popularity（受欢迎）。她坚持：书要等 reader 读完才算 properly finished（真正完成）。最后一段 David Hill 的 \"This door is alarmed\" 笑话，说明 Mahy 对语言荒诞性的敏感影响了别的作家。题点：Q29 儿童书比青少年书更受欢迎 → [[NOT GIVEN]]；Q36 [[B]]（写作过程中重组）；Q37 [[C]]（家庭老 favorite）；Q38 [[D]]（不同代读者都喜欢）；Q39 [[C]]（读者是完成书的一部分）；Q40 例子说明她的 influence / vision。"
+    }
+   ],
+   "eye": [
+    "mutual criticism NG",
+    "traditional themes No",
+    "children > teen NG",
+    "welcoming Yes",
+    "at ease No",
+    "everyday / exotic and ordinary / magical / unsurprising",
+    "The Magician→B",
+    "Bubble Trouble→C",
+    "generations→D",
+    "reader→C。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "观点判断 Y/N/NG（Q27–31）",
+    "选词摘要（Q32–35）",
+    "单选（Q36–40）"
+   ],
+   "cat": "culture"
+  },
+  {
+   "id": "R17",
+   "title": "Does Class Size Matter?",
+   "cn": "班级规模重要吗？",
+   "part": "P3-6",
+   "paras": [
+    {
+     "h": "一、问题与直觉",
+     "text": "Class-size reduction（缩小班级规模）是最简单、最有吸引力的教育改革之一，已从 academic interest（学术议题）变成 public issue（公共议题）。美国 1969–97 年公立小学 pupil–teacher ratio（师生比）从 25 降到 18，中学从 19 降到 14；但 dropout rate（辍学率）也下降，而辍学生多来自成绩分布低端，所以平均分未必上升。题点：Q29 学术议题变公共议题 → [[A]]；Q31 现有数据受多种因素影响 → [[B]]。"
+    },
+    {
+     "h": "二、STAR 实验：随机分组带来的证据",
+     "text": "Tennessee 的 Project STAR 把幼儿园儿童随机分到 small class、regular class、regular class with teacher's aide（小班、常规班、常规班加助教），教师也随机分配，且没有给小班教师额外培训或新教材，以排除 teaching quality（教学质量）差异。结果：小班学生成绩更好，Black、Hispanic 等 minority students（少数族裔学生）受益更明显；优势甚至延续到四年级以后。有人批评学生从常规班流入小班、家长施压等，但不足以推翻统计上显著的 benefit。题点：Q30 确保数据可靠的做法 → [[C]]；Q32 [[A]]（班级构成靠随机），Q33 [[A]]，Q34 [[A]]（特殊群体受益），Q35 [[A]]（初步工作），Q36 [[A]]，Q40 [[B]]（学生背景影响表现）。"
+    },
+    {
+     "h": "三、California：好心办坏事的政策样本",
+     "text": "California 1996 年投入数十亿美元，把 K–3 班级上限从 33 降到 20，但没有足够 qualified teachers（合格教师），富裕学区用更高工资抢走好教师，贫富学校资源差距反而 exacerbated（加剧）。题点：Q39 [[B]]（加剧贫富学区资源失衡）。Wisconsin 的 SAGE 则精准投向至少 30% 学生低于 poverty level（贫困线）的学校，规模小但对象明确。题点：Q37 [[C]]。结论：小班有效，但政策必须考虑成本、教师供给与本地情境；研究不能只看一个平均数。题点：Q27 [[D]]（STAR 因不可靠因素受批评），Q28 [[E]]（两个项目得到相同结果），Q38 [[B]]（需额外资源/助教）。"
+    }
+   ],
+   "eye": [
+    "public issue→A",
+    "random→A",
+    "STAR criticism→D",
+    "same result→E",
+    "existing data→B",
+    "California→B",
+    "SAGE→C",
+    "C 37",
+    "B 38–40。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落信息匹配（Q27–31）",
+    "分类匹配（Q32–40）"
+   ],
+   "cat": "mind"
+  },
+  {
+   "id": "R18",
+   "title": "Music: Language We All Speak",
+   "cn": "音乐：我们都会说的语言",
+   "part": "P3-7",
+   "paras": [
+    {
+     "h": "一、音乐与语言：同样普遍，地位却不同",
+     "text": "Music 是人类少数 universal abilities（普遍能力）之一：没有 formal training（正式训练）也能识别、制造音乐。但语言长期被视为解锁 human intelligence（人类智力）的关键，音乐却被 Harvard 的 Steven Pinker 贬为 evolutionary frippery（进化上的小装饰）、\"auditory cheesecake\"（听觉甜点）。题点：Q32 Pinker → [[F]]（音乐研究地位不如语言）；Q27 A 段主题 → 音乐与语言地位对比。"
+    },
+    {
+     "h": "二、新研究：音乐不是纯数学，而是“说话的影子”",
+     "text": "新 neuroscience（神经科学）发现，语言与音乐在生物层面紧密相连。Musicologists（音乐学家）长期强调音乐有跨文化的 universal qualities（普遍特征），Pythagoras（毕达哥拉斯）则用 string length（弦长）解释 harmony（和谐）的数学比例。但 Schwartz、Howe、Purves 分析大量 speech sounds（语音），发现人类语音的频率分布与 chromatic scale（半音阶）高度对应：音乐的 building blocks 来自 speech，music 模仿 vocal tract（声道）的声音经验。题点：Q28 B 段 → [[vii]]（回顾历史理论）；Q29 C 段 → [[iv]]（当前音乐研究）；Q33 musicologists → [[B]]（跨文化普遍性）；Q34 Pythagoras → [[E]]（发现音乐的数学基础）；Q35 Schwartz → [[D]]（音乐偏好与周围声音环境有关）。[[三、动物懂不懂音乐？]] 实验室给动物放的多是 human music（人类音乐），所以结论常常 inconclusive（无定论）。Monkeys 能认出 human tune，只说明 auditory system（听觉系统）有共同特征；birds 有自己 narrow repertoire（狭窄曲目），但不会像人一样创作新旋律，没有 \"avian Mozart\"（鸟类莫扎特）。要证明动物不懂音乐，得播放由它们自身 soundscape（声音环境）构成的音乐。题点：Q30 D 段主题 → 动物音乐；Q36 Hauser & McDermott → [[G]]（人和猴在感知声音上有相似特征）；Q39 动物音乐研究为何无定论 → [[B]]（测试有限）。"
+    },
+    {
+     "h": "四、婴儿与生物学根源",
+     "text": "Sandra Trehub 研究婴儿：对婴儿来说，music 与 speech 不是两件事，而是 continuum（连续体）。母亲对婴儿说话的声音介于 speech 与 song 之间，能 regulate infants' emotional states（调节婴儿情绪），让婴儿进入 trancelike state（恍惚状态），随后入睡或安静。Charles Rosen 则代表旧观点：music 完全 abstracted from the world（脱离现实世界）。题点：Q31 E 段 → [[viii]]（我们是否天生为音乐而生）；Q37 Rosen → [[A]]（音乐存在于世界之外）；Q38 Trehub → [[C]]（音乐是人类必需品）；Q40 全文主旨 → [[C]]（音乐在人类社会中的角色）。"
+    }
+   ],
+   "eye": [
+    "A music/language contrast",
+    "B historical theories",
+    "C current research",
+    "D animal music",
+    "E biology/babies",
+    "Pinker F",
+    "musicologists B",
+    "Pythagoras E",
+    "Schwartz D",
+    "Hauser G",
+    "Rosen A",
+    "Trehub C",
+    "Q39 B",
+    "Q40 C。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "段落标题（Q27–31）",
+    "人物匹配（Q32–38）",
+    "单选（Q39–40）"
+   ],
+   "cat": "culture"
+  },
+  {
+   "id": "R19",
+   "title": "What Do Babies Know?",
+   "cn": "婴儿知道什么？",
+   "part": "P3-8",
+   "paras": [
+    {
+     "h": "一、Baby lab 如何“读”婴儿的心",
+     "text": "9 个月大的 Daniel 被放进高椅、推到黑屏后，突然看不到妈妈，先是皱眉、四处找，随后尖叫。研究者说，这是婴儿被独自留下时的 usual expression（常见反应），并不奇怪。妈妈抱起安慰两分钟后，他又回到 Manchester University 的 Baby lab（婴儿实验室）。实验里，红玩具火车沿轨道进隧道，眼动仪追踪他的视线，每秒测瞳孔直径 50 次；刺激重复后，他 habituated（习惯化），attention 下降；出现 novelty（新异刺激）时，注意又回升。题点：Q27 婴儿被留下后的反应不奇怪 → [[TRUE]]；Q28 父母高估婴儿认知 → [[NOT GIVEN]]；Q29 仅 100 次实验就能证明理论 → [[FALSE]]；Q38 关于 Daniel 第三段 → [[B]]（习惯变化后注意下降）。"
+    },
+    {
+     "h": "二、Piaget 与 nativists：经验建构 vs 先天预装",
+     "text": "Piaget（皮亚杰）认为 9 个月以下婴儿没有 object permanence（客体永久性），不知道看不见的东西仍存在，知识要靠 experience（经验）逐步 construct（建构）。Nativists（先天论者）则用更精细的实验提出：婴儿出生就带有物理世界、数学和语言的 rudimentary programming（初步程序）。题点：Q30 Piaget 理论在 1920s 被父母拒绝 → [[NOT GIVEN]]；Q33 Piaget：婴儿不知道看不见仍存在的事物 → [[B]]（before they learn from experience）；Q34 Piaget：知识来自经验 → [[E]]；Q35 认知科学家：婴儿有语言学习机制 → [[A]]（出生前就具备）。"
+    },
+    {
+     "h": "三、Sirois 的反驳：盯得久 ≠ 懂“不可能”",
+     "text": "Baillargeon 与 Spelke 发现 3.5 个月婴儿看 impossible event（不可能事件）更久，认为婴儿已有 built-in knowledge（先天知识）。Sirois 不质疑实验方法，认为 methods are correct and replicable（方法正确、可重复），问题在 interpretation（解释）：婴儿不是懂 impossibility，只是对 novel stimuli（新异刺激）更感兴趣；熟悉的物体发生不可能事件，并不比新物体的可能事件更有趣。题点：Q31 Sirois 结论接近 Piaget → [[TRUE]]；Q32 Sirois 发现实验设计严重缺陷 → [[FALSE]]；Q36 Sirois 认为婴儿只是对 novel stimuli 有反应 → [[D]]；Q37 注意下降发生在 → [[C]]（看同样的东西一段时间后）；Q40 第六段实验争论 → [[D]]（婴儿不是被所有颜色吸引，Sirois 指出对 novelty 的解释）。"
+    },
+    {
+     "h": "四、婴儿如何学习：视觉缓冲与“统计学习机”",
+     "text": "Sirois 说婴儿起初 \"know squat\"（啥也不懂），只有少数 primitive reflexes（原始反射），例如眼睛天生追着人脸；大脑还有 visual buffer（视觉缓冲），物体消失后仍短暂保留影像，但这只是 lingering perception（残留知觉），不是概念理解。当 buffer 与眼前信息 mismatch（不匹配），婴儿就调动 attention 去 clear buffer（清除缓冲），学习由此发生。所以学习不是魔法，而是 laborious（费力的）statistical-learning machine（统计学习机器）在工作。题点：Q39 第四段作者观点 → [[A]]（关于婴儿知道什么的理论随时间变化）。- [[Pencil]]：lightning→under a [[tree]]；dirty→[[soft]]；mark→[[sheep]]；hardness→[[clay]]（不是 graphite）；Russian→[[grease]] pencils；Q10 FALSE。- [[Ahead of its Time]]：police→Stage 2；Koelmeyer→[[European]]；Watt→[[radiocarbon]]；bone→[[sample]]；GNS→[[296]]；surprise→[[race / gender]]；shipwreck→Q13。- [[The Pearl]]：ancient customs→A；difficulty→E；value→F；mechanism→C；Ancient Rome→B；Persia→J；imitation→K Spain；Akoya→F Japan；large→C Australia；best→D Bahrain。- [[Flood]]：Plan A→A；twisty/dyke→B；LA→G；UK→D；three nations→E；Mississippi / London / The Netherlands / Berlin / LA。- [[Ants]]：leaf-cutters→A；lower attines→B；both→C；Escovopsis→E；monoculture risk→D；new fungus→F；Streptomyces→H；Q25 Currie verified→A；Q26 useful to humans→C。- [[Malaria]]：bad air→[[miasma]]；short life→[[life expectancy]]；inherited→[[hereditary]]；real cause→[[culprit]]；breakthrough→B；Missiroli→E；modern readers→F；body→A。- [[Graffiti]]：chemical damage→D；coating→G；social decline→B；different prevention→E；quick removal→B；trial→B；risk→D；social history / tag / protective equipment / low pressure water。- [[Deserts]]：particles→C；20th-century farmland→E；types→A；solution→I；migration→F；disagreement→H；fatal farming→D；rainfall main cause FALSE；media uninterested FALSE；tech still needed FALSE。- [[Talbot Park]]：A x；B ix；C i；D iv；E ii；F v；G vii；Lundy→D；Bodman→A；Bracey→C；density / architects / budget。- [[Bird Migration]]：A iv；B v；C ii；D x；E vii；F i；G viii；fly further A；night less water C；parental guidance / compass / predators / visible。- [[Coastal Archaeology]]：climate→B；boats gap→C；air→D Fisheries；17 T 18 F 19 T 20 F 21 NG 22 T 23 T；24–26 B/D/F。- [[Mother Tongue]]：bilingual ability / rate / area / family / dislocation；Toronto 58%→Q10 TRUE；Goethe→lend weight；suspicion→time away；Q11 F，Q12–13 NG，Q14 T。- [[John Franklin]]：Navy→A；bully→D；popularity→H；no historical evidence→C；after expedition→B；central scheme→H；personality / bully / timelessness / guidebook；Q11 D 12 C 13 C 14 A。- [[Voynich]]：age NG；donated F；access T；symbols F；frequency→Friedman；Rugg→A；sanity→Churchill；Bacon→Newbold；microscope / concepts / computer / spectral analysis / table；主旨 C。- [[Future Language]]：minority / disappearance / funding / significance / difference；selection random F；similarities NG；1000-page unsuitable T；schools NG；apostrophe→A；WOLP→D；globalisation→B；keep language C。- [[Margaret Mahy]]：mutual criticism NG；traditional themes No；children > teen NG；welcoming Yes；at ease No；everyday / exotic and ordinary / magical / unsurprising；The Magician→B；Bubble Trouble→C；generations→D；reader→C。- [[Class Size]]：public issue→A；random→A；STAR criticism→D；same result→E；existing data→B；California→B；SAGE→C；C 37；B 38–40。- [[Music]]：A music/language contrast；B historical theories；C current research；D animal music；E biology/babies；Pinker F；musicologists B；Pythagoras E；Schwartz D；Hauser G；Rosen A；Trehub C；Q39 B；Q40 C。- [[Babies]]：abandoned reaction T；parents overestimate NG；100 experiments F；Piaget rejected NG；Sirois≈Piaget T；design flaws F；Piaget B/E；nativists A；Sirois D；attention C；Daniel B；theories change A。| 人物/机构 | 文章 | 必记命题 ||---|---|---|| Sam Tobin / Dr Ferris / Koelmeyer / Watt / GNS | Ahead of its Time | Tobin 发现 skull；Ferris→female；Koelmeyer→European；Watt→40–45 岁、radiocarbon；GNS→296 years || Wilfrid Voynich / Newbold / Friedman / Landini / Rugg | Voynich | Voynich 1912 购书；Newbold 的 Bacon+显微镜解读被否；Friedman→词频+人造语言+computer；Landini→spectral analysis；Rugg→grille/table 证明可伪造 || Mark Turin / Thangmi / WOLP | Future Language | WOLP 记录 oral literature；Thangmi 三语词表；Nepal 100 languages；globalisation paradox || Margaret Mahy / Elizabeth Knox / David Hill | Margaret Mahy | Knox→singularity；Mahy→日常灵感、exotic/ordinary、magical adolescents、predictable endings；Hill→受她语言敏感影响 || Piaget / Sirois / Baillargeon & Spelke | What Do Babies Know? | Piaget→object permanence 靠经验；Baillargeon/Spelke→婴儿盯 impossible event 更久；Sirois→方法对、解释错，只是 novelty || Pinker / Pythagoras / Schwartz / Hauser / Trehub | Music | Pinker→auditory cheesecake；Pythagoras→数学比例；Schwartz→speech 对应 chromatic scale；Hauser→动物不按人的方式造乐；Trehub→婴儿与 music necessity || Currie / Mueller / Schultz / Rehner | Leaf-cutting Ants | Currie→Escovopsis + Streptomyces；切叶蚁单一 clone，lower attines 多样；Streptomyces 产生 antibiotic || Grassi / Snowden / Mussolini / Missiroli / Coppi | Malaria | Grassi→female mosquito；Snowden→社会政治史；Mussolini→propaganda；Missiroli→扣 quinine 做 DDT 实验；Coppi→被漏诊 || James Lundy / Graham Bodman / Stuart Bracey | Talbot Park | Lundy→族裔文化设计；Bodman→intensive tenancy management；Bracey→社区活动 || Achilles / STAR / California / SAGE | Class Size | STAR→random assignment、minority benefit；California→teacher shortage、resource disparity；SAGE→30% poverty schools |- [[ONE WORD ONLY]]：`tree / soft / sheep / mines / string / clay / grease`；`police / European / radiocarbon / sample / 296 / race / archaeologists / Australia / shipwreck`；`miasma / culprit / density / architects / budget / visible`。- [[NO MORE THAN TWO WORDS]]：`parental guidance / spectral analysis / social history / protective equipment / low pressure water / life expectancy / real culprit / exotic and ordinary`。- [[易错拼写]]：`Mississippi`、`London`、`The Netherlands`、`Berlin`、`Los Angeles / LA`、`Bahrain`、`Thangmi`、`Nepali`、`Escovopsis`、`Streptomyces`。- [[易错限定]]：Pencil 的硬度由 `clay` 决定；Ants 的体表物质是\"对人类有用的抗生素来源\"，不是\"抑制所有真菌\"；Deserts 中媒体并非不关心；Babies 中 Sirois 否认的是 `interpretation`，不是实验方法；Music 中动物实验的问题是测试材料来自人类音乐。1. 先看题型：填空/摘要先判词性和字数，段落匹配先找转折与评价，人物匹配先圈 `argued / believed / found / suggested`。2. 再回原文找同义替换：`hardness→clay`、`bad air→miasma`、`no parental guidance→innate map`、`method correct→interpretation wrong`。3. 最后核对限定：`only / most / all / same / main` 是 T/F/NG 的高频陷阱；未提是 NG，相反才是 FALSE。"
+    }
+   ],
+   "eye": [
+    "abandoned reaction T",
+    "parents overestimate NG",
+    "100 experiments F",
+    "Piaget rejected NG",
+    "Sirois≈Piaget T",
+    "design flaws F",
+    "Piaget B/E",
+    "nativists A",
+    "Sirois D",
+    "attention C",
+    "Daniel B",
+    "theories change A。"
+   ],
+   "src": "12月笔记",
+   "qtypes": [
+    "判断题（Q27–32）",
+    "句子匹配（Q33–37）",
+    "单选（Q38–40）"
+   ],
+   "cat": "mind"
+  },
+  {
+   "title": "When people are 'deaf' to music",
+   "cn": "失歌症与认知心理学",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "尽管音乐是人类的一种 universal instinct (普遍本能)，但个体间的 musical competence (音乐能力) 存在差异。患有 congenital amusia (先天性失歌症) 的人不仅无法唱准音，更无法 discriminate (区分) 微小的音程差异，也经常表现出 an inability to follow the beat of music (无法跟上音乐节拍)。有趣的是，这种 impairment (障碍) 高度 specific (特定的) 于音乐领域，与语言能力 independent (相互独立的)，因此对于失歌症者来说，理解语言含义是 not a problem (毫无问题的)。目前，科学界试图寻找其病因，但确切原因仍未完全 understood (被理解/查明)。脑部扫描显示，当音调发生较大变化时，失歌症者的大脑会 overreact (过度反应)，其反应比正常人更 marked (显著)。然而，作者对此持 skeptical (怀疑的) 态度，认为在大多数文化中，音乐能力固然被 culturally valued (具有文化价值/被认为 desirable 令人向往的)，但这仅是 innate (先天的) 音乐能力 continuum (连续谱) 的一端，目前并无证据表明它会造成任何 detrimental (有害的) 影响。"
+    },
+    {
+     "h": "失歌症（Amusia）全特征逻辑图谱",
+     "text": ""
+    },
+    {
+     "h": "核心缺陷",
+     "text": ""
+    },
+    {
+     "h": "",
+     "text": "唱不准：无法在调上唱歌（unable to sing in tune）。 打不准：跟着旋律打节拍（tapping a rhythm）表现极差。 听不出细微差别：能听出相隔很远的音高，但无法分辨小于半音的音程（intervals smaller than a half step）。 听不出走调：当旋律中只有一个音符改变导致跑调时，他们察觉不到（do not notice a problem）。"
+    },
+    {
+     "h": "保留能力",
+     "text": ""
+    },
+    {
+     "h": "",
+     "text": "语言能力完全独立：音乐障碍不是由语言障碍引起的（independent of one another）。 声调语言无压力：对于像中文这样靠声调区分意思的语言，他们没有任何辨别困难（no deficiencies）。因为语言里的固有线索（linguistic cues）让辨义变得很简单。 日常听觉正常：能听出旋律的情绪（mood），能听声辨人，能识别环境声音。 听力本身没问题：没有听力缺陷（no hearing deficit）。"
+    },
+    {
+     "h": "大脑机制",
+     "text": ""
+    },
+    {
+     "h": "",
+     "text": "不是耳朵的问题，是脑子处理的问题：缺陷不在听觉皮层（auditory cortex），而在于大脑对旋律的高级处理（higher processing）。 微小变化：毫无反应：对小于半音的音高变化，大脑完全不反应。 巨大变化：过度反应（Overreact）：当音调变化很大时，失歌症者右脑的活跃度是正常人的两倍（twice as much）。"
+    },
+    {
+     "h": "作者定性",
+     "text": ""
+    },
+    {
+     "h": "",
+     "text": "先天性 vs 后天性：后天可能由脑损伤引起；但先天性失歌症（congenital）与脑损伤、听力问题、缺乏音乐接触都无关。确切原因目前仍是 not yet well understood。 只是一个连续谱（Continuum）：音乐能力就像肤色、智力一样，分布在一个连续谱上。缺乏音乐能力不代表异常（abnormal）。 不一定是残疾（Disability）：作者（作为神经生物学学生）持怀疑态度（skeptical）。只有证明缺乏音乐能力真的对生存有害（detrimental），才能叫残疾。在现代社会，不会唱歌并不影响找对象或生存。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R20",
+   "eye": [],
+   "qtypes": [],
+   "cat": "health"
+  },
+  {
+   "title": "New Understanding of Giraffes in the Wild",
+   "cn": "长颈鹿的生理与行为",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "长期被研究界 overlook (忽视) 的长颈鹿，近期揭示了其复杂的生存策略：雌性间存在亲密关系，而幼崽极易受到攻击。当面临威胁时，母长颈鹿会勇敢地使用 kicking legs (踢腿) 来 defend (防御/保护) 幼崽。有趣的是，年轻雄鹿在遇到 dominant (强势的) 成年雄鹿时，会立刻把自己装得 small and innocent (弱小且无辜) 以避免冲突。其独特的 physiological (生理的) adaptations (适应) 令人惊叹：花色的皮毛在树下提供 camouflage (伪装)；嘴和舌头像 hands (手) 一样灵活采食；幼年时期脖子长度受限，是为了给母亲提供 an easier birth (更容易的分娩过程)。此外，其心血管系统拥有 extra-strong veins (超强静脉)，且心脏大小对于如此庞大的体型仅属 normal size (正常大小)。而其神经系统反应较慢，是因为 signals (信号) 需要传输到大脑的 distance (距离) 更远。随着栖息地日益 scarce (稀缺)，这些新知识对保护工作至关重要。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R21",
+   "eye": [],
+   "qtypes": [],
+   "cat": "animal"
+  },
+  {
+   "title": "A new look for Talbot Park",
+   "cn": "城市设计与社区改造",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "曾被称为 ghetto (贫民窟) 的 Talbot Park 经历了耗资巨大的重建。设计团队摒弃了 uniform (统一的) 廉价感建筑，采取了\"mix and match\"策略以应对高 density (密度) 的住房需求。项目通过高效设计 optimize (优化) 了耐用性，并采用开放式布局打破封闭的 cul-de-sacs (死胡同)。尽管引入了严格的 tenancy (租赁) 管理和行为规范，但面对复杂的 cosmopolitan (国际化) 人口和 low socio-economic (低社会经济) 现状，这种包容性设计使该社区免于 deteriorate (恶化)，被认为代表了未来公屋发展的方向。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R22",
+   "eye": [],
+   "qtypes": [],
+   "cat": "society"
+  },
+  {
+   "title": "The Whale Goes to Court",
+   "cn": "鲸鱼上法庭",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "1818年的纽约发生了一场关于\"鲸鱼是否是鱼\"的controversial (有争议的) 诉讼案。案件的起因是商人Judd拒绝支付鱼油检验费。需要注意的是，这并非1818年introduced (引入) 的新规，而是一项一直存在的old law (旧法律)。 在当时，传统的分类框架认为非鸟非兽即鱼，因此公众普遍认为鲸鱼是鱼。然而，审判引发了sensational (轰动性的) 公众辩论，说明许多纽约人对该案非常感兴趣（对应Q4）。法庭上，一方试图引入新的科学分类法，另一方律师则将其转化为科学与常识的博弈。对方律师猛烈攻击科学专家的立场，声称其思想 origin in Europe (起源于欧洲)，试图以此infuriate (激怒) 追求独立的纽约市民。 然而，最终让Judd赢得官司的，并非高深的科学论证，而是来自纽约市场merchants (商人们——对应Q11具体主体) 的常识性陈述。他们implicitly (本能地/含蓄地) 明白鲸油和鱼油截然不同。这场审判的legacy (遗产/深远影响) 在于持续探讨了一个核心问题：在自然世界的定位上，究竟是由科学专家还是公众意见来做决定。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R23",
+   "eye": [],
+   "qtypes": [],
+   "cat": "society"
+  },
+  {
+   "title": "Lean Production Innovation",
+   "cn": "精益生产",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "全球制造业经历了从craft (手工) 到 mass (大规模) 的演变。虽然将精益生产（lean production）superimposing (叠加) 到现有系统会带来痛苦和 upheaval (剧变)，但全球制造商都在努力采用这种 innovative (创新的) 体系。精益生产结合了手工的 customised (定制的) 优势和大规模的 standardised (标准化的) 低成本，同时避免了后者的 rigidity (僵化)。 精益生产的目标分为几个层面。在E段中，除了 cost reduction (降本)，还必须实现三个 interdependent (相互依存的) 目标（数量控制、质量保证、尊重人性），且 none... separately (不可分割)，这构成了控制支出的策略（对应错题Q18：x. Interdependent strategies for controlling expenditure）。 在F段中，核心机制是 just-in-time (准时化)。为了保证物料流转，零部件必须在正确的时间以正确的数量到达，这实质上是在控制 supply (供应)，从而消除了 superfluous (多余的) 库存。系统甚至需要反向操作，员工去前道工序 withdraw (提取) 所需数量的零件（对应错题Q19：vi. Procedures for controlling supply）。 在G段中，另一机制是 autonomation (自働化)，即自动检查生产过程中的 abnormalities (异常)。为了控制 quality (质量)，必须防止缺陷的 multiplication (倍增)。因此，设备配备了 stopping devices (停止装置)。一旦发生异常，虽然工人会按下停止键，但真正被悬挂在高处、用来指示问题位置的是 lights (指示灯)（对应错题Q26，注意题干主语是 suspended）。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R24",
+   "eye": [],
+   "qtypes": [],
+   "cat": "tech"
+  },
+  {
+   "title": "The Costs of Brand Loyalty",
+   "cn": "品牌忠诚度",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "人们往往对从小吃到的食物retain strong preferences (保持强烈的偏好)。研究表明，这种品牌忠诚度源于童年，当面对新食物时，儿童会产生一种predisposition (倾向/癖性) 去恐惧它。经济学家通过追踪移民的消费模式证实，这种忠诚度不仅广泛，而且非常stubborn (顽固的/难改变的)，即使生活在新环境，他们对熟悉品牌的需求依然insist (坚持)，通常需要20年甚至50年才会减半。 这种固执的消费习惯对贸易经济学具有重要的implications (启示/潜在影响)。当市场开放，面临更wider range (广泛范围) 的进口食品时，传统本地食物可能变得relatively (相对地) 更贵。理论上，消费者应调整习惯去购买最便宜的食物以boost (促进/提高) 卡路里摄入，但现实是，由于人们对熟悉食物的insistence (坚持——对应错题Q38)，他们宁愿花更多钱买熟悉的品牌。 这种拒绝改变习惯的做法在发展中国家可能带来严重后果。特别是在undernutrition (营养不良) 高发的地区，adequate nutrition (充足的营养——对应错题Q39) 已经是个大问题。儿童期营养不足会产生detrimental (有害的) 影响，导致成年人工作能力下降，甚至产生irreversible (不可逆转的) 长期健康后果，最终hinder (阻碍) 国家的发展"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R25",
+   "eye": [],
+   "qtypes": [],
+   "cat": "society"
+  },
+  {
+   "title": "Memory Champions",
+   "cn": "记忆冠军",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "关于\"人类记忆力极限\"的探究，文章逻辑层层递进。牛津大学的考场见证了记忆锦标赛的激烈角逐。选手们普遍运用一种古老的 loci method (记忆宫殿法)，通过将信息与特定的物理空间相关联来 facilitate (促进/帮助) 回忆。 在具体策略上，选手Ed Cooke展示了极其 sophisticated (复杂精妙的) 技巧。他如何记忆复杂的序列呢？他将卡牌赋予特定的画面，并在脑海中走一条 mental journey (心理旅程)，通过这种精细的编码系统来 retrieve (提取) 信息（对应错题Q27，详细描述选手记忆复杂序列的方法，对应D段）。研究大脑扫描发现，冠军在记忆时激活的脑区与常人不同，但这只是大脑运作机制的差异，并非疾病。 相比之下，所谓的\"photographic memory (过目不忘的能力)\"并无科学依据。真正被称为\"自然记忆者\"的俄罗斯记者S.V.，其超凡记忆力部分归因于他患有一种不寻常的状况——synesthesia (通感症)。这是一种罕见的 sensory (感官的) 状况，感官交错，极大地提升了记忆（对应错题Q32，提到导致记忆力提升的不寻常状况，对应F段）。然而，天才并非不可复制。心理学家Ericsson通过实验证明，通过长期的训练，普通人的记忆力可以 dramatically (显著地) 提升。S.V.本人在两年内将记数字的能力从7个提升到了80多个（对应错题Q28，举例说明某人的记忆力随时间推移得到提升，对应G段）。这证明，通过持续的练习，原本表现普通的自然记忆者或策略型选手都能突破极限，所谓的 innately superior (天生优越的) 记忆力并不存在。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R26",
+   "eye": [],
+   "qtypes": [],
+   "cat": "mind"
+  },
+  {
+   "title": "Carnivorous plants",
+   "cn": "食肉植物",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "食肉植物拥有奇特的 adaptations (适应性)。达尔文观察到捕蝇草的叶片能形成临时的\"胃\"来 secrete (分泌) 酶。现代生物学揭示了其复杂的捕食机制，如捕蝇草依靠电荷积累触发闭合，而狸藻则通过泵水制造负压。食肉植物捕食并非为了直接获取能量，而是为了提取氮磷来 build light-harvesting enzymes (构建捕光酶)。虽然它们利用动物营养造酶是客观事实（对应错题Q7：尽管它们的光合作用效率极低，但\"造酶\"这个动作确实存在），但这种策略在 poor soil (贫瘠土壤) 中赋予了它们竞争优势。然而，这些高度 sensitive (敏感的) 植物正面临化学肥料和栖息地丧失的严重威胁。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R27",
+   "eye": [],
+   "qtypes": [],
+   "cat": "animal"
+  },
+  {
+   "title": "Walking and shoes in eighteenth-century London",
+   "cn": "步行与鞋履",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "早期伦敦街道泥泞不堪，步行受到极大 restricted (限制)。城市中的步行文化弱于 countryside (乡村)（对应错题Q24：城市与乡村的对比）。随着18世纪中期铺设 pavements (人行道)，步行逐渐流行。这种生活方式的改变反映在鞋履设计上，男女鞋款开始出现 diverge (分化)。男鞋注重耐用的皮革，女鞋则用易损的纺织品。鞋履不仅是实用工具，更具有强烈的社会象征意义：女性鞋款与服装相 harmonised (协调)，而富裕男性的鞋则用来 distinguish (区分) 穿戴者与其他群体（对应错题Q21-22）。令人遗憾的是，这种关于男性鞋履的象征意义，在服装史上曾被专家 overlooked (忽视)（对应错题Q15：比以往承认的更重要）。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R28",
+   "eye": [],
+   "qtypes": [],
+   "cat": "history"
+  },
+  {
+   "title": "thylacine",
+   "cn": "袋狼",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "围绕袋狼是否存活，各界人物观点交锋： Hans Naarding：1981年他声称目击袋狼。消息传出后，他被各国的电视摄制组 besieged (包围)，引发了对该故事的 great deal of international interest (极大的国际兴趣——对应错题Q23)。但他本人认为，若袋狼幸存，最好 not to disturb (不要去打扰) 它们。 Randolph Rose：坚信袋狼已灭绝。根据保护主义者的共识，population base (种群基数) 低于1000的动物注定会在60年内灭绝。 David Pemberton：质疑专家的估算。他以美洲豹和腔棘鱼为例，指出关于物种灭绝的 opinions can be mistaken (看法可能是错误的)。 Nick Mooney：负责调查所有目击事件。2005年，一位游客提供了数码照片。Mooney认为，表面上看，这些 fresh evidence (新证据) 是他们见过的最 convincing (有说服力的)/ credible (可信的) 生存案例之一（对应错题Q24）。但他也指出，许多其他目击者往往是 victims of obsession (强迫症的受害者)，充满 blind optimism (盲目乐观)。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R29",
+   "eye": [],
+   "qtypes": [],
+   "cat": "animal"
+  },
+  {
+   "title": "Royal Academy of Art in London",
+   "cn": "皇家艺术学院",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "举办了《澳大利亚风景画200年》（200 Years of Australian Landscapes）展览，旨在通过艺术 chart the evolution (勾勒演变) 展现国家历史。策展人是皇家艺术学院展览总监 Kathleen Soriano。 最早殖民期 & 19世纪初至中叶（early 1800s to mid-1800s）：因殖民纽带（colonial ties），早期澳大利亚艺术不可避免地反映英国对风景画的钟爱，受英、法、德欧洲艺术强烈影响（Q38对应E：strong European flavour），自身特质尚未成形。 19世纪中叶起（mid-19th century onward）：尽管评论家认为选材 conservative/conventional (保守/常规)，皇家艺术学院仍 nevertheless embracing the peculiarities (转而接纳澳洲艺术的独特性——Q37对应F)。 20世纪至当代（20th century to current generation）：涵盖表现主义、现代主义到当代艺术家。展览证明澳大利亚艺术发展出了真正的 distinctiveness (独特性——Q30选YES)。当代艺术家并未普遍排斥英国风景画传统，反而 indirectly (间接地) 与其保持关联（Q31选NO）。 Joanna Mendelssohn（澳大利亚评论家/副教授）： 对展览选材规则如此保守感到惊讶（Q33B），认为英国艺术价值观主导了展览。 指出伦敦作为艺术中心地位正在下降，如今中国/上海是最重要艺术市场，年轻艺术家向往威尼斯双年展和巴塞尔，不再有绝对的 centre and periphery (中心与边缘——Q36A)。 Kathleen Soriano（策展人）： 想展示澳洲艺术如何发展出与风景和光线相关的 real distinctiveness (真正独特性——Q30)。 将 Aboriginal art (原住民艺术) 放在首位，因其是\"最早的（first）\"，且 started in and on the landscape (发端于土地之上)，体现土地的历史重要性（Q40对应C），应作为澳洲艺术史一部分而非独立展出（Q35C）。 Shaun Gladwell（悉尼出生的当代影像艺术家）： 作品《Storm Sequence (2000)》拍摄其在邦迪海滨滑板、远方风暴肆虐的场景。 受Turner启发，关注 atmosphere affect vision (氛围影响视觉)，将浪漫主义风景传统 personal (个人化)，采用主观方式描绘风景（Q34A），对应反映自然环境营造的情绪（Q39对应A）。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R30",
+   "eye": [],
+   "qtypes": [],
+   "cat": "culture"
+  },
+  {
+   "title": "Ambergris",
+   "cn": "龙涎香",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "龙涎香是一种 waxy grey substance (蜡状灰色物质)，在古代因其药用价值备受珍视，且被广泛用作 spice (香料/调味品)，加入食物或酒中（对应错题Q2：a food flavouring = A. ambergris only）。它本身 pleasantly aromatic (气味芬芳)，加热时更甚（对应Q4：sweet-smelling），在香水制造中作为 fixing agent (定香剂) 能长期保持香味。龙涎香价值连城（worth its weight in gold），但这只是价值比喻，并未被用作流通货币（对应错题Q3：used as currency = D. neither）。 2. 与琥珀（Amber）的混淆与历史人物辨析 阿拉伯人称龙涎香为\"ambar\"，中世纪西方曾误称为amber。真正的琥珀（矿物学名 succinite）是 fossilised tree resin (化石化的树脂)，通常呈黄色，hard, transparent, brittle, odourless (坚硬、透明、易碎、无味——对应Q6：can be seen through)，用于制烟嘴、珠子等饰品；而龙涎香柔软、芳香。 Herman Melville（美国作家）：在《白鲸》(Moby Dick, 1851) 第92章中 pours scorn (嗤之以鼻/猛烈抨击) 将二者混为一谈的人，明确对比了两者（对应Q5：referred to by Melville = both）。 Marco Polo（马可·波罗）：13世纪在索科特拉岛目击抹香鲸呕吐龙涎香，但误以为是鲸鱼在深海吞下的。 Joseph Banks & Dr Franz Xavier Schwediawer：1783年向皇家学会提交论文，确证龙涎香来自抹香鲸体内。 3. 形成机制与近代商业捕鲸 抹香鲸（sperm whale）捕食巨型乌贼。由于消化乌贼坚硬的 beaks (喙) 刺激下肠，产生恶臭黑液（是否属 pathological [病理性的] 尚不确定），随后被 vomited up (呕吐出来)，接触空气后 hardens (硬化) 并散发芳香。19-20世纪商业捕鲸中，超过90%的龙涎香作为加工鲸尸（processing of the whales' carcasses）的副产品提取（Q10 TRUE）。1972年法案禁止贸易后，香水业中龙涎香已被天然或 synthetic (合成的) 材料 supplanted (取代——Q12 FALSE)，近期价值与新用途均未提及（Q11/Q13 NG）。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R31",
+   "eye": [],
+   "qtypes": [],
+   "cat": "nature"
+  },
+  {
+   "title": "A study of western celebrity",
+   "cn": "西方名人",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "西方名人文化经历了漫长的evolution (演变)。名人（celebrity）一词源自拉丁语 celeber (意为频繁出入或人口稠密)。在古代，名人主要是人们崇拜的deities (神祇) 与拥有超人体力的gladiators (角斗士) 和奥运优胜者；围绕神祇的myths (神话) 与绯闻满足大众好奇。 进入Dark Ages (黑暗时代)，面对战争、疾病与粮食短缺等hardship (困苦)，君主与宗教人物维持名人地位，其奇迹般生平成为大众少有的消遣。到了Renaissance (文艺复兴)，艺术与创造力获得更高价值，艺术家超越政治和宗教人物成为名人。 1700年代出版业实现commercially viable (商业上可行)，written word (书面文字) 广泛普及，识字平民人数大增（对应错题Q19：Literacy = people who could read），形成mass audience (大众受众)，使名人的widespread celebrity (广泛名气) 突破地域限制，通过newspapers (报纸) 传遍全球（Q19正确标题 viii，而非名人对媒体的态度）。 进入modern era (现代)，broadcasting (广播/电视) 彻底改变名人概念：广播、电影、电视和真人秀让名人依靠attractive appearance (迷人外表) 而非才能走红，能否成名取决于audience (观众) 的反应。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R32",
+   "eye": [],
+   "qtypes": [],
+   "cat": "culture"
+  },
+  {
+   "title": "A survivor's story",
+   "cn": "幸存者的故事",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "新西兰作为 fauna dominated by birds (鸟类主导的动物群) 的岛国，曾有一种现已 extinct (灭绝的) 的笑鸮（laughing owl）。19世纪欧洲定居者到来时它曾广泛分布，面对 Polynesian rat (波利尼西亚鼠) 的 predation (捕食)，笑鸮 turned the tables (反客为主)，将啮齿动物纳入食谱，甚至能捕杀另一种新西兰猫头鹰 morepork 以及更大的鸟（weka）。然而，由于 specimen collectors (标本收藏者)、habitat changes (栖息地改变) 以及猫、白鼬等外来捕食者，笑鸮在20世纪初 wiped out (被消灭)，其 demise (消亡) 令人唏嘘。令人惊讶的是，体型 smaller (更小的) morepork 幸存至今——反推出笑鸮比 morepork 体型更大（对应错题Q3：TRUE）。 Morepork 体表有 speckled (斑点的) 深棕色羽毛，体长约 29 centimetres (29厘米——对应错题Q8，必须带单位)。羽毛边缘有 fringes (流苏/边缘羽)，飞行几乎无声；具有 acute hearing (敏锐听觉) 和感光的大眼。它们在树洞、植物丛或岩石根部 cavities (空隙) 筑巢，雌鸟产卵并 incubates (孵卵) 20-30天，雄鸟喂食。雏鸟覆浅灰 down (绒毛)，第8天睁眼，约35天可飞。 白天它们在 roosts (栖息处) 睡觉；夜晚捕食大型 invertebrates (无脊椎动物)、鸟类和鼠类。捕食时，morepork 用锋利的 talons (利爪) 抓捕或 stun (击晕) 猎物，然后用 bill (鸟喙) 将其带走（对应错题Q10：transports = carries away，填bill而非talons）。白天，小型鸟类会 mob (围攻) 昏昏欲睡的 drowsy (困倦的) morepork，把它们从栖息处赶走（对应错题Q11：during the day，而不是地点roosts）。 Morepork 也是 ungracious hosts (不友善的东道主)，曾吃掉引入 Motuora 岛的大量 plovers（culprits [罪魁祸首]）。尽管目前仍较常见，其数量因捕食和栖息地丧失呈 gradual decline (逐渐下降)。雌鸟作为洞巢鸟在繁殖季易受白鼬、负鼠侵害，卵和雏鸟也面临鼠类威胁。 Pesticides (杀虫剂) 构成间接威胁，作为食物链顶端的猫头鹰会摄入猎物中的 accumulative poison (累积性毒素)。环保部通过安装 transmitters (发射器) 监测其 survival and mortality (存活率与死亡率)。 黄昏时，morepork 发出 melancholy (忧郁的) 叫声，宣示 territory (领地)。在毛利传统中，它被称为 ruru，被视为警觉的 guardian (守护者)，与精神世界相连，是通往神界的信使；高亢尖锐的叫声预示坏消息，低沉常见的叫声 heralds (预示) 好消息。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R33",
+   "eye": [],
+   "qtypes": [],
+   "cat": "animal"
+  },
+  {
+   "title": "coins",
+   "cn": "硬币",
+   "part": "",
+   "paras": [
+    {
+     "h": "",
+     "text": "硬币（coins）作为人类最耐久的 artefacts (人造器物)，正逐渐被纸币和电子货币 demoted (降格) 为找零，面临 obsolete (淘汰的) 风险。然而在考古学中，硬币是珍贵的 documentary evidence (文献证据)，展现了 exquisite craftsmanship (精湛工艺)。 硬币起源于约2500-2700年前的古吕底亚王国（Lydia）。在硬币出现前，贸易依赖 barter (以物易物)，需双方实物到场且易受海运 spoilage (腐坏)。金属硬币更具 portable (便携性)，但 hoards (窖藏) 易招致盗窃。希腊civilisation（由众多 city-states [城邦] 组成）最先意识到硬币的巨大潜力。 硬币价值基于金属的 intrinsic value (内在价值)，起初多为 silver (银——对应错题Q25，希腊人自采的是白银而非矿坑mines)。若开采规模过大可能导致严重 inflation (通货膨胀)（如后来的西班牙因美洲黄金涌入）。国家只需保证金属 purity (纯度) 以防 fraud (欺诈) 与动乱；阿基米德利用排水法测体积比检验是否 alloyed (掺杂合金)。 古币均用 engraved metal moulds (雕刻金属模具) 手工制作。模具易裂需重刻，导致同款硬币出现无数差异（对应Q21-22 C）；且制币者是 anonymous craftsmen (匿名工匠)，因此没有名字记录（对应Q21-22 A）。希腊人赋予硬币双重功能：价值单位与城邦身份象征，在贸易世界流通以 advertising the qualities of each particular city-state (宣传各城邦特质——对应错题Q18：regional promotion)。 令人惊讶的是，雕塑大师云集的雅典，其硬币图案（雅典娜与猫头鹰）却几乎 unaltered (未改动) 地重复多年；因雅典货币成为国际标准，统一设计意味着 integrity (诚信——对应错题Q19：Unchanging coins signalled trustworthiness)。后来硬币一面从神祇头像演变为君主肖像，罗马人采纳后使历史名人面容得以留存。"
+    }
+   ],
+   "src": "速记卡",
+   "id": "R34",
+   "eye": [],
+   "qtypes": [],
+   "cat": "history"
+  }
+ ],
+ "quick": {
+  "people": [
+   [
+    "Sam Tobin / Ferris / Koelmeyer / Watt / GNS",
+    "Ahead of its Time",
+    "Tobin→skull；Ferris→female；Koelmeyer→European；Watt→40–45 岁、radiocarbon；GNS→296 years"
+   ],
+   [
+    "Voynich / Newbold / Friedman / Landini / Rugg",
+    "Voynich",
+    "1912 购书；Newbold 的 Bacon+显微镜被否；Friedman→词频+人造语言+computer；Landini→spectral analysis；Rugg→grille/table 可伪造"
+   ],
+   [
+    "Mark Turin / Thangmi / WOLP",
+    "Future Language",
+    "WOLP 记录 oral literature；Thangmi 三语词表；Nepal 100 languages；globalisation paradox"
+   ],
+   [
+    "Margaret Mahy / Elizabeth Knox / David Hill",
+    "Margaret Mahy",
+    "Knox→singularity；Mahy→日常灵感、exotic/ordinary、magical、predictable endings；Hill→受她语言敏感影响"
+   ],
+   [
+    "Piaget / Sirois / Baillargeon & Spelke",
+    "What Do Babies Know?",
+    "Piaget→object permanence 靠经验；Baillargeon/Spelke→盯 impossible event 更久；Sirois→方法对、解释错，只是 novelty"
+   ],
+   [
+    "Pinker / Pythagoras / Schwartz / Hauser / Trehub",
+    "Music",
+    "Pinker→auditory cheesecake；Pythagoras→数学比例；Schwartz→speech 对应 chromatic scale；Hauser→动物不按人的方式造乐；Trehub→婴儿 music necessity"
+   ],
+   [
+    "Currie / Mueller / Schultz / Rehner",
+    "Leaf-cutting Ants",
+    "Currie→Escovopsis + Streptomyces；切叶蚁单一 clone，lower attines 多样；Streptomyces 产 antibiotic"
+   ],
+   [
+    "Grassi / Snowden / Mussolini / Missiroli / Coppi",
+    "Malaria",
+    "Grassi→female mosquito；Snowden→社会政治史；Mussolini→propaganda；Missiroli→扣 quinine 做 DDT 实验；Coppi→被漏诊"
+   ],
+   [
+    "Lundy / Bodman / Bracey",
+    "Talbot Park",
+    "Lundy→族裔文化设计；Bodman→intensive tenancy management；Bracey→社区活动"
+   ],
+   [
+    "Achilles / STAR / California / SAGE",
+    "Class Size",
+    "STAR→随机分组、minority benefit；California→师资短缺、资源失衡；SAGE→30% poverty schools"
+   ],
+   [
+    "Ed Cooke / S.V. / Ericsson",
+    "Memory Champions",
+    "loci method 记忆宫殿；mental journey 提取；synesthesia 通感提升记忆；Ericsson→训练可显著提升"
+   ],
+   [
+    "Naarding / Rose / Pemberton / Mooney",
+    "thylacine",
+    "Naarding→1981 目击、国际关注；Rose→种群<1000 会灭绝；Pemberton→专家看法可能错；Mooney→新证据 convincing 但目击者盲目乐观"
+   ],
+   [
+    "Melville / Marco Polo / Joseph Banks",
+    "Ambergris",
+    "Melville→both（明确对比）；Marco Polo→误认来源；Banks & Schwediawer→确证来自抹香鲸"
+   ],
+   [
+    "Kathleen Soriano / Joanna Mendelssohn / Shaun Gladwell",
+    "Royal Academy of Art",
+    "Soriano→策展、Aboriginal art 首位；Mendelssohn→中心/边缘转移；Gladwell→个人化风景、氛围影响视觉"
+   ]
+  ],
+  "spell": {
+   "one": [
+    "tree / soft / sheep / string / clay / grease",
+    "police / European / radiocarbon / sample / 296 / race / archaeologists / Australia / shipwreck",
+    "miasma / culprit / density / architects / budget / visible"
+   ],
+   "two": [
+    "parental guidance / spectral analysis / social history / protective equipment / low pressure water / life expectancy / real culprit / exotic and ordinary"
+   ],
+   "trap": [
+    "Pencil 硬度由 clay 决定，不是 graphite",
+    "Ants 体表物质是「对人类有用的抗生素来源」，不是抑制所有真菌",
+    "Deserts 媒体并非不关心",
+    "Babies Sirois 否认的是 interpretation，不是实验方法",
+    "Music 动物实验的问题是测试材料来自人类音乐",
+    "thylacine 数字 12 million 原词照抄；Tasmania 填岛名"
+   ]
+  },
+  "order": [
+   "先看题型：填空/摘要先判词性和字数，段落匹配先找转折与评价，人物匹配先圈 argued / believed / found / suggested。",
+   "再回原文找同义替换：hardness→clay、bad air→miasma、no parental guidance→innate map、method correct→interpretation wrong。",
+   "最后核对限定：only / most / all / same / main 是 T/F/NG 高频陷阱；未提是 NG，相反才是 FALSE。"
+  ]
+ }
+}

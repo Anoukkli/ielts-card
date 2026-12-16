@@ -8,7 +8,8 @@
   var KEY = 'ielts.speak.v1';
   var TOTAL = 170;
   var DATA = null, ST = null;
-  var CUR = null; // { part, group, k, card }
+  var UNIV = null, UM_FILTER = ''; // P3 万能思路（universal.json）
+  var CUR = null; // { part, group, k, card, backFn }
   var EDIT = null; // 正在编辑的示范草稿 [{ r, t }]
   var LAST_TA = null; // 编辑时最后聚焦的文本框
 
@@ -193,6 +194,190 @@
     return out;
   }
 
+  /* ---------------- P3 万能思路（八本账） ---------------- */
+  var CNM = ['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧', '⑨'];
+  var SHORT = { '压': '压力', '钱': '金钱', '便': '方便', '健': '健康', '成': '成长', '社': '社交', '规': '规则', '文': '文化' };
+  function sName(c) { return SHORT[c] || c; }
+  function cardOf(id) {
+    if (!DATA) return null;
+    for (var i = 0; i < DATA.cards.length; i++) if (DATA.cards[i].id === id) return DATA.cards[i];
+    return null;
+  }
+  async function ensureUniv() {
+    if (UNIV) return true;
+    try {
+      var r = await fetch('universal.json?t=' + Date.now());
+      if (!r.ok) throw new Error(r.status);
+      UNIV = await r.json();
+      return true;
+    } catch (e) {
+      toast('万能思路没加载上，检查网络再试');
+      return false;
+    }
+  }
+  function wireQids(backFn) {
+    $$('[data-card]').forEach(function (b) {
+      b.onclick = function (e) {
+        if (e && e.stopPropagation) e.stopPropagation();
+        openCardFrom(b.getAttribute('data-card'), backFn);
+      };
+    });
+  }
+  function openCardFrom(id, backFn) {
+    stopSpeak();
+    EDIT = null; LAST_TA = null;
+    var list = DATA.cards.filter(function (c) { return c.p === 'P3'; });
+    var k = -1;
+    for (var i = 0; i < list.length; i++) { if (list[i].id === id) { k = i; break; } }
+    if (k < 0) { toast('找不到这张卡'); return; }
+    CUR = { part: 'P3', group: null, k: k, list: list, card: list[k], backFn: backFn || null };
+    renderCard(false);
+  }
+
+  function renderUniversal() {
+    stopSpeak();
+    var ts = UNIV.themes;
+    var rows = ts.map(function (t, i) {
+      var p = t.name.split(' - ');
+      var sep = i === 6 ? '<div class="spu-sec-t">两条补充（你的题库专门补的）</div>' : '';
+      return sep + '<button class="sp-blk spu-tb" data-theme="' + i + '">' +
+        '<div class="spu-no">' + t.no + '</div>' +
+        '<div class="sp-blk-main"><div class="sp-blk-t">' + esc(p[0]) + '<span class="spu-tag">' + esc(t.tag) + '</span></div>' +
+        '<div class="sp-blk-s">' + esc(t.one) + '</div></div>' +
+        '<div class="spu-side"><b>' + t.primary.length + '</b> 题主用<br><span>' + t.expr.length + ' 张表达卡</span></div></button>';
+    }).join('');
+    appEl().innerHTML = top('万能思路', ts.length + ' 条') +
+      '<div class="spu-lead">' + esc(UNIV.lead) + '</div>' +
+      '<div class="sp-intro">' + esc(UNIV.source) + '</div>' +
+      rows +
+      '<button class="sp-blk" id="spuGuide"><div class="sp-blk-main"><div class="sp-blk-t">先理清：怎么套进任何一道题</div>' +
+      '<div class="sp-blk-s">主 + 搭 + 例 + 收 · 三种问法 · 题干信号表 · 段首骨架</div></div><div class="sp-blk-r">›</div></button>' +
+      '<button class="sp-blk" id="spuMap"><div class="sp-blk-main"><div class="sp-blk-t">94 题：主思路 / 搭思路对照</div>' +
+      '<div class="sp-blk-s">每道题先走哪本账、拿哪本搭 · 可按思路筛</div></div><div class="sp-blk-r">' + UNIV.map.length + '</div></button>' +
+      '<div class="sp-tip">表达卡 = 中文提示 + 1 句主句 + 最多 3 个换词；点题号可回原卡看整段示范。</div>';
+    bindBack(renderHub);
+    $$('[data-theme]').forEach(function (b) {
+      b.onclick = function () { renderTheme(+b.getAttribute('data-theme')); };
+    });
+    document.getElementById('spuGuide').onclick = renderGuide;
+    document.getElementById('spuMap').onclick = function () { UM_FILTER = ''; renderMap(); };
+  }
+
+  function renderGuide() {
+    stopSpeak();
+    var g = UNIV.guide;
+    var how = g.how.map(function (x, i) {
+      return '<div class="spu-grow"><span class="spu-gn">' + (i + 1) + '</span><div><b>' + esc(x[0]) + '</b>：' + esc(x[1]) + '</div></div>';
+    }).join('');
+    var ask = g.ask.map(function (x) {
+      return '<div class="spu-card"><div class="spu-ct">' + esc(x[0]) + '<span>' + esc(x[1]) + '</span></div>' +
+        '<div class="spu-cb">' + esc(x[2]) + '</div></div>';
+    }).join('');
+    var sig = g.signals.map(function (x) {
+      return '<div class="spu-sig"><div class="spu-sig1">' + esc(x[0]) + '</div><div class="spu-sig2">→ ' + esc(x[1]) + '</div></div>';
+    }).join('');
+    var roles = g.roles.map(function (x, i) {
+      return (i ? '<span class="spu-farr">→</span>' : '') + '<span class="spu-fstep">' + esc(x) + '</span>';
+    }).join('');
+    var egs = g.roleEg.map(function (x) {
+      return '<button class="spu-qid" data-card="' + esc(x[0]) + '">' + esc(x[0]) + '<i>' + esc(x[1]) + '</i></button>';
+    }).join('');
+    var skel = g.skel.map(function (x) {
+      var ws = x[1].map(function (w) { return '<span class="spu-kw">' + esc(w) + '</span>'; }).join('');
+      return '<div class="spu-k"><span class="spu-kl">' + esc(x[0]) + '</span><span class="spu-kv">' + ws + '</span></div>';
+    }).join('');
+    var memo = g.memorize.map(function (x, i) {
+      return '<div class="spu-grow"><span class="spu-gn">' + (i + 1) + '</span><div>' + esc(x) + '</div></div>';
+    }).join('');
+    appEl().innerHTML = top('怎么套进任何一道题', '8 条') +
+      '<div class="spu-lead">' + esc(UNIV.lead) + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">' + esc(g.howTitle) + '</div><div class="spu-box">' + how + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">三种问法</div>' + ask + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">题干信号 → 先想哪条</div><div class="spu-box">' + sig + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">' + esc(g.rolesTitle) + '</div><div class="spu-box"><div class="spu-roles">' + roles + '</div>' +
+      '<div class="spu-egs">' + egs + '</div></div></div>' +
+      '<div class="sp-sec"><div class="spu-h">卡里现成的段首骨架</div><div class="spu-box">' + skel + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">怎么背（别背整篇）</div><div class="spu-box">' + memo + '</div></div>' +
+      '<div class="sp-tip">依据 P3 94 题示范整理；题号可点进原卡看整段。</div>';
+    bindBack(renderUniversal);
+    wireQids(renderGuide);
+  }
+
+  function renderTheme(i) {
+    stopSpeak();
+    var t = UNIV.themes[i];
+    if (!t) return renderUniversal();
+    var back = function () { renderTheme(i); };
+    var p = t.name.split(' - ');
+    var flow = t.chain.map(function (s, j) {
+      return (j ? '<span class="spu-farr">→</span>' : '') + '<span class="spu-fstep">' + esc(s) + '</span>';
+    }).join('');
+    var expr = t.expr.map(function (cl, k) {
+      var main = '<div class="spu-main">' + esc(cl.main.t) +
+        ' <button class="spu-qid" data-card="' + esc(cl.main.q) + '">' + esc(cl.main.q) + '</button></div>';
+      var alt = (cl.alt && cl.alt.length) ? '<div class="spu-alts"><span class="spu-albl">换词</span>' +
+        cl.alt.map(function (a) {
+          return '<span class="spu-alt">' + esc(a.t) +
+            ' <button class="spu-qid" data-card="' + esc(a.q) + '">' + esc(a.q) + '</button></span>';
+        }).join('') + '</div>' : '';
+      return '<div class="spu-expr"><div class="spu-elbl"><span class="spu-enum">' + CNM[k] + '</span>' + esc(cl.label) + '</div>' +
+        '<div class="spu-ecn">' + esc(cl.cn) + '</div>' + main + alt + '</div>';
+    }).join('');
+    function chips(ids) {
+      return ids.map(function (id) {
+        var c = cardOf(id);
+        return '<button class="spu-qid" data-card="' + esc(id) + '">' + esc(id) +
+          (c ? '<i>' + esc(c.topic) + '</i>' : '') + '</button>';
+      }).join('');
+    }
+    var sec = (t.secondary && t.secondary.length) ?
+      '<div class="sp-sec"><div class="spu-h">可以搭着用（' + t.secondary.length + ' 题）</div><div class="spu-ids">' + chips(t.secondary) + '</div></div>' : '';
+    appEl().innerHTML = top(p[0], t.primary.length + ' 题主用') +
+      '<div class="sp-meta"><span class="sp-chip">Part 3</span><span class="sp-chip">' + esc(t.label) + '</span>' +
+      '<span class="sp-chip">' + esc(t.tag) + '</span>' + (p[1] ? '<span class="sp-chip">' + esc(p[1]) + '</span>' : '') + '</div>' +
+      '<div class="spu-when"><b>什么时候想到它</b>' + esc(t.when) + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">逻辑主线</div><div class="spu-box spu-flow">' + flow + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">The logical line (Key words)</div><div class="spu-box spu-en">' + esc(t.en) + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">可搬表达 · 中文提示 + 1 句主句 + 换词</div>' + expr + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">主用题目（' + t.primary.length + ' 题）· 点题号回原卡</div><div class="spu-ids">' + chips(t.primary) + '</div></div>' +
+      sec +
+      '<div class="sp-sec"><div class="spu-h">开口模板 · 把 X 和例子换掉就能说</div><div class="spu-tpl">' + esc(t.tpl) + '</div>' +
+      '<div class="sp-tip">不是原卡引用，考场自己拼。</div></div>' +
+      '<div class="sp-nav spu-nav2">' +
+      '<button class="sp-navbtn" id="spuPrev"' + (i <= 0 ? ' disabled' : '') + '>‹ 上一条思路</button>' +
+      '<button class="sp-navbtn" id="spuNext"' + (i >= UNIV.themes.length - 1 ? ' disabled' : '') + '>下一条思路 ›</button></div>';
+    bindBack(renderUniversal);
+    wireQids(back);
+    document.getElementById('spuPrev').onclick = function () { if (i > 0) renderTheme(i - 1); };
+    document.getElementById('spuNext').onclick = function () { if (i < UNIV.themes.length - 1) renderTheme(i + 1); };
+  }
+
+  function renderMap() {
+    stopSpeak();
+    var all = UNIV.map;
+    var fbar = '<button class="spu-fchip' + (!UM_FILTER ? ' on' : '') + '" data-f="">全部 ' + all.length + '</button>' +
+      UNIV.themes.map(function (t) {
+        var n = all.filter(function (x) { return x.m === t.code; }).length;
+        return '<button class="spu-fchip' + (UM_FILTER === t.code ? ' on' : '') + '" data-f="' + esc(t.code) + '">' +
+          sName(t.code) + ' ' + n + '</button>';
+      }).join('');
+    var list = all.filter(function (x) { return !UM_FILTER || x.m === UM_FILTER; });
+    var rows = list.map(function (x) {
+      return '<button class="spu-mrow" data-card="' + esc(x.id) + '">' +
+        '<div class="spu-mtop"><span class="spu-mid">' + esc(x.id) + '</span>' +
+        '<span class="spu-mtag">主 ' + esc(sName(x.m)) + (x.s ? ' · 搭 ' + esc(sName(x.s)) : '') + '</span></div>' +
+        '<div class="spu-mq">' + esc(x.q) + '</div></button>';
+    }).join('');
+    appEl().innerHTML = top('主思路 / 搭思路对照', list.length + ' 题') +
+      '<div class="sp-intro">主 = 第一反应先走的账；搭 = 第二层或转折。点任一题回原卡看示范。</div>' +
+      '<div class="spu-fbar">' + fbar + '</div>' + rows;
+    bindBack(renderUniversal);
+    $$('[data-f]').forEach(function (b) {
+      b.onclick = function () { UM_FILTER = b.getAttribute('data-f'); renderMap(); };
+    });
+    wireQids(renderMap);
+  }
+
   /* ---------------- chrome ---------------- */
   function top(title, right) {
     return '<div class="sp-top">' +
@@ -209,6 +394,14 @@
     var ok = await ensureData();
     if (!ok) return;
     var hs = String(hash || '');
+    if (hs.indexOf('universal') >= 0) {
+      if (!(await ensureUniv())) return;
+      var um = hs.match(/universal\/(\d+)/);
+      if (um && UNIV.themes[+um[1]]) { renderTheme(+um[1]); return; }
+      if (/universal\/map/.test(hs)) { UM_FILTER = ''; renderMap(); return; }
+      if (/universal\/guide/.test(hs)) { renderGuide(); return; }
+      renderUniversal(); return;
+    }
     var m = hs.match(/P[123]-\d+/);
     if (m) {
       for (var i = 0; i < DATA.cards.length; i++) {
@@ -243,6 +436,9 @@
       parts +
       '<button class="sp-blk" id="spAll"><div class="sp-blk-main"><div class="sp-blk-t">全部卡片</div>' +
       '<div class="sp-blk-s">按 P1 → P2 → P3 顺序过一遍</div></div><div class="sp-blk-r">' + TOTAL + '</div></button>' +
+      '<div class="spu-sec-t">P3 工具</div>' +
+      '<button class="sp-blk" id="spUniv"><div class="sp-blk-main"><div class="sp-blk-t">万能思路 · 八本账</div>' +
+      '<div class="sp-blk-s">94 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
       '<div class="sp-tip">已背 ' + markedCount() + ' / ' + TOTAL + '。进度只存在这台设备，不占背单词配额。</div>';
 
     bindBack(function () { if (window.__ieltsHome) window.__ieltsHome(); });
@@ -250,6 +446,9 @@
       b.onclick = function () { renderGroups(b.getAttribute('data-part')); };
     });
     document.getElementById('spAll').onclick = function () { openLinear(DATA.cards[0].id); };
+    document.getElementById('spUniv').onclick = async function () {
+      if (await ensureUniv()) renderUniversal();
+    };
   }
 
   /* ---------------- groups ---------------- */
@@ -397,6 +596,7 @@
         if (window.confirm && !window.confirm('放弃正在编辑的内容？')) return;
         EDIT = null; LAST_TA = null;
       }
+      if (CUR.backFn) { var fn = CUR.backFn; CUR.backFn = null; fn(); return; }
       if (CUR.group != null) renderList(CUR.part, CUR.group);
       else renderHub();
     });
@@ -556,7 +756,65 @@
       '.sp-done .sp-big{font-size:54px;line-height:1}',
       '.sp-done h2{font-size:21px;margin:10px 0 6px}',
       '.sp-done p{font-size:13px;color:var(--dim);line-height:1.7;margin:8px 0}',
-      '.sp-btn{width:100%;margin-top:14px;border:0;border-radius:16px;padding:15px 16px;font-size:15.5px;font-weight:600;background:var(--accent);color:#fff;font-family:inherit}'
+      '.sp-btn{width:100%;margin-top:14px;border:0;border-radius:16px;padding:15px 16px;font-size:15.5px;font-weight:600;background:var(--accent);color:#fff;font-family:inherit}',
+      '.spu-sec-t{font-size:11px;color:var(--dim);letter-spacing:.08em;margin:14px 2px 7px}',
+      '.spu-tb{align-items:center}',
+      '.spu-no{width:24px;height:24px;border-radius:8px;background:var(--card2);border:1px solid var(--line);color:var(--accent);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto}',
+      '.spu-tag{font-size:10px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-left:5px;vertical-align:1px}',
+      '.spu-side{font-size:10.5px;color:var(--dim);text-align:right;line-height:1.5;white-space:nowrap}',
+      '.spu-side b{color:var(--accent);font-size:13px}',
+      '.spu-lead{font-size:13px;line-height:1.7;color:var(--fg);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:10px 12px;margin-bottom:12px}',
+      '.spu-when{font-size:13px;line-height:1.7;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}',
+      '.spu-when b{display:block;color:var(--accent);font-size:11px;letter-spacing:.06em;margin-bottom:3px}',
+      '.spu-h{font-size:11px;color:var(--dim);letter-spacing:.08em;margin-bottom:7px}',
+      '.spu-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}',
+      '.spu-flow{display:flex;flex-direction:column;align-items:stretch;gap:5px;font-size:13px;line-height:1.6}',
+      '.spu-fstep{background:var(--card2);border-radius:8px;padding:5px 9px}',
+      '.spu-farr{color:var(--accent);font-size:12px;font-weight:700}',
+      '.spu-flow .spu-farr{align-self:flex-start;margin-left:14px;transform:rotate(90deg);width:12px;height:12px;display:flex;align-items:center;justify-content:center}',
+      '.spu-en{font-size:12.5px;line-height:1.7;color:var(--dim);font-style:italic}',
+      '.spu-expr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}',
+      '.spu-elbl{font-size:13.5px;font-weight:700;color:var(--fg)}',
+      '.spu-enum{color:var(--accent);margin-right:5px}',
+      '.spu-ecn{font-size:12px;color:var(--dim);line-height:1.6;margin:3px 0 7px}',
+      '.spu-main{font-size:14.5px;line-height:1.7;color:var(--fg);padding:8px 10px;background:var(--card2);border-radius:10px}',
+      '.spu-alts{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}',
+      '.spu-albl{font-size:10.5px;color:var(--dim);letter-spacing:.06em;margin-right:2px}',
+      '.spu-alt{font-size:12.5px;line-height:1.55;color:var(--dim);background:var(--card2);border:1px dashed var(--line);border-radius:9px;padding:4px 8px}',
+      '.spu-qid{border:1px solid var(--line);background:var(--card2);color:var(--accent);border-radius:999px;padding:1px 7px;font-size:10.5px;font-family:inherit;line-height:1.5;white-space:nowrap;vertical-align:1px}',
+      '.spu-qid i{font-style:normal;color:var(--dim);margin-left:3px}',
+      '.spu-qid:active{transform:scale(.96)}',
+      '.spu-ids{display:flex;flex-wrap:wrap;gap:6px}',
+      '.spu-ids .spu-qid{padding:4px 9px;font-size:11.5px}',
+      '.spu-tpl{background:var(--card);border:1px solid var(--line);border-left:3px dashed var(--accent);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.75;color:var(--fg)}',
+      '.spu-grow{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.7;padding:7px 0;border-bottom:1px dashed var(--line)}',
+      '.spu-grow:last-child{border-bottom:0}',
+      '.spu-gn{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}',
+      '.spu-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin-bottom:7px}',
+      '.spu-ct{font-size:13px;font-weight:700;color:var(--fg)}',
+      '.spu-ct span{font-weight:500;color:var(--dim);font-size:11.5px;margin-left:5px}',
+      '.spu-cb{font-size:12.5px;line-height:1.65;color:var(--dim);margin-top:3px}',
+      '.spu-sig{padding:7px 0;border-bottom:1px dashed var(--line)}',
+      '.spu-sig:last-child{border-bottom:0}',
+      '.spu-sig1{font-size:12.5px;color:var(--fg);line-height:1.6}',
+      '.spu-sig2{font-size:12px;color:var(--accent);line-height:1.6;margin-top:2px}',
+      '.spu-roles{display:flex;flex-wrap:wrap;align-items:center;gap:5px;font-size:12.5px;line-height:1.6}',
+      '.spu-egs{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}',
+      '.spu-k{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px;line-height:1.6}',
+      '.spu-k:last-child{border-bottom:0}',
+      '.spu-kl{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--accent);background:var(--card2);border-radius:6px;padding:2px 6px;margin-top:1px}',
+      '.spu-kv{display:flex;flex-wrap:wrap;gap:4px 5px}',
+      '.spu-kw{background:var(--card2);border:1px solid var(--line);border-radius:7px;padding:1px 7px;font-size:12px}',
+      '.spu-fbar{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}',
+      '.spu-fchip{border:1px solid var(--line);background:var(--card);color:var(--dim);border-radius:999px;padding:5px 10px;font-size:11.5px;font-family:inherit}',
+      '.spu-fchip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}',
+      '.spu-mrow{width:100%;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin-bottom:6px;text-align:left;font-family:inherit;color:var(--fg)}',
+      '.spu-mrow:active{transform:scale(.995)}',
+      '.spu-mtop{display:flex;justify-content:space-between;gap:8px;align-items:center}',
+      '.spu-mid{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.03em}',
+      '.spu-mtag{font-size:10.5px;color:var(--dim)}',
+      '.spu-mq{font-size:13.5px;line-height:1.55;font-weight:600;margin-top:2px}',
+      '.spu-nav2{grid-template-columns:1fr 1fr}'
     ].join('\n');
     var st = document.createElement('style');
     st.id = 'sp-style';

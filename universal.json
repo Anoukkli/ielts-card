@@ -1,0 +1,2364 @@
+{
+ "updated": "2026-12-16",
+ "source": "依据 P3 94 题示范整理；句子全部出自原卡，题号可回卡看整段。P1、P2 是个人题，不用套这套。",
+ "lead": "P3 新题千变万化，但人做决定的理由就那几本账。听到题，先问一句：这道题在满足 / 消耗哪一本账？",
+ "guide": {
+  "howTitle": "一题怎么用（主 + 搭 + 例 + 收）",
+  "how": [
+   [
+    "主思路",
+    "定观点，给第一个理由（为什么）。"
+   ],
+   [
+    "搭思路",
+    "换个方向补一层，或做转折（钱 / 健康 / 关系 / 规则 / 压力…）。"
+   ],
+   [
+    "例子",
+    "落到具体的人——学生、老人、上班族、邻居、自己。"
+   ],
+   [
+    "收尾",
+    "回扣题目，或用「平衡 / 分情况」收。"
+   ]
+  ],
+  "ask": [
+   [
+    "Why",
+    "为什么人们…",
+    "主思路当原因 → 例子 → 搭思路补第二层 → 收尾。"
+   ],
+   [
+    "Is it good / important",
+    "好不好、重不重要",
+    "主思路说好处 → 搭思路说代价或边界 → 用「平衡」收。"
+   ],
+   [
+    "How / What can we do",
+    "怎么让…",
+    "按「个人 → 家庭 / 学校 → 社区 / 政府」给做法 → 举一个具体例子 → 说结果。"
+   ]
+  ],
+  "signals": [
+   [
+    "为什么人们喜欢 / 需要 / 越来越多做 X",
+    "压力、社交、方便、成长"
+   ],
+   [
+    "X 好不好 / 重不重要",
+    "健康、成长、社交（正面）＋ 金钱、压力（代价或反方）"
+   ],
+   [
+    "怎么让 X 发生 / 学校、父母、政府该做什么",
+    "成长（父母学校）、健康（社区政府）、规则（制度）、社交（沟通）"
+   ],
+   [
+    "过去 vs 现在",
+    "方便（科技省时省力）、压力（节奏快）、社交（关系变淡）"
+   ],
+   [
+    "年轻人 vs 老人",
+    "健康（老人更关注身体）、社交（代际 / 家庭）、方便（数字工具）"
+   ],
+   [
+    "值不值得花钱 / 该不该拆 / 该不该保护",
+    "金钱（成本收益）＋ 文化（传承价值）"
+   ],
+   [
+    "政府该不该管 / 规则有没有用",
+    "规则（秩序安全）、健康（公共设施）、金钱（投入）"
+   ]
+  ],
+  "rolesTitle": "主体轮（How 题缺角度时）",
+  "roles": [
+   "个人（习惯、心态）",
+   "父母 / 学校（示范、教育）",
+   "社区 / 政府（设施、规则、宣传）",
+   "企业 / 媒体（利润、广告、内容）"
+  ],
+  "roleEg": [
+   [
+    "P3-05",
+    "父母"
+   ],
+   [
+    "P3-02",
+    "学校"
+   ],
+   [
+    "P3-93",
+    "社区"
+   ],
+   [
+    "P3-94",
+    "政府"
+   ],
+   [
+    "P3-67",
+    "开发商"
+   ]
+  ],
+  "skel": [
+   [
+    "观点",
+    [
+     "Basically",
+     "From my perspective",
+     "To be honest",
+     "As far as I'm concerned",
+     "Based on what I've seen",
+     "From my observation",
+     "Generally speaking",
+     "I'd say"
+    ]
+   ],
+   [
+    "原因",
+    [
+     "This is mainly because",
+     "The main reason is that",
+     "This is because",
+     "The reason is that",
+     "Because"
+    ]
+   ],
+   [
+    "例子",
+    [
+     "For example",
+     "For instance",
+     "Take ... for instance",
+     "For one thing ... for another"
+    ]
+   ],
+   [
+    "转折",
+    [
+     "However",
+     "That said",
+     "On one hand ... On the other hand",
+     "Admittedly",
+     "In contrast"
+    ]
+   ],
+   [
+    "收尾",
+    [
+     "In the end",
+     "So overall",
+     "All in all",
+     "At the end of the day",
+     "In short",
+     "To sum up",
+     "Ultimately",
+     "In a nutshell"
+    ]
+   ]
+  ],
+  "memorize": [
+   "先背八条中文箭头：合上书能从「现状 → 需求 → 结果」顺下来。",
+   "每条只挑 4–6 张表达卡：中文提示能想起英文主句，就过；换词只记 1–2 个。",
+   "拿文末对照表遮住答案：看题目说「主 + 搭」，再回卡里对一遍示范；说得出两条理由就过。"
+  ]
+ },
+ "themes": [
+  {
+   "code": "压",
+   "no": 1,
+   "label": "思路一",
+   "name": "压力 - Pressure",
+   "tag": "情绪账",
+   "extra": false,
+   "when": "题目问「为什么人们喜欢 / 需要 / 越来越多做 X」「X 有什么用、为什么流行」「为什么现在人更…」时，先想到它。",
+   "one": "生活节奏快、竞争激烈，工作 / 学习 / 家庭的事一起压过来",
+   "chain": [
+    "生活节奏快、竞争激烈，工作 / 学习 / 家庭的事一起压过来",
+    "人一直绷着：没时间放松、容易焦虑烦躁、睡不好",
+    "需要一个出口：放松、倾诉、被理解、恢复状态",
+    "所以 X 能解压 / 提供情绪价值；反过来，过度 X 会加重负担"
+   ],
+   "en": "fast-paced, competitive life → people are under constant pressure → feel anxious, tired or burnt out → need an outlet and emotional support → X helps people release stress and stay balanced (or: too much X adds pressure)",
+   "tpl": "Nowadays people are under greater pressure than before. They have to work or study hard and often have little time to relax. That's why [X] matters — it gives people a way to release pressure and unwind. For example, [具体例子]. In the end, it's all about striking a balance.",
+   "expr": [
+    {
+     "label": "压力从哪来",
+     "cn": "工作学习 / 关系 / 钱，三头压；学生常被考试和日常问题压着",
+     "main": {
+      "q": "P3-90",
+      "t": "stress usually comes from three main areas: work or study, relationships, and money.",
+      "topic": "压力来源"
+     },
+     "alt": [
+      {
+       "q": "P3-90",
+       "t": "feel pressure from difficult exams and daily problems",
+       "topic": "压力来源"
+      },
+      {
+       "q": "P3-23",
+       "t": "busy lifestyles",
+       "topic": "丢东西"
+      },
+      {
+       "q": "P3-23",
+       "t": "distracted by work or their phones",
+       "topic": "丢东西"
+      }
+     ]
+    },
+    {
+     "label": "压力怎么伤身",
+     "cn": "身心一起受影响：睡不好、免疫下降、烦躁、慢性病",
+     "main": {
+      "q": "P3-91",
+      "t": "stress clearly has a negative effect on both body and mind.",
+      "topic": "压力影响"
+     },
+     "alt": [
+      {
+       "q": "P3-91",
+       "t": "disrupts people's sleeping patterns and weakens their immune system",
+       "topic": "压力影响"
+      },
+      {
+       "q": "P3-91",
+       "t": "ongoing pressure can lead to chronic health issues",
+       "topic": "压力影响"
+      },
+      {
+       "q": "P3-25",
+       "t": "feel anxious and frustrated at first",
+       "topic": "丢东西"
+      }
+     ]
+    },
+    {
+     "label": "越撑越累 / 压力变味",
+     "cn": "期待太高容易放弃；热爱变工作会 burnout；人情也会压人",
+     "main": {
+      "q": "P3-82",
+      "t": "if people set overly unrealistic expectations, they can easily get discouraged and give up when they face setbacks.",
+      "topic": "职场"
+     },
+     "alt": [
+      {
+       "q": "P3-81",
+       "t": "turning a hobby into a job can cause burnout",
+       "topic": "职业"
+      },
+      {
+       "q": "P3-81",
+       "t": "drain your love for it",
+       "topic": "职业"
+      },
+      {
+       "q": "P3-84",
+       "t": "some expensive gifts can make people feel stressed",
+       "topic": "礼物"
+      }
+     ]
+    },
+    {
+     "label": "需要出口",
+     "cn": "想快速逃离；去慢生活里 unwind；找朋友要情绪支持",
+     "main": {
+      "q": "P3-57",
+      "t": "they need a quick escape.",
+      "topic": "社交"
+     },
+     "alt": [
+      {
+       "q": "P3-68",
+       "t": "escape the hustle and bustle of the city and truly unwind",
+       "topic": "乡村"
+      },
+      {
+       "q": "P3-16",
+       "t": "a close friend can be there for you and offer emotional support",
+       "topic": "朋友"
+      },
+      {
+       "q": "P3-80",
+       "t": "arts act as a universal language to heal hearts",
+       "topic": "艺术"
+      }
+     ]
+    },
+    {
+     "label": "怎么解压",
+     "cn": "运动 / 深呼吸 / 听音乐；早处理 + 练抗压；规律习惯帮恢复",
+     "main": {
+      "q": "P3-92",
+      "t": "exercise like walking or yoga can relieve stress and improve overall health.",
+      "topic": "缓解压力"
+     },
+     "alt": [
+      {
+       "q": "P3-92",
+       "t": "deep breathing or listening to music when they feel tense",
+       "topic": "缓解压力"
+      },
+      {
+       "q": "P3-90",
+       "t": "tackle stress early and build up their resilience",
+       "topic": "压力来源"
+      },
+      {
+       "q": "P3-91",
+       "t": "good habits help them recover and stay healthy",
+       "topic": "压力影响"
+      }
+     ]
+    },
+    {
+     "label": "收尾句",
+     "cn": "小习惯不花时间，但压力大时真管用",
+     "main": {
+      "q": "P3-92",
+      "t": "In the end, these small habits don't take much time, but they can make a real difference when pressure builds up.",
+      "topic": "缓解压力"
+     },
+     "alt": [
+      {
+       "q": "P3-57",
+       "t": "So overall, it's just about feeling connected and relaxed",
+       "topic": "社交"
+      },
+      {
+       "q": "P3-19",
+       "t": "It all depends on how we use these tools",
+       "topic": "科技记忆"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-21",
+    "P3-23",
+    "P3-25",
+    "P3-34",
+    "P3-47",
+    "P3-55",
+    "P3-56",
+    "P3-90",
+    "P3-91",
+    "P3-92"
+   ],
+   "secondary": [
+    "P3-03",
+    "P3-06",
+    "P3-20",
+    "P3-27",
+    "P3-32",
+    "P3-43",
+    "P3-44",
+    "P3-45",
+    "P3-46",
+    "P3-50",
+    "P3-51",
+    "P3-53",
+    "P3-57",
+    "P3-58",
+    "P3-68",
+    "P3-74",
+    "P3-76",
+    "P3-80",
+    "P3-82",
+    "P3-84"
+   ]
+  },
+  {
+   "code": "钱",
+   "no": 2,
+   "label": "思路二",
+   "name": "金钱 - Money",
+   "tag": "成本账",
+   "extra": false,
+   "when": "题目出现 买 / 送 / 价格 / 值不值 / 政府投入 / 该不该拆 / 职业选择 / 住房 / 旅游；或需要解释「为什么贵、为什么难、为什么有人反对」。",
+   "one": "生活成本高：住房、教育、日常开销样样要钱，资源有限",
+   "chain": [
+    "生活成本高：住房、教育、日常开销样样要钱，资源有限",
+    "个人算预算和性价比，商家算利润和回报，政府算投入和收益",
+    "所以 X 省钱 / 花钱 / 带来收益 / 造成经济负担",
+    "但钱不是唯一标准：记忆、文化、健康、体验、感情也要算进去"
+   ],
+   "en": "living costs are high and resources are limited → people, companies and governments all weigh cost against benefit → X saves money / costs a fortune / creates a financial burden / brings higher profits → money matters, but it is not the only value",
+   "tpl": "The cost of living is high and people have limited budgets, so they naturally think about cost and value. That's why [X] is a common choice / a real burden — it [saves money / costs a fortune / creates a financial burden]. For example, [具体例子]. In the end, money matters, but it's not the only thing; [memories / health / cultural value] matter too.",
+   "expr": [
+    {
+     "label": "成本与负担",
+     "cn": "人情回礼、房子维护、修缮、环境修复——都要钱",
+     "main": {
+      "q": "P3-84",
+      "t": "They may feel pressured to reciprocate with a gift of equal value, which can create a financial burden.",
+      "topic": "礼物"
+     },
+     "alt": [
+      {
+       "q": "P3-65",
+       "t": "higher maintenance costs",
+       "topic": "居住"
+      },
+      {
+       "q": "P3-65",
+       "t": "take sole responsibility for the whole property",
+       "topic": "居住"
+      },
+      {
+       "q": "P3-62",
+       "t": "The cost of cleaning up afterward is always higher than keeping it clean.",
+       "topic": "环境"
+      }
+     ]
+    },
+    {
+     "label": "开发和保护的拉扯",
+     "cn": "老建筑占市中心好地段；拆了重建，开发商利润高",
+     "main": {
+      "q": "P3-67",
+      "t": "replacing them with modern structures can generate much higher profits for developers.",
+      "topic": "保护"
+     },
+     "alt": [
+      {
+       "q": "P3-67",
+       "t": "occupy prime real estate in city centers",
+       "topic": "保护"
+      },
+      {
+       "q": "P3-67",
+       "t": "conflicts with rapid urban expansion",
+       "topic": "保护"
+      }
+     ]
+    },
+    {
+     "label": "钱能激励，也会惹麻烦",
+     "cn": "悬赏让人帮忙，但会为「谁先找到」起争执；红包是心意",
+     "main": {
+      "q": "P3-22",
+      "t": "rewards motivate more members of the public to help look for lost items",
+      "topic": "悬赏找物"
+     },
+     "alt": [
+      {
+       "q": "P3-22",
+       "t": "depends on the item's value and the size of the reward",
+       "topic": "悬赏找物"
+      },
+      {
+       "q": "P3-22",
+       "t": "disputes over who found the item first",
+       "topic": "悬赏找物"
+      },
+      {
+       "q": "P3-86",
+       "t": "a lucky symbol of good wishes",
+       "topic": "礼物"
+      }
+     ]
+    },
+    {
+     "label": "但不能只看钱",
+     "cn": "纪念品值钱的是回忆；热爱和工作要平衡；住哪种房看生活方式",
+     "main": {
+      "q": "P3-17",
+      "t": "they are worth keeping carefully not just for their value, but for the memories behind them.",
+      "topic": "纪念物品"
+     },
+     "alt": [
+      {
+       "q": "P3-81",
+       "t": "Reality is just as important as passion",
+       "topic": "职业"
+      },
+      {
+       "q": "P3-81",
+       "t": "a balance between what we love and practical needs",
+       "topic": "职业"
+      },
+      {
+       "q": "P3-65",
+       "t": "it really boils down to your lifestyle and family needs",
+       "topic": "居住"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-22",
+    "P3-65",
+    "P3-67",
+    "P3-84"
+   ],
+   "secondary": [
+    "P3-49",
+    "P3-62",
+    "P3-64",
+    "P3-66",
+    "P3-81",
+    "P3-86",
+    "P3-87",
+    "P3-90"
+   ]
+  },
+  {
+   "code": "便",
+   "no": 3,
+   "label": "思路三",
+   "name": "方便与效率 - Convenience",
+   "tag": "时间精力账",
+   "extra": false,
+   "when": "题目问「为什么 X 流行 / 受欢迎 / 更多人用」「科技有没有用」「为什么选 A 不选 B（电影 vs 书、照片 vs 文字）」「怎么省时间 / 提高效率」。",
+   "one": "生活节奏快、事情多、时间被切碎",
+   "chain": [
+    "生活节奏快、事情多、时间被切碎",
+    "大家不想把时间精力浪费在琐事和等待上",
+    "所以 X 越省时、越省力、门槛越低越受欢迎；反之太慢太麻烦就被放弃",
+    "边界：方便有代价——过度依赖会让人变懒、分心、失去深度体验"
+   ],
+   "en": "fast-paced life and limited time → people want to save time and energy → they prefer whatever is quick, easy and convenient → X improves efficiency / cuts out hassle / lowers the barrier → but convenience can cost depth or self-reliance",
+   "tpl": "Life is fast-paced and time is limited, so people prefer whatever saves time and energy. That's why [X] is popular — it saves time, cuts out hassle and improves efficiency. For example, [例子]. However, convenience has a price: [overuse / losing depth]. In the end, it's a tool, not a substitute for everything.",
+   "expr": [
+    {
+     "label": "为什么大家都图快",
+     "cn": "快节奏；刷短视频求即时娱乐；小说用手机就能看",
+     "main": {
+      "q": "P3-50",
+      "t": "people are constantly glued to their screens for instant entertainment, like endless scrolling through short videos.",
+      "topic": "阅读"
+     },
+     "alt": [
+      {
+       "q": "P3-51",
+       "t": "we live in a fast-paced society",
+       "topic": "阅读"
+      },
+      {
+       "q": "P3-47",
+       "t": "easy to read on phones",
+       "topic": "书籍"
+      },
+      {
+       "q": "P3-50",
+       "t": "prefer digital distractions over deep reading",
+       "topic": "阅读"
+      }
+     ]
+    },
+    {
+     "label": "个人怎么省时间",
+     "cn": "排优先级；关通知 / 用专注 App；日历提醒防忘 deadline",
+     "main": {
+      "q": "P3-03",
+      "t": "we should plan our routines reasonably and prioritize tasks by urgency.",
+      "topic": "省时间"
+     },
+     "alt": [
+      {
+       "q": "P3-03",
+       "t": "turning off social media notifications or using focus apps to cut out distractions",
+       "topic": "省时间"
+      },
+      {
+       "q": "P3-04",
+       "t": "digital calendars can send us reminders",
+       "topic": "科技省时"
+      },
+      {
+       "q": "P3-27",
+       "t": "stay organised and balance work and life",
+       "topic": "日常记忆"
+      }
+     ]
+    },
+    {
+     "label": "工具怎么帮忙",
+     "cn": "AI 分类任务、帮专注；省下的脑力干正事；AI 整理要点；提醒 App 当外脑",
+     "main": {
+      "q": "P3-04",
+      "t": "They can easily categorize our tasks and help us focus.",
+      "topic": "科技省时"
+     },
+     "alt": [
+      {
+       "q": "P3-04",
+       "t": "our minds are freed up to focus on the actual work",
+       "topic": "科技省时"
+      },
+      {
+       "q": "P3-19",
+       "t": "AI can sort information into clear, organised key points",
+       "topic": "科技记忆"
+      },
+      {
+       "q": "P3-19",
+       "t": "Reminder apps also work as external memory",
+       "topic": "科技记忆"
+      }
+     ]
+    },
+    {
+     "label": "为什么选快不选深",
+     "cn": "电影两小时讲完、不用自己想、即时满足；图片比抽象文字更直观",
+     "main": {
+      "q": "P3-51",
+      "t": "watching movies is simply a more time-efficient and effortless choice for most people.",
+      "topic": "阅读"
+     },
+     "alt": [
+      {
+       "q": "P3-51",
+       "t": "consume a whole story in just two hours",
+       "topic": "阅读"
+      },
+      {
+       "q": "P3-51",
+       "t": "brings instant satisfaction",
+       "topic": "阅读"
+      },
+      {
+       "q": "P3-18",
+       "t": "far more visually intuitive than abstract words",
+       "topic": "记忆方式"
+      }
+     ]
+    },
+    {
+     "label": "方便的另一面",
+     "cn": "过度依赖会削弱主动记忆；工具看怎么用；忙着拍就享受不到风景；纸质书少见",
+     "main": {
+      "q": "P3-19",
+      "t": "overuse may weaken our own ability to memorise actively.",
+      "topic": "科技记忆"
+     },
+     "alt": [
+      {
+       "q": "P3-19",
+       "t": "It all depends on how we use these tools",
+       "topic": "科技记忆"
+      },
+      {
+       "q": "P3-56",
+       "t": "can't fully immerse yourself in the scenery or the experience",
+       "topic": "拍照"
+      },
+      {
+       "q": "P3-50",
+       "t": "paper books have become a rare sight",
+       "topic": "阅读"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-03",
+    "P3-04",
+    "P3-18",
+    "P3-19",
+    "P3-27",
+    "P3-50",
+    "P3-51"
+   ],
+   "secondary": [
+    "P3-01",
+    "P3-02",
+    "P3-05",
+    "P3-24",
+    "P3-41",
+    "P3-47",
+    "P3-48",
+    "P3-54",
+    "P3-65",
+    "P3-73",
+    "P3-89"
+   ]
+  },
+  {
+   "code": "健",
+   "no": 4,
+   "label": "思路四",
+   "name": "健康 - Health",
+   "tag": "身心账",
+   "extra": false,
+   "when": "题目问「为什么人们…（运动 / 饮食 / 户外 / 慢生活）」「X 对健康有没有影响」「政府 / 社区 / 学校该不该管健康」「老人 vs 年轻人」。",
+   "one": "现代生活方式不健康：睡得少、坐得久、吃得乱、压力大",
+   "chain": [
+    "现代生活方式不健康：睡得少、坐得久、吃得乱、压力大",
+    "健康是一切的基础：身体或心理垮了，别的都谈不上",
+    "所以 X 对身体 / 心理有益或有害；个人、家庭、社区、政府都有责任",
+    "做法：个人管饮食、作息、运动、减压；社区和政府给公园、运动场、宣传、医疗",
+    "边界：环境支持重要，但最终还要靠个人目标和行动"
+   ],
+   "en": "modern lifestyles are unhealthy (less sleep, less exercise, poor diet, stress) → health is the foundation of everything → X improves or damages both body and mind → individuals, families, communities and the government should promote healthy habits → a supportive environment helps, but personal action decides",
+   "tpl": "Health is the foundation of everything. Modern lifestyles — less sleep, less exercise and a lot of stress — hurt both body and mind. That's why [X] matters: it helps people keep a balanced diet, good routines and a stable mood. For example, [例子]. In the end, personal habits and a supportive environment together make the difference.",
+   "expr": [
+    {
+     "label": "现代生活怎么伤身",
+     "cn": "压力让人养成坏习惯、挤掉睡眠运动；睡不好、免疫下降、慢性病",
+     "main": {
+      "q": "P3-91",
+      "t": "stressed people often pick up unhealthy habits, which cuts into their sleep and exercise time.",
+      "topic": "压力影响"
+     },
+     "alt": [
+      {
+       "q": "P3-91",
+       "t": "disrupts people's sleeping patterns and weakens their immune system",
+       "topic": "压力影响"
+      },
+      {
+       "q": "P3-91",
+       "t": "ongoing pressure can lead to chronic health issues",
+       "topic": "压力影响"
+      },
+      {
+       "q": "P3-89",
+       "t": "their health issues increase",
+       "topic": "健康关注"
+      }
+     ]
+    },
+    {
+     "label": "个人怎么做",
+     "cn": "均衡饮食 + 规律作息；走路瑜伽；深呼吸听歌；规律让人恢复",
+     "main": {
+      "q": "P3-92",
+      "t": "keeping a balanced diet and good routines helps both body and mind stay stable.",
+      "topic": "缓解压力"
+     },
+     "alt": [
+      {
+       "q": "P3-92",
+       "t": "exercise like walking or yoga can relieve stress and improve overall health",
+       "topic": "缓解压力"
+      },
+      {
+       "q": "P3-92",
+       "t": "deep breathing or listening to music when they feel tense",
+       "topic": "缓解压力"
+      },
+      {
+       "q": "P3-91",
+       "t": "good habits help them recover and stay healthy",
+       "topic": "压力影响"
+      }
+     ]
+    },
+    {
+     "label": "环境帮人坚持",
+     "cn": "附近有菜店、健身房公园、邻居爱运动；乡下慢节奏、空气好",
+     "main": {
+      "q": "P3-93",
+      "t": "having gyms or parks nearby encourages people to exercise and relieve stress.",
+      "topic": "健康社区"
+     },
+     "alt": [
+      {
+       "q": "P3-93",
+       "t": "fruit and vegetable stores",
+       "topic": "健康社区"
+      },
+      {
+       "q": "P3-93",
+       "t": "it creates a positive atmosphere that motivates everyone to keep good habits",
+       "topic": "健康社区"
+      },
+      {
+       "q": "P3-68",
+       "t": "breathe fresh air and enjoy the lush greenery",
+       "topic": "乡村"
+      }
+     ]
+    },
+    {
+     "label": "政府和社区",
+     "cn": "政府打底：公园体育中心、学校媒体医疗宣传；但只靠政府不够",
+     "main": {
+      "q": "P3-94",
+      "t": "The government lays the foundation for a healthy community.",
+      "topic": "政府健康"
+     },
+     "alt": [
+      {
+       "q": "P3-94",
+       "t": "public facilities and infrastructure, like parks and sports centers",
+       "topic": "政府健康"
+      },
+      {
+       "q": "P3-94",
+       "t": "promotes healthy eating through schools, the media, and the medical system",
+       "topic": "政府健康"
+      },
+      {
+       "q": "P3-94",
+       "t": "government support alone is not enough",
+       "topic": "政府健康"
+      }
+     ]
+    },
+    {
+     "label": "健康是底座",
+     "cn": "没有健康别的都谈不上；环境是根本；朋友、生活技能也护身心",
+     "main": {
+      "q": "P3-62",
+      "t": "it's the foundation of everything else. You can't grow an economy on a dead river.",
+      "topic": "环境"
+     },
+     "alt": [
+      {
+       "q": "P3-16",
+       "t": "beneficial for both physical and mental health",
+       "topic": "朋友"
+      },
+      {
+       "q": "P3-39",
+       "t": "pivotal to children's well-rounded development",
+       "topic": "实用技能"
+      },
+      {
+       "q": "P3-01",
+       "t": "improves their efficiency and mental well-being",
+       "topic": "时间管理"
+      }
+     ]
+    },
+    {
+     "label": "收尾",
+     "cn": "环境塑造日常；小习惯真有用；用政府给的便利",
+     "main": {
+      "q": "P3-93",
+      "t": "In the end, the environment really shapes how people live day to day.",
+      "topic": "健康社区"
+     },
+     "alt": [
+      {
+       "q": "P3-92",
+       "t": "make a real difference when pressure builds up",
+       "topic": "缓解压力"
+      },
+      {
+       "q": "P3-94",
+       "t": "make good use of the convenience provided by the government",
+       "topic": "政府健康"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-62",
+    "P3-68",
+    "P3-89",
+    "P3-93",
+    "P3-94"
+   ],
+   "secondary": [
+    "P3-16",
+    "P3-23",
+    "P3-25",
+    "P3-39",
+    "P3-56",
+    "P3-71",
+    "P3-91",
+    "P3-92"
+   ]
+  },
+  {
+   "code": "成",
+   "no": 5,
+   "label": "思路五",
+   "name": "独立与成长 - Independence & Growth",
+   "tag": "能力账",
+   "extra": false,
+   "when": "题目问 孩子 / 学生 / 教育 / 父母 / 学校 / 习惯 / 能力 / ambition / 求职准备 / 尝试。信号词：should children… / should parents… / how can parents or schools… / why should people…",
+   "one": "孩子终要离开父母、进入社会，未来得靠自己",
+   "chain": [
+    "孩子终要离开父母、进入社会，未来得靠自己",
+    "光有分数不够，还要有习惯、技能、判断力和品格",
+    "父母是第一任老师，学校给系统训练；方式是「引导」不是「包办」",
+    "所以 X 能练独立性、责任感、批判性思维、抗压和自信；包办 / 只盯分数会适得其反",
+    "平衡：支持理想要给现实建议；尝试要多，但找到热爱后要坚持"
+   ],
+   "en": "children will eventually rely on themselves → academic knowledge alone is not enough → they need habits, skills, character and judgement → parents and schools should guide rather than control → X builds independence, responsibility, critical thinking and confidence → balance support with realistic advice",
+   "tpl": "Children will eventually rely on themselves, so academic knowledge alone is not enough. [X] builds independence, good habits and critical thinking. For example, [例子]. However, parents and teachers should guide rather than control. In the end, it's all about striking a balance between support and independence.",
+   "expr": [
+    {
+     "label": "能力比分数更远",
+     "cn": "时间管理是未来底盘；父母是第一任老师；生活技能连接课本和现实",
+     "main": {
+      "q": "P3-01",
+      "t": "time management is a crucial foundation for their future.",
+      "topic": "时间管理"
+     },
+     "alt": [
+      {
+       "q": "P3-05",
+       "t": "Parents are a child's first teachers",
+       "topic": "家庭时间"
+      },
+      {
+       "q": "P3-39",
+       "t": "bridge textbook knowledge and real life and foster self-reliance for adulthood",
+       "topic": "实用技能"
+      },
+      {
+       "q": "P3-45",
+       "t": "a clear and consistent direction as they grow up",
+       "topic": "理想"
+      }
+     ]
+    },
+    {
+     "label": "知识 vs 动手要平衡",
+     "cn": "理论打底、实践落地；二选一不如都练；动手有成就感",
+     "main": {
+      "q": "P3-41",
+      "t": "striking a balance between the two is optimal for children's all-round development.",
+      "topic": "知识与技能"
+     },
+     "alt": [
+      {
+       "q": "P3-41",
+       "t": "Academic knowledge lays a solid theoretical foundation",
+       "topic": "知识与技能"
+      },
+      {
+       "q": "P3-41",
+       "t": "turn textbook theories into usable real-world abilities",
+       "topic": "知识与技能"
+      },
+      {
+       "q": "P3-43",
+       "t": "gain a sense of achievement",
+       "topic": "手工"
+      }
+     ]
+    },
+    {
+     "label": "放手不是不管",
+     "cn": "别管到每一分钟，给自由安排；出错给提示不直接给答案；找到热爱要坚持",
+     "main": {
+      "q": "P3-05",
+      "t": "they shouldn't micromanage every single minute. Instead, they should give kids some freedom to explore and learn how to arrange their own time.",
+      "topic": "家庭时间"
+     },
+     "alt": [
+      {
+       "q": "P3-38",
+       "t": "If parents just tell them the final answers, kids will become lazy",
+       "topic": "作业辅导"
+      },
+      {
+       "q": "P3-38",
+       "t": "offer some hints or explain basic concepts",
+       "topic": "作业辅导"
+      },
+      {
+       "q": "P3-46",
+       "t": "stick to something if you find your real passion",
+       "topic": "尝试"
+      }
+     ]
+    },
+    {
+     "label": "父母做样子",
+     "cn": "孩子看着学；一起读书造氛围；父母善良孩子跟着学；把理论变习惯",
+     "main": {
+      "q": "P3-14",
+      "t": "they need to lead by example because children learn by observing.",
+      "topic": "父母建议"
+     },
+     "alt": [
+      {
+       "q": "P3-69",
+       "t": "create a positive reading atmosphere",
+       "topic": "家庭"
+      },
+      {
+       "q": "P3-14",
+       "t": "If parents are kind to others, their kids will naturally follow suit",
+       "topic": "父母建议"
+      },
+      {
+       "q": "P3-02",
+       "t": "gradually build good habits",
+       "topic": "时间管理"
+      }
+     ]
+    },
+    {
+     "label": "学校给系统训练",
+     "cn": "老师有专业训练和教法；用数字规划 / 计时器；老师是引导者不是监视器",
+     "main": {
+      "q": "P3-40",
+      "t": "teachers have professional training and structured teaching methods, so they can guide kids properly and effectively.",
+      "topic": "技能来源"
+     },
+     "alt": [
+      {
+       "q": "P3-02",
+       "t": "teaching students to use digital planners or AI timers",
+       "topic": "时间管理"
+      },
+      {
+       "q": "P3-32",
+       "t": "A balanced approach works best",
+       "topic": "师生"
+      },
+      {
+       "q": "P3-32",
+       "t": "teachers should be guides, not monitors",
+       "topic": "师生"
+      }
+     ]
+    },
+    {
+     "label": "把成长用到面试",
+     "cn": "简历按岗位定制；调研公司、复盘经历；练讲项目",
+     "main": {
+      "q": "P3-75",
+      "t": "a CV tailored to the job helps you stand out from other candidates.",
+      "topic": "求职"
+     },
+     "alt": [
+      {
+       "q": "P3-77",
+       "t": "do careful research on the company",
+       "topic": "面试"
+      },
+      {
+       "q": "P3-77",
+       "t": "review their past experience",
+       "topic": "面试"
+      },
+      {
+       "q": "P3-77",
+       "t": "pick two or three relevant projects",
+       "topic": "面试"
+      }
+     ]
+    },
+    {
+     "label": "收尾：支持但不盲从",
+     "cn": "支持理想但要有现实建议；平衡支持与独立；不只教活命，还提效率和心理",
+     "main": {
+      "q": "P3-44",
+      "t": "It's all about striking a balance between support and practical advice.",
+      "topic": "理想"
+     },
+     "alt": [
+      {
+       "q": "P3-44",
+       "t": "should support their children's ambitions, but they shouldn't support them blindly",
+       "topic": "理想"
+      },
+      {
+       "q": "P3-44",
+       "t": "give realistic guidance if the goal is totally impractical",
+       "topic": "理想"
+      },
+      {
+       "q": "P3-01",
+       "t": "It's not just a basic life skill; it directly improves their efficiency and mental well-being",
+       "topic": "时间管理"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-01",
+    "P3-02",
+    "P3-05",
+    "P3-06",
+    "P3-14",
+    "P3-20",
+    "P3-24",
+    "P3-32",
+    "P3-38",
+    "P3-39",
+    "P3-40",
+    "P3-41",
+    "P3-43",
+    "P3-44",
+    "P3-45",
+    "P3-46",
+    "P3-48",
+    "P3-49",
+    "P3-69",
+    "P3-75",
+    "P3-76",
+    "P3-77",
+    "P3-81",
+    "P3-82",
+    "P3-83"
+   ],
+   "secondary": [
+    "P3-04",
+    "P3-07",
+    "P3-09",
+    "P3-11",
+    "P3-12",
+    "P3-13",
+    "P3-15",
+    "P3-18",
+    "P3-19",
+    "P3-21",
+    "P3-26",
+    "P3-28",
+    "P3-30",
+    "P3-33",
+    "P3-35",
+    "P3-36",
+    "P3-37",
+    "P3-42",
+    "P3-59",
+    "P3-60",
+    "P3-61",
+    "P3-70",
+    "P3-72",
+    "P3-78",
+    "P3-79"
+   ]
+  },
+  {
+   "code": "社",
+   "no": 6,
+   "label": "思路六",
+   "name": "社交与关系 - Social Connection",
+   "tag": "关系账",
+   "extra": false,
+   "when": "题目问 朋友 / 家人 / 邻居 / 沟通 / 倾听 / 第一印象 / 送礼 / 拍照 / 纪念品 / 艺术 / 团队 / 代际 / 礼貌。",
+   "one": "人是社会性的，需要陪伴、理解和尊重；但现代生活忙、手机多，关系容易疏远",
+   "chain": [
+    "人是社会性的，需要陪伴、理解和尊重；但现代生活忙、手机多，关系容易疏远",
+    "人需要共同话题、共同经历、互相帮助和情感支持",
+    "所以 X 能破冰、拉近距离、创造共同记忆、提供情绪价值；反之会孤独、误解、关系破裂",
+    "关键：真诚 + 尊重 + 沟通；不是黏在一起，而是互相理解"
+   ],
+   "en": "humans need company, understanding and respect → busy life and screens make people more isolated → people need common ground, shared experiences and mutual trust → X breaks the ice / brings people closer / creates shared memories / offers emotional support → otherwise people feel lonely or misunderstood",
+   "tpl": "Humans are social creatures — we need company, understanding and emotional support. [X] gives people common ground and shared memories. For example, [例子]. In the end, it's not just about [the thing itself]; it's about feeling connected and understanding each other better.",
+   "expr": [
+    {
+     "label": "人为什么需要朋友",
+     "cn": "陪伴、一起做事、情绪支持；忠诚让友谊长久",
+     "main": {
+      "q": "P3-16",
+      "t": "friends keep you company, and you can do activities together and communicate with each other.",
+      "topic": "朋友"
+     },
+     "alt": [
+      {
+       "q": "P3-16",
+       "t": "beneficial for both physical and mental health",
+       "topic": "朋友"
+      },
+      {
+       "q": "P3-16",
+       "t": "a close friend can be there for you and offer emotional support",
+       "topic": "朋友"
+      },
+      {
+       "q": "P3-12",
+       "t": "loyalty is what makes a friendship last",
+       "topic": "朋友品质"
+      }
+     ]
+    },
+    {
+     "label": "破冰",
+     "cn": "小闲聊破冰；聊爱好旅行，避开工资政治；聊共同点、朋友介绍",
+     "main": {
+      "q": "P3-07",
+      "t": "engaging in good small talk is a great way to break the ice.",
+      "topic": "第一印象"
+     },
+     "alt": [
+      {
+       "q": "P3-07",
+       "t": "stick to light topics, like hobbies or travel",
+       "topic": "第一印象"
+      },
+      {
+       "q": "P3-09",
+       "t": "things they have in common",
+       "topic": "交友方式"
+      },
+      {
+       "q": "P3-09",
+       "t": "meet new friends through mutual acquaintances",
+       "topic": "交友方式"
+      }
+     ]
+    },
+    {
+     "label": "关系靠相处",
+     "cn": "同桌吃饭是 glue；住一起多沟通会妥协；一起做事常互动；把心里话说开",
+     "main": {
+      "q": "P3-70",
+      "t": "sharing meals together gives everyone a chance to catch up, and that daily interaction is really the glue that keeps the family connected.",
+      "topic": "家庭"
+     },
+     "alt": [
+      {
+       "q": "P3-70",
+       "t": "communicate more and learn to compromise",
+       "topic": "家庭"
+      },
+      {
+       "q": "P3-10",
+       "t": "they interact frequently",
+       "topic": "交友场合"
+      },
+      {
+       "q": "P3-72",
+       "t": "Sharing inner feelings openly is crucial",
+       "topic": "家庭"
+      }
+     ]
+    },
+    {
+     "label": "纪念品 / 照片 / 礼物",
+     "cn": "实物承载记忆；旧物带回具体感受；连着家庭和文化根；照片留住易逝的美",
+     "main": {
+      "q": "P3-17",
+      "t": "people value sentimental items mainly because they are tangible carriers of personal memories.",
+      "topic": "纪念物品"
+     },
+     "alt": [
+      {
+       "q": "P3-17",
+       "t": "gifts from friends or old family items can instantly bring back specific feelings",
+       "topic": "纪念物品"
+      },
+      {
+       "q": "P3-17",
+       "t": "tie people to their family or cultural roots",
+       "topic": "纪念物品"
+      },
+      {
+       "q": "P3-53",
+       "t": "capture the fleeting beauty of ordinary life",
+       "topic": "拍照"
+      }
+     ]
+    },
+    {
+     "label": "聊不到一块",
+     "cn": "代际差距大、没共同话题；不会用手机反而更珍惜面对面",
+     "main": {
+      "q": "P3-61",
+      "t": "young people and the elderly often have completely different mindsets.",
+      "topic": "代际"
+     },
+     "alt": [
+      {
+       "q": "P3-61",
+       "t": "the huge generational gap",
+       "topic": "代际"
+      },
+      {
+       "q": "P3-61",
+       "t": "they lack common ground",
+       "topic": "代际"
+      },
+      {
+       "q": "P3-73",
+       "t": "face-to-face family time feels more meaningful",
+       "topic": "家庭"
+      }
+     ]
+    },
+    {
+     "label": "沟通红线",
+     "cn": "不会听会伤关系、让人不受尊重；有分歧就事论事，不必争赢；安全话题保气氛",
+     "main": {
+      "q": "P3-58",
+      "t": "poor listening can easily damage personal relationships.",
+      "topic": "沟通"
+     },
+     "alt": [
+      {
+       "q": "P3-58",
+       "t": "They might feel disrespected or lose confidence",
+       "topic": "沟通"
+      },
+      {
+       "q": "P3-60",
+       "t": "respectfully discuss with others, or simply agree to disagree",
+       "topic": "沟通"
+      },
+      {
+       "q": "P3-08",
+       "t": "sticking to safe, light topics helps maintain a friendly atmosphere",
+       "topic": "话题禁忌"
+      }
+     ]
+    },
+    {
+     "label": "收尾 / 艺术为什么聚人",
+     "cn": "说到底是要 connected and relaxed；聊共同兴趣；艺术让人共鸣、凝聚社会",
+     "main": {
+      "q": "P3-57",
+      "t": "So overall, it's just about feeling connected and relaxed.",
+      "topic": "社交"
+     },
+     "alt": [
+      {
+       "q": "P3-57",
+       "t": "share common interests with their friends",
+       "topic": "社交"
+      },
+      {
+       "q": "P3-80",
+       "t": "good art creates emotional resonance",
+       "topic": "艺术"
+      },
+      {
+       "q": "P3-80",
+       "t": "arts act as a universal language to heal hearts and unite society",
+       "topic": "艺术"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-07",
+    "P3-08",
+    "P3-09",
+    "P3-10",
+    "P3-11",
+    "P3-12",
+    "P3-13",
+    "P3-15",
+    "P3-16",
+    "P3-17",
+    "P3-33",
+    "P3-35",
+    "P3-42",
+    "P3-52",
+    "P3-53",
+    "P3-54",
+    "P3-57",
+    "P3-58",
+    "P3-59",
+    "P3-60",
+    "P3-61",
+    "P3-70",
+    "P3-71",
+    "P3-72",
+    "P3-73",
+    "P3-74",
+    "P3-78",
+    "P3-79",
+    "P3-80",
+    "P3-87",
+    "P3-88"
+   ],
+   "secondary": [
+    "P3-14",
+    "P3-22",
+    "P3-29",
+    "P3-31",
+    "P3-34",
+    "P3-38",
+    "P3-40",
+    "P3-55",
+    "P3-63",
+    "P3-69",
+    "P3-75",
+    "P3-77",
+    "P3-83",
+    "P3-85",
+    "P3-93"
+   ]
+  },
+  {
+   "code": "规",
+   "no": 7,
+   "label": "思路七",
+   "name": "规则与安全 - Rules & Safety",
+   "tag": "秩序账",
+   "extra": true,
+   "when": "题目问 校规 / 法律 / 纪律 / 父母立规矩 / 政府监管 / 安全 / 该不该管 / 怎么管。",
+   "one": "人多了、关系近了，不是每个人都自觉；孩子自控力更弱",
+   "chain": [
+    "人多了、关系近了，不是每个人都自觉；孩子自控力更弱",
+    "没有规则就会乱：安全没保障、互相干扰、有人吃亏",
+    "规则划清边界：什么能做、什么不能做，保护大家的安全和秩序",
+    "怎么落地：讲清道理 + 大人示范 + 执行公平；不是死管，也不是不管",
+    "边界：规则会限制一点自由，所以要和孩子的精力 / 实际情况平衡"
+   ],
+   "en": "people live closely together and not everyone is self-disciplined → without rules there would be chaos and danger → rules set clear boundaries and keep everyone safe → explain the reasons, set a good example and enforce rules fairly → rules limit some freedom, so balance is needed",
+   "tpl": "People live closely together, and not everyone is self-disciplined, so rules set clear boundaries and keep everyone safe. [X] helps maintain order and a good environment. For example, [例子]. However, rules work best when they are explained clearly, enforced fairly and backed up by adults' examples. In the end, rules are there to protect people, not just to control them.",
+   "expr": [
+    {
+     "label": "规则保安全、保秩序",
+     "cn": "保护安全 + 好的学习环境；边界防坏事；反霸凌；教纪律和尊重",
+     "main": {
+      "q": "P3-36",
+      "t": "They are crucial for keeping students safe and maintaining a good learning environment.",
+      "topic": "校规"
+     },
+     "alt": [
+      {
+       "q": "P3-36",
+       "t": "clear boundaries prevent bad behavior",
+       "topic": "校规"
+      },
+      {
+       "q": "P3-36",
+       "t": "rules against bullying prevent school violence",
+       "topic": "校规"
+      },
+      {
+       "q": "P3-30",
+       "t": "teach students how to respect others and be responsible",
+       "topic": "校规"
+      }
+     ]
+    },
+    {
+     "label": "怎么让孩子守规矩",
+     "cn": "示范 + 清楚沟通；孩子会模仿大人；讲清原因才真懂；好榜样 + 耐心最有效",
+     "main": {
+      "q": "P3-28",
+      "t": "parents should rely on two key approaches: role modeling and clear communication.",
+      "topic": "规则"
+     },
+     "alt": [
+      {
+       "q": "P3-28",
+       "t": "children naturally copy adults' behavior",
+       "topic": "规则"
+      },
+      {
+       "q": "P3-28",
+       "t": "explaining the reasons helps them truly understand",
+       "topic": "规则"
+      },
+      {
+       "q": "P3-28",
+       "t": "being a good example and a patient teacher",
+       "topic": "规则"
+      }
+     ]
+    },
+    {
+     "label": "守法靠执行 + 教育",
+     "cn": "严格执法 + 公共教育；严规则才吓住违法；闯红灯会被罚；真实例子才易懂",
+     "main": {
+      "q": "P3-31",
+      "t": "Most citizens are highly law-abiding, thanks to strict enforcement and good public education.",
+      "topic": "守法"
+     },
+     "alt": [
+      {
+       "q": "P3-31",
+       "t": "strict rules really discourage people from breaking the law",
+       "topic": "守法"
+      },
+      {
+       "q": "P3-31",
+       "t": "minor exceptions like jaywalking happen, but offenders are fined quickly",
+       "topic": "守法"
+      },
+      {
+       "q": "P3-29",
+       "t": "real-life examples make laws much easier to understand",
+       "topic": "法律"
+      }
+     ]
+    },
+    {
+     "label": "管太死会反弹",
+     "cn": "规则限制自由，学生会不爽；孩子精力与学校安全天然冲突；盯太紧反而压力大",
+     "main": {
+      "q": "P3-37",
+      "t": "strict rules often limit their natural energy and freedom.",
+      "topic": "校规"
+     },
+     "alt": [
+      {
+       "q": "P3-37",
+       "t": "Some students feel unhappy because they feel restricted by the rules",
+       "topic": "校规"
+      },
+      {
+       "q": "P3-37",
+       "t": "a natural conflict between kids' energy and school safety",
+       "topic": "校规"
+      },
+      {
+       "q": "P3-32",
+       "t": "watching students too much makes them stressed",
+       "topic": "师生"
+      }
+     ]
+    },
+    {
+     "label": "收尾：平衡",
+     "cn": "平衡最好；看成绩别盯每一步；安全规则要有，孩子设施也要有；严规则能震慑",
+     "main": {
+      "q": "P3-32",
+      "t": "A balanced approach works best.",
+      "topic": "师生"
+     },
+     "alt": [
+      {
+       "q": "P3-32",
+       "t": "look at their test scores, instead of watching their every move",
+       "topic": "师生"
+      },
+      {
+       "q": "P3-39",
+       "t": "Admittedly, schools must enforce strict safety rules",
+       "topic": "实用技能"
+      },
+      {
+       "q": "P3-31",
+       "t": "At the end of the day, strict rules really discourage people from breaking the law",
+       "topic": "守法"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-28",
+    "P3-29",
+    "P3-30",
+    "P3-31",
+    "P3-36",
+    "P3-37"
+   ],
+   "secondary": [
+    "P3-08",
+    "P3-88",
+    "P3-94"
+   ]
+  },
+  {
+   "code": "文",
+   "no": 8,
+   "label": "思路八",
+   "name": "文化与传承 - Culture & Heritage",
+   "tag": "意义账",
+   "extra": true,
+   "when": "题目问 历史 / 古建筑 / 传统节日 / 送礼禁忌 / 艺术 / 老物件 / 文化认同 / 该不该保护。",
+   "one": "城市发展快、老建筑被拆、传统被简化，年轻人离传统越来越远",
+   "chain": [
+    "城市发展快、老建筑被拆、传统被简化，年轻人离传统越来越远",
+    "这些东西承载历史、身份和集体记忆：是活教材、是根",
+    "所以保护 / 传承 X 有教育意义、审美价值、情感认同；不是守旧",
+    "矛盾：保护要钱、占地方，还挡着开发，所以难",
+    "平衡：不是冻结，而是修旧用新——保护过去 + 满足现代需要"
+   ],
+   "en": "fast development puts old buildings and traditions at risk → they carry history, identity and collective memory → they are living textbooks and our roots → X has educational, aesthetic and emotional value → protection costs money and competes with development → balance protection with modern use",
+   "tpl": "Old buildings, arts and traditions carry our history and identity. They are like living textbooks and a bridge between the past and the present. That's why [X] is worth protecting. For example, [例子]. However, protection doesn't mean freezing them in time — moderate renovation can strike a balance between protecting the past and meeting modern needs.",
+   "expr": [
+    {
+     "label": "为什么值得留",
+     "cn": "祖先留下的宝贝，连接过去和现在；活教材；审美独特；修旧比重建环保",
+     "main": {
+      "q": "P3-66",
+      "t": "Historic buildings are invaluable treasures our ancestors left for us, and they act as a bridge connecting the past and the modern era.",
+      "topic": "保护"
+     },
+     "alt": [
+      {
+       "q": "P3-66",
+       "t": "like living textbooks, helping the younger generation truly understand history",
+       "topic": "保护"
+      },
+      {
+       "q": "P3-63",
+       "t": "a unique aesthetic charm that makes you feel like stepping back in time",
+       "topic": "历史"
+      },
+      {
+       "q": "P3-66",
+       "t": "much more eco-friendly than tearing them down and rebuilding",
+       "topic": "保护"
+      }
+     ]
+    },
+    {
+     "label": "历史和艺术给社会什么",
+     "cn": "历史留智慧，学什么行得通；艺术是共同语言，治愈、团结、唤起共鸣",
+     "main": {
+      "q": "P3-26",
+      "t": "We learn what works and what fails, so we can draw lessons.",
+      "topic": "历史启示"
+     },
+     "alt": [
+      {
+       "q": "P3-26",
+       "t": "history holds wisdom of past generations",
+       "topic": "历史启示"
+      },
+      {
+       "q": "P3-80",
+       "t": "arts act as a universal language to heal hearts and unite society",
+       "topic": "艺术"
+      },
+      {
+       "q": "P3-80",
+       "t": "good art creates emotional resonance",
+       "topic": "艺术"
+      }
+     ]
+    },
+    {
+     "label": "为什么难保护",
+     "cn": "占市中心好地段、挡城市扩张；开发商利润高；修缮贵、公众意识低",
+     "main": {
+      "q": "P3-67",
+      "t": "these buildings usually occupy prime real estate in city centers, which conflicts with rapid urban expansion.",
+      "topic": "保护"
+     },
+     "alt": [
+      {
+       "q": "P3-67",
+       "t": "generate much higher profits for developers",
+       "topic": "保护"
+      },
+      {
+       "q": "P3-67",
+       "t": "renovation costs a fortune",
+       "topic": "保护"
+      },
+      {
+       "q": "P3-67",
+       "t": "public awareness is often too low to support it",
+       "topic": "保护"
+      }
+     ]
+    },
+    {
+     "label": "保护 ≠ 冻结",
+     "cn": "不是封起来；适度翻新内部加固结构，安全又能用；保护过去 + 满足现代需要",
+     "main": {
+      "q": "P3-64",
+      "t": "keeping them doesn't mean freezing them in time.",
+      "topic": "建筑"
+     },
+     "alt": [
+      {
+       "q": "P3-64",
+       "t": "Moderate renovation is absolutely necessary",
+       "topic": "建筑"
+      },
+      {
+       "q": "P3-64",
+       "t": "update the interiors and reinforce the structures",
+       "topic": "建筑"
+      },
+      {
+       "q": "P3-64",
+       "t": "strike a balance between protecting the past and meeting modern needs",
+       "topic": "建筑"
+      }
+     ]
+    },
+    {
+     "label": "习俗与禁忌",
+     "cn": "白花送不得（代表逝者）；红包是祝福；这些连着家庭和文化根",
+     "main": {
+      "q": "P3-85",
+      "t": "We don't give white flowers to others as gifts because they always represent the deceased.",
+      "topic": "礼物"
+     },
+     "alt": [
+      {
+       "q": "P3-86",
+       "t": "hand out red envelopes filled with money to children",
+       "topic": "礼物"
+      },
+      {
+       "q": "P3-86",
+       "t": "a lucky symbol of good wishes",
+       "topic": "礼物"
+      },
+      {
+       "q": "P3-17",
+       "t": "tie people to their family or cultural roots",
+       "topic": "纪念物品"
+      }
+     ]
+    }
+   ],
+   "primary": [
+    "P3-26",
+    "P3-63",
+    "P3-64",
+    "P3-66",
+    "P3-85",
+    "P3-86"
+   ],
+   "secondary": [
+    "P3-17",
+    "P3-52",
+    "P3-67"
+   ]
+  }
+ ],
+ "map": [
+  {
+   "id": "P3-01",
+   "q": "Is it necessary for children to learn time management?",
+   "topic": "时间管理",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-02",
+   "q": "What can schools do to help students learn time management?",
+   "topic": "时间管理",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-03",
+   "q": "What can people do to save time?",
+   "topic": "省时间",
+   "m": "便",
+   "s": "压"
+  },
+  {
+   "id": "P3-04",
+   "q": "Does technology help people save time? How and why?",
+   "topic": "科技省时",
+   "m": "便",
+   "s": "成"
+  },
+  {
+   "id": "P3-05",
+   "q": "Do you think parents should be responsible for teaching children to save time?",
+   "topic": "家庭时间",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-06",
+   "q": "Do people who can manage time well become successful more easily?",
+   "topic": "时间与成功",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-07",
+   "q": "What can we do to leave a good impression on people we meet for the first time?",
+   "topic": "第一印象",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-08",
+   "q": "What should we not talk about when we meet a person for the first time?",
+   "topic": "话题禁忌",
+   "m": "社",
+   "s": "规"
+  },
+  {
+   "id": "P3-09",
+   "q": "How do people make friends in China?",
+   "topic": "交友方式",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-10",
+   "q": "On what occasions do people like to make friends?",
+   "topic": "交友场合",
+   "m": "社",
+   "s": ""
+  },
+  {
+   "id": "P3-11",
+   "q": "Is it important to have the same hobbies and interests when making friends?",
+   "topic": "共同爱好",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-12",
+   "q": "What qualities make true friends?",
+   "topic": "朋友品质",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-13",
+   "q": "Should children be taught to be kind to others?",
+   "topic": "善良教育",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-14",
+   "q": "What kind of advice should parents give to their children?",
+   "topic": "父母建议",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-15",
+   "q": "Should people be very kind when they help others?",
+   "topic": "助人态度",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-16",
+   "q": "Why do people need friends?",
+   "topic": "朋友",
+   "m": "社",
+   "s": "健"
+  },
+  {
+   "id": "P3-17",
+   "q": "Why do people keep sentimental things?",
+   "topic": "纪念物品",
+   "m": "社",
+   "s": "文"
+  },
+  {
+   "id": "P3-18",
+   "q": "Which is better for remembering things, photos or words?",
+   "topic": "记忆方式",
+   "m": "便",
+   "s": "成"
+  },
+  {
+   "id": "P3-19",
+   "q": "Does technology help people remember things?",
+   "topic": "科技记忆",
+   "m": "便",
+   "s": "成"
+  },
+  {
+   "id": "P3-20",
+   "q": "What kinds of things do people usually lose?",
+   "topic": "丢东西",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-21",
+   "q": "What do people usually do after they find they have lost something?",
+   "topic": "丢东西",
+   "m": "压",
+   "s": "成"
+  },
+  {
+   "id": "P3-22",
+   "q": "Is it effective to offer rewards to find lost things?",
+   "topic": "悬赏找物",
+   "m": "钱",
+   "s": "社"
+  },
+  {
+   "id": "P3-23",
+   "q": "What kinds of people may lose things often?",
+   "topic": "丢东西",
+   "m": "压",
+   "s": "健"
+  },
+  {
+   "id": "P3-24",
+   "q": "What can we do to reduce the possibility of losing things?",
+   "topic": "丢东西",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-25",
+   "q": "What do people often feel after losing things?",
+   "topic": "丢东西",
+   "m": "压",
+   "s": "健"
+  },
+  {
+   "id": "P3-26",
+   "q": "What can we learn from history?",
+   "topic": "历史启示",
+   "m": "文",
+   "s": "成"
+  },
+  {
+   "id": "P3-27",
+   "q": "What do people need to remember in their daily lives?",
+   "topic": "日常记忆",
+   "m": "便",
+   "s": "压"
+  },
+  {
+   "id": "P3-28",
+   "q": "How can parents teach children to obey rules?",
+   "topic": "规则",
+   "m": "规",
+   "s": "成"
+  },
+  {
+   "id": "P3-29",
+   "q": "Do you think children can learn about the law outside of school?",
+   "topic": "法律",
+   "m": "规",
+   "s": "社"
+  },
+  {
+   "id": "P3-30",
+   "q": "What kinds of rules do students need to follow at school?",
+   "topic": "校规",
+   "m": "规",
+   "s": "成"
+  },
+  {
+   "id": "P3-31",
+   "q": "Do people in your country usually obey the law?",
+   "topic": "守法",
+   "m": "规",
+   "s": "社"
+  },
+  {
+   "id": "P3-32",
+   "q": "Do you think teachers should always know what their students are doing?",
+   "topic": "师生",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-33",
+   "q": "What was the happiest thing about your secondary school life?",
+   "topic": "中学",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-34",
+   "q": "Can teachers tell when a child is unhappy?",
+   "topic": "师生",
+   "m": "压",
+   "s": "社"
+  },
+  {
+   "id": "P3-35",
+   "q": "What would make a student happy at school?",
+   "topic": "校园",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-36",
+   "q": "Do you think school rules are important?",
+   "topic": "校规",
+   "m": "规",
+   "s": "成"
+  },
+  {
+   "id": "P3-37",
+   "q": "Are children unhappy with the school rules?",
+   "topic": "校规",
+   "m": "规",
+   "s": "成"
+  },
+  {
+   "id": "P3-38",
+   "q": "Should parents help their kids with their homework?",
+   "topic": "作业辅导",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-39",
+   "q": "Should children learn practical skills like cooking at school?",
+   "topic": "实用技能",
+   "m": "成",
+   "s": "健"
+  },
+  {
+   "id": "P3-40",
+   "q": "Do you think it's better for children to learn skills from their parents or from teachers at school?",
+   "topic": "技能来源",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-41",
+   "q": "Do you think it's more important for children to learn academic knowledge or practical skills?",
+   "topic": "知识与技能",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-42",
+   "q": "How can a teacher tell if students are listening in class?",
+   "topic": "课堂",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-43",
+   "q": "Why do some children enjoy making things by hand?",
+   "topic": "手工",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-44",
+   "q": "Should parents support their children in pursuing their ambitions?",
+   "topic": "理想",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-45",
+   "q": "Why should children have ambitions?",
+   "topic": "理想",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-46",
+   "q": "Should people try as many different things as they can?",
+   "topic": "尝试",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-47",
+   "q": "What kinds of books are popular in China?",
+   "topic": "书籍",
+   "m": "压",
+   "s": "便"
+  },
+  {
+   "id": "P3-48",
+   "q": "Do you think people should read the original book before watching the movie?",
+   "topic": "阅读",
+   "m": "成",
+   "s": "便"
+  },
+  {
+   "id": "P3-49",
+   "q": "Are success books useful to everyone?",
+   "topic": "书籍",
+   "m": "成",
+   "s": "钱"
+  },
+  {
+   "id": "P3-50",
+   "q": "Do you think people today read less than before? Why?",
+   "topic": "阅读",
+   "m": "便",
+   "s": "压"
+  },
+  {
+   "id": "P3-51",
+   "q": "Why do some people prefer watching movies to reading books?",
+   "topic": "阅读",
+   "m": "便",
+   "s": "压"
+  },
+  {
+   "id": "P3-52",
+   "q": "Some people don't mind others walking into their shot when they're taking photos.",
+   "topic": "拍照",
+   "m": "社",
+   "s": "文"
+  },
+  {
+   "id": "P3-53",
+   "q": "Why are some people keen on taking photos?",
+   "topic": "拍照",
+   "m": "社",
+   "s": "压"
+  },
+  {
+   "id": "P3-54",
+   "q": "When do people usually take photos?",
+   "topic": "拍照",
+   "m": "社",
+   "s": "便"
+  },
+  {
+   "id": "P3-55",
+   "q": "Why are some advertisements boring?",
+   "topic": "广告",
+   "m": "压",
+   "s": "社"
+  },
+  {
+   "id": "P3-56",
+   "q": "What are the downsides of constantly taking photos while traveling?",
+   "topic": "拍照",
+   "m": "压",
+   "s": "健"
+  },
+  {
+   "id": "P3-57",
+   "q": "What kind of topics do young people like to talk about today?",
+   "topic": "社交",
+   "m": "社",
+   "s": "压"
+  },
+  {
+   "id": "P3-58",
+   "q": "What would happen if the listener didn't listen carefully?",
+   "topic": "沟通",
+   "m": "社",
+   "s": "压"
+  },
+  {
+   "id": "P3-59",
+   "q": "How can we tell if a listener is listening carefully?",
+   "topic": "倾听",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-60",
+   "q": "What do you think about talking with people who have different opinions?",
+   "topic": "沟通",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-61",
+   "q": "Do most young people in your country like to talk with elderly people?",
+   "topic": "代际",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-62",
+   "q": "Which is more important, protecting the environment or developing the economy?",
+   "topic": "环境",
+   "m": "健",
+   "s": "钱"
+  },
+  {
+   "id": "P3-63",
+   "q": "Why do people visit historic buildings?",
+   "topic": "历史",
+   "m": "文",
+   "s": "社"
+  },
+  {
+   "id": "P3-64",
+   "q": "Should modern buildings replace traditional buildings?",
+   "topic": "建筑",
+   "m": "文",
+   "s": "钱"
+  },
+  {
+   "id": "P3-65",
+   "q": "Is it better to live in an apartment than in a house?",
+   "topic": "居住",
+   "m": "钱",
+   "s": "便"
+  },
+  {
+   "id": "P3-66",
+   "q": "Is it important to protect historic buildings? Why?",
+   "topic": "保护",
+   "m": "文",
+   "s": "钱"
+  },
+  {
+   "id": "P3-67",
+   "q": "Why is it hard to protect historic buildings?",
+   "topic": "保护",
+   "m": "钱",
+   "s": "文"
+  },
+  {
+   "id": "P3-68",
+   "q": "Why do some people prefer to live in the countryside?",
+   "topic": "乡村",
+   "m": "健",
+   "s": "压"
+  },
+  {
+   "id": "P3-69",
+   "q": "How can parents help children develop a love of reading?",
+   "topic": "家庭",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-70",
+   "q": "How do people get along in a big family?",
+   "topic": "家庭",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-71",
+   "q": "What are the differences between young people’s leisure time activities and those of old people?",
+   "topic": "休闲",
+   "m": "社",
+   "s": "健"
+  },
+  {
+   "id": "P3-72",
+   "q": "What can we do to bring family members closer together?",
+   "topic": "家庭",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-73",
+   "q": "Do older people prefer spending time with family or with friends?",
+   "topic": "家庭",
+   "m": "社",
+   "s": "便"
+  },
+  {
+   "id": "P3-74",
+   "q": "Where do Chinese people usually go for holidays?",
+   "topic": "旅游",
+   "m": "社",
+   "s": "压"
+  },
+  {
+   "id": "P3-75",
+   "q": "What can we do to get a job interview?",
+   "topic": "求职",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-76",
+   "q": "What kinds of things do famous people often say in an interview?",
+   "topic": "采访",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-77",
+   "q": "What should people do to prepare for a job interview?",
+   "topic": "面试",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-78",
+   "q": "What should people wear to a job interview?",
+   "topic": "面试",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-79",
+   "q": "When do you think people are happiest?",
+   "topic": "幸福",
+   "m": "社",
+   "s": "成"
+  },
+  {
+   "id": "P3-80",
+   "q": "How can the arts spread positive emotions in society?",
+   "topic": "艺术",
+   "m": "社",
+   "s": "压"
+  },
+  {
+   "id": "P3-81",
+   "q": "Do you think doing a job that you like is more important than other things?",
+   "topic": "职业",
+   "m": "成",
+   "s": "钱"
+  },
+  {
+   "id": "P3-82",
+   "q": "What do you think of people going after high positions?",
+   "topic": "职场",
+   "m": "成",
+   "s": "压"
+  },
+  {
+   "id": "P3-83",
+   "q": "Do you think it is necessary to be ambitious when working in a team in a company?",
+   "topic": "团队",
+   "m": "成",
+   "s": "社"
+  },
+  {
+   "id": "P3-84",
+   "q": "Will people feel happy when receiving an expensive gift?",
+   "topic": "礼物",
+   "m": "钱",
+   "s": "压"
+  },
+  {
+   "id": "P3-85",
+   "q": "Are there any unlucky things that people should not buy as gifts in your country?",
+   "topic": "礼物",
+   "m": "文",
+   "s": "社"
+  },
+  {
+   "id": "P3-86",
+   "q": "Which do people give on traditional festivals, red envelopes or other kinds of gifts?",
+   "topic": "礼物",
+   "m": "文",
+   "s": "钱"
+  },
+  {
+   "id": "P3-87",
+   "q": "Is it hard to choose a gift?",
+   "topic": "礼物",
+   "m": "社",
+   "s": "钱"
+  },
+  {
+   "id": "P3-88",
+   "q": "On what occasions should we be polite?",
+   "topic": "礼貌",
+   "m": "社",
+   "s": "规"
+  },
+  {
+   "id": "P3-89",
+   "q": "Which group pays more attention to health, young people or old people?",
+   "topic": "健康关注",
+   "m": "健",
+   "s": "便"
+  },
+  {
+   "id": "P3-90",
+   "q": "What makes people stressed?",
+   "topic": "压力来源",
+   "m": "压",
+   "s": "钱"
+  },
+  {
+   "id": "P3-91",
+   "q": "What effect does stress have on health?",
+   "topic": "压力影响",
+   "m": "压",
+   "s": "健"
+  },
+  {
+   "id": "P3-92",
+   "q": "How can people relieve stress in daily life?",
+   "topic": "缓解压力",
+   "m": "压",
+   "s": "健"
+  },
+  {
+   "id": "P3-93",
+   "q": "Do you think it is important to live in a community where people have healthy lifestyles?",
+   "topic": "健康社区",
+   "m": "健",
+   "s": "社"
+  },
+  {
+   "id": "P3-94",
+   "q": "Does the government play an important role in promoting healthy lifestyles in a community?",
+   "topic": "政府健康",
+   "m": "健",
+   "s": "规"
+  }
+ ]
+}
