@@ -27,6 +27,47 @@
     else location.hash = '';
   }
 
+  /* ---------- 动手改：填空记录（自动保存到本机） ---------- */
+  var FIXKEY = 'ielts.report.fix.v1';
+  function loadFix() {
+    try {
+      var o = JSON.parse(localStorage.getItem(FIXKEY) || '{}');
+      return (o && typeof o === 'object') ? o : {};
+    } catch (e) { return {}; }
+  }
+  function saveFix(all) {
+    try { localStorage.setItem(FIXKEY, JSON.stringify(all)); } catch (e) {}
+  }
+  /* 去掉 [[ ]] {{ }} (( )) 后取纯文本 */
+  function plain(s) {
+    return String(s == null ? '' : s).replace(/\[\[|\]\]|\{\{|\}\}|\(\(|\)\)/g, '');
+  }
+  /* 归一化：小写、统一撇号、去标点、压缩空格，比对时不算大小写和标点 */
+  function norm(s) {
+    return plain(s).toLowerCase()
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[^a-z0-9' ]+/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function lev(a, b) {
+    if (a === b) return 0;
+    var la = a.length, lb = b.length, prev = [], cur, i, j;
+    for (j = 0; j <= lb; j++) prev[j] = j;
+    for (i = 1; i <= la; i++) {
+      cur = [i];
+      for (j = 1; j <= lb; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1,
+          prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+      }
+      prev = cur;
+    }
+    return prev[lb];
+  }
+  function sim(a, b) {
+    var m = Math.max(a.length, b.length);
+    return m ? 1 - lev(a, b) / m : 1;
+  }
+
   function top(title, right) {
     return '<div class="e-top">' +
       '<button class="e-back" id="rpback" aria-label="返回">‹</button>' +
@@ -122,6 +163,35 @@
       '.rp-t{font-size:15px;font-weight:650;color:var(--fg);line-height:1.5;margin-top:4px}',
       '.rp-m{font-size:11.5px;color:var(--dim);line-height:1.55;margin-top:4px}',
       '.rp-arrow{flex:none;color:var(--dim);font-size:18px;line-height:1}',
+      /* 动手改：每条错误一个填空框，自带样式，不依赖其他模块 */
+      '.rp-prac{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:11px}',
+      '.rp-prac .rp-ph{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:9px}',
+      '.rp-prac .rp-pt{font-size:13px;font-weight:650}',
+      '.rp-prac .rp-pn{font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums}',
+      '.rp-pbar{height:6px;border-radius:999px;background:var(--card2);overflow:hidden}',
+      '.rp-pbar i{display:block;height:100%;width:0;background:var(--good);border-radius:999px;transition:width .25s ease}',
+      '.rp-pnote{font-size:11px;color:var(--dim);line-height:1.7;margin-top:8px}',
+      '.rp-pbtns{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}',
+      '.rp-pbtn{appearance:none;-webkit-appearance:none;font-family:inherit;font-size:11.5px;line-height:1.4;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--dim);cursor:pointer;transition:border-color .15s ease,color .15s ease}',
+      '.rp-pbtn:hover{border-color:var(--accent);color:var(--accent)}',
+      '.rp-pbtn.on{border-color:var(--accent);color:var(--accent)}',
+      '.rp-pbtn:active{transform:scale(.97)}',
+      '.rp-pbtn[hidden]{display:none}',
+      '.rp-in{display:block;width:100%;box-sizing:border-box;margin-top:9px;padding:10px 11px;font-family:inherit;font-size:13px;line-height:1.6;color:var(--fg);background:var(--card2);border:1px solid var(--line);border-radius:10px;appearance:none;-webkit-appearance:none;outline:none;transition:border-color .15s ease}',
+      '.rp-in::placeholder{color:var(--dim);opacity:.72}',
+      '.rp-in:focus{border-color:var(--accent);background:var(--card)}',
+      '.rp-fix.is-ok .rp-in{border-color:var(--good)}',
+      '.rp-fix.is-near .rp-in{border-color:var(--meh)}',
+      '.rp-msg{font-size:11px;line-height:1.6;margin-top:6px;min-height:0}',
+      '.rp-msg.ok{color:var(--good)}',
+      '.rp-msg.near{color:var(--meh)}',
+      '.rp-msg.bad{color:var(--bad)}',
+      '.rp-msg.warn{color:var(--dim)}',
+      '.rp-act{display:flex;gap:7px;align-items:center;margin-top:8px}',
+      '.rp-act .rp-pbtn{padding:5px 10px}',
+      '.rp-ans{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}',
+      '.rp-ans[hidden]{display:none}',
+      '.rp-ans .rp-al{font-size:10.5px;color:var(--dim);letter-spacing:.04em;margin-right:7px}',
       /* 报告页自带基础排版，避免其他模块样式未生效时页面裸奔 */
       '.rp-page .e-top{display:flex;align-items:center;gap:10px;padding:2px 0 12px}',
       '.rp-page .e-back{background:none;border:0;color:var(--dim);font-size:26px;line-height:1;padding:0 6px 0 0;font-family:inherit;cursor:pointer}',
@@ -153,12 +223,17 @@
   }
 
   function renderList() {
+    var fst = loadFix();
     var rows = DATA.reports.map(function (r) {
+      var ft = (r.fixes || []).length, okn = 0;
+      var rec = fst[r.id] || {};
+      for (var i = 0; i < ft; i++) if (rec[i] && rec[i].ok) okn++;
+      var pr = ft ? ' · 动手改 ' + okn + '/' + ft : '';
       return '<button class="rp-row" data-r="' + esc(r.id) + '">' +
         '<div class="rp-rowmain">' +
         '<div class="rp-k">' + esc(r.no) + ' · ' + esc(r.topic) + ' · ' + esc(r.date) + '</div>' +
         '<div class="rp-t">' + esc(r.title) + '</div>' +
-        '<div class="rp-m">' + esc(r.wordcnt) + '</div>' +
+        '<div class="rp-m">' + esc(r.wordcnt) + pr + '</div>' +
         '</div>' +
         '<span class="rp-arrow" aria-hidden="true">›</span>' +
         '</button>';
@@ -166,7 +241,7 @@
     appEl().innerHTML = '<div class="rp-page">' + top('批改报告', DATA.reports.length + ' 篇') +
       '<div class="rp-tip">每次作文批改都存这里。按顺序看：<b>结论 → 评分视角 → 逻辑链 → 怎么改 → 换词 → 可背句</b>。' +
       '评分视角告诉你哪一档卡住、先改哪个最划算；红色删除线是要丢掉的表达，绿色是改后写法。' +
-      '范文和原文折在最下面，先自己改再展开。</div>' +
+      '「怎么改」里每条都有填空框，自己写一遍才算记住，写对会自动保存进度。范文和原文折在最下面，先自己改再展开。</div>' +
       '<div class="rp-list">' + rows + '</div>' +
       '<button class="e-link" id="rphome">返回首页</button>' +
       '</div>';
@@ -218,14 +293,43 @@
         '</div>';
     }).join('');
 
-    var fixes = (r.fixes || []).map(function (f) {
-      return '<div class="rp-fix">' +
+    var fixAll = loadFix();
+    if (!fixAll[r.id]) fixAll[r.id] = {};
+    var frec = fixAll[r.id];
+    var fixTotal = (r.fixes || []).length;
+    var fixOk = 0;
+
+    var fixes = (r.fixes || []).map(function (f, i) {
+      var st = frec[i] || {};
+      if (st.ok) fixOk++;
+      var msg = st.ok
+        ? '<div class="rp-msg ok" data-msg="' + i + '">✓ 改对了，和参考改法一致</div>'
+        : '<div class="rp-msg" data-msg="' + i + '"></div>';
+      return '<div class="rp-fix' + (st.ok ? ' is-ok' : '') + '" data-fi="' + i + '">' +
         '<span class="rp-tag">' + esc(f.tag) + '</span><span class="rp-p">第 ' + f.p + ' 段</span>' +
-        '<div class="rp-line">原文 ' + mark(f.old) +
-        '<span class="rp-ar">→</span>' + mark(f.new) + '</div>' +
+        '<div class="rp-line">原文 ' + mark(f.old) + '</div>' +
         '<div class="rp-why">' + esc(f.note) + '</div>' +
+        '<input class="rp-in" type="text" data-fi="' + i + '" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="写一遍改后的说法，回车检查" value="' + esc(st.v || '') + '">' +
+        '<div class="rp-act"><button class="rp-pbtn" data-check="' + i + '">检查</button>' +
+        '<button class="rp-pbtn" data-peek="' + i + '">看答案</button></div>' +
+        msg +
+        '<div class="rp-line rp-ans" data-ans="' + i + '" hidden><span class="rp-al">参考改法</span>' + mark(f.new) + '</div>' +
         '</div>';
     }).join('');
+
+    var pracHtml = '';
+    if (fixTotal) {
+      pracHtml = '<div class="rp-prac" id="rp-prac">' +
+        '<div class="rp-ph"><span class="rp-pt">动手改一遍</span>' +
+        '<span class="rp-pn" id="rp-pnum">已改对 ' + fixOk + ' / ' + fixTotal + '</span></div>' +
+        '<div class="rp-pbar"><i id="rp-pfill" style="width:' + Math.round(fixOk / fixTotal * 100) + '%"></i></div>' +
+        '<div class="rp-pnote">看原文和提示，在框里写改后的说法，回车或点检查。写对才记牢，答案藏在「看答案」里。填的内容自动存本机。</div>' +
+        '<div class="rp-pbtns">' +
+        '<button class="rp-pbtn" id="rp-todo">只看没改对的</button>' +
+        '<button class="rp-pbtn" id="rp-allans">显示全部答案</button>' +
+        '<button class="rp-pbtn" id="rp-reset">清空重写</button>' +
+        '</div></div>';
+    }
 
     var replace = (r.replace || []).map(function (x) {
       var goods = (x.good || []).map(function (g) { return '<span>' + esc(g) + '</span>'; }).join('');
@@ -252,7 +356,7 @@
 
       '<div class="e-label">四段逻辑链 · 照这个重写</div>' + chain +
 
-      '<div class="e-label">怎么改 · ' + (r.fixes || []).length + ' 处</div>' + fixes +
+      '<div class="e-label">怎么改 · 自己填一遍 · ' + fixTotal + ' 处</div>' + pracHtml + fixes +
 
       '<div class="e-label">重复词怎么换 · 憋词时看这里</div>' + replace +
 
@@ -270,6 +374,122 @@
 
     bindBack(renderList);
     document.getElementById('rpdetailback').onclick = renderList;
+    bindPractice(r, { all: fixAll, rec: frec });
+  }
+
+  /* ---------- 动手改：输入、检查、看答案、筛选、清空 ---------- */
+  function bindPractice(r, state) {
+    var all = state.all, rec = state.rec, fixes = r.fixes || [], total = fixes.length;
+    var page = document.getElementById('rp-prac');
+    if (!page || !total) return;
+
+    function okN() {
+      var n = 0;
+      for (var i = 0; i < total; i++) if (rec[i] && rec[i].ok) n++;
+      return n;
+    }
+    function card(i) { return $('.rp-fix[data-fi="' + i + '"]'); }
+    function setMsg(i, cls, text) {
+      var m = $('[data-msg="' + i + '"]');
+      if (!m) return;
+      m.className = 'rp-msg' + (cls ? ' ' + cls : '');
+      m.textContent = text || '';
+    }
+    function refresh() {
+      var n = okN();
+      var num = document.getElementById('rp-pnum');
+      var fill = document.getElementById('rp-pfill');
+      if (num) num.textContent = '已改对 ' + n + ' / ' + total;
+      if (fill) fill.style.width = (total ? Math.round(n / total * 100) : 0) + '%';
+    }
+    function check(i) {
+      var inp = $('.rp-in[data-fi="' + i + '"]');
+      var f = fixes[i];
+      var c = card(i);
+      if (!inp || !f) return;
+      var val = inp.value.trim();
+      if (!val) { setMsg(i, 'warn', '先写一版再检查'); return; }
+      var o = rec[i] || (rec[i] = {});
+      o.v = inp.value;
+      if (norm(val) === norm(f.new)) {
+        o.ok = true;
+        if (c) { c.classList.add('is-ok'); c.classList.remove('is-near'); }
+        setMsg(i, 'ok', '✓ 改对了，和参考改法一致');
+      } else {
+        o.ok = false;
+        if (c) c.classList.remove('is-ok');
+        if (sim(norm(val), norm(f.new)) >= 0.78) {
+          if (c) c.classList.add('is-near');
+          setMsg(i, 'near', '很接近了，再看看拼写、单复数或冠词');
+        } else {
+          if (c) c.classList.remove('is-near');
+          setMsg(i, 'bad', '还不对，对照原文和提示再改一次');
+        }
+      }
+      saveFix(all);
+      refresh();
+    }
+
+    $$('.rp-in').forEach(function (inp) {
+      var i = +inp.getAttribute('data-fi');
+      inp.addEventListener('input', function () {
+        var o = rec[i] || (rec[i] = {});
+        o.v = inp.value;
+        o.ok = false;
+        var c = card(i);
+        if (c) c.classList.remove('is-ok', 'is-near');
+        setMsg(i, '', '');
+        saveFix(all);
+        refresh();
+      });
+      inp.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); check(i); }
+      });
+    });
+    $$('[data-check]').forEach(function (b) {
+      b.onclick = function () { check(+b.getAttribute('data-check')); };
+    });
+    $$('[data-peek]').forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.getAttribute('data-peek');
+        var a = $('.rp-ans[data-ans="' + i + '"]');
+        if (a) a.hidden = false;
+        b.hidden = true;
+      };
+    });
+
+    var todo = document.getElementById('rp-todo');
+    if (todo) todo.onclick = function () {
+      var on = todo.classList.toggle('on');
+      for (var i = 0; i < total; i++) {
+        var c = card(i);
+        if (c) c.hidden = on && !!(rec[i] && rec[i].ok);
+      }
+    };
+    var allans = document.getElementById('rp-allans');
+    if (allans) allans.onclick = function () {
+      var show = !allans.classList.contains('on');
+      allans.classList.toggle('on', show);
+      allans.textContent = show ? '收起全部答案' : '显示全部答案';
+      $$('.rp-ans').forEach(function (a) { a.hidden = !show; });
+      if (show) $$('[data-peek]').forEach(function (b) { b.hidden = true; });
+    };
+    var reset = document.getElementById('rp-reset');
+    if (reset) reset.onclick = function () {
+      if (!window.confirm('清空这篇已填的答案和改对记录？')) return;
+      all[r.id] = {};
+      rec = state.rec = all[r.id];
+      saveFix(all);
+      $$('.rp-in').forEach(function (inp) { inp.value = ''; });
+      $$('.rp-fix').forEach(function (c) { c.classList.remove('is-ok', 'is-near'); c.hidden = false; });
+      $$('.rp-msg').forEach(function (m) { m.className = 'rp-msg'; m.textContent = ''; });
+      $$('.rp-ans').forEach(function (a) { a.hidden = true; });
+      $$('[data-peek]').forEach(function (b) { b.hidden = false; });
+      if (todo) todo.classList.remove('on');
+      if (allans) { allans.classList.remove('on'); allans.textContent = '显示全部答案'; }
+      refresh();
+    };
+    refresh();
   }
 
   injectCSS();
