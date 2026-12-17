@@ -2,6 +2,345 @@
   "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
+      "id": "seniors-digital",
+      "date": "2026-12-17",
+      "no": "T2 · 科技与老人",
+      "title": "老年人用手机与互联网",
+      "topic": "两问式 · 科技/老龄化",
+      "prompt": "What are the benefits of older people using mobile phones and the internet? What can be done to encourage them to use these technologies?",
+      "wordcnt": "原文四段 · 305 词（开头 64 / 主体 106·66 / 结论 69）",
+      "verdict": [
+        "四段结构、两问分开答、措施落到设计加家人加社区，这些都对。亮点句是 [[For old people with limited mobility, digital tools can turn tasks that once required a journey into activities that can be completed safely at home]] 和 [[patient instruction is most effective when it is paired with age-friendly design]]。拖分的是两处：[[好处段后半段拐去写缺点]]，把第二问的内容提前用了，结果措施段只剩 66 词；语言层拼写错 7 个，加上 [[Even though 从句没主句]]、[[it help]]、[[problems is]] 这类硬伤，GRA 被拉到 5.5–6。",
+        "最短提分路径：先清 7 个拼写（definetely→{{definitely}}，familiy→{{family}}，survice→{{services}}，happend→{{happen}}，oppotunities→{{opportunities}}，softerware→{{software}}，conveience→{{convenience}}）。再把好处段的缺点句挪到措施段开头当理由，好处段只留好处，两段词数拉平。然后修三处硬伤：Even though 从句补上主句，[[it help]]→{{helps}}，[[problems is]]→{{problem is}}。最后换掉四个中式搭配：[[using problems]]→{{difficulties}}，[[behind the tide of times]]→{{as services move online}}，[[oversee]]→{{overlook}}，[[rewards]]→{{benefits}}。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回大作文标准，先看哪一档卡住，再按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TR",
+            "n": "任务回应",
+            "band": "约 6 档",
+            "why": "两问都答到了，但好处段后半段转去写「过度依赖、不会操作」，把第二问的素材提前用掉，措施段只剩 66 词；两问分量失衡，第二问的「怎么鼓励」靠最后一句培训加设计撑住，展开不够",
+            "up": "好处段只写好处；把「操作难、怕出错」挪到措施段开头当理由，再自然引出培训加适老设计；两段词数拉到 90 左右"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6 档",
+            "why": "四段顺序对，段内衔接断点多：Even though 从句没主句就接 However；第二段 However 突然拐去写缺点，把「好处」这条线打断；视频通话那句两个 with 缠在一起",
+            "up": "每段第一句先点功能（The main benefits are… / The main barrier is…）；一段只走一条线；一段里转折只用一次"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6 档",
+            "why": "拼写错 7 个（definetely / familiy / survice / happend / oppotunities / softerware / conveience）；搭配立不住（using problems、behind the tide of times、available for、oversee 当 overlook 用、rewards、softwares 不可数）；亮点是 limited mobility、age-friendly design、one-to-one guidance、availability alone changes little",
+            "up": "先清 7 个拼写；换掉 using problems→difficulties、available for→accessible to、oversee→overlook、rewards→benefits；software 不可数，不说 softwares"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5.5–6 档",
+            "why": "主谓一致（it help、problems is）、句子残缺（Even though 从句后没有主句）、两个动词连用（provide…reduce）、results in relying 缺主语、can't 口语、句号后不空格",
+            "up": "每句查三件事：主语单复数、有没有两个动词没连词、从句后面有没有主句；句号后空一格再写下一句"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "先清 7 个拼写",
+            "d": "definitely / family / services / happen / opportunities / software / convenience，这是最容易拿回来的分"
+          },
+          {
+            "n": 2,
+            "t": "修三处硬伤",
+            "d": "Even though 从句补上主句；it help→helps；problems is→problem is"
+          },
+          {
+            "n": 3,
+            "t": "把好处段收干净",
+            "d": "缺点句挪到措施段开头当理由，好处段只留好处，两段词数拉平到 90 左右"
+          },
+          {
+            "n": 4,
+            "t": "换四个中式搭配",
+            "d": "using problems→difficulties；behind the tide of times→as services move online；oversee→overlook；rewards→benefits"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 背景 + 两个问题都点到",
+          "steps": [
+            "背景：互联网发展快，老年人跟不上",
+            "引出担忧：被落在数字服务之外",
+            "让步：互联网确实带来远程联系和在线服务的好处",
+            "转折：这些好处要先能用上，所以要降低门槛"
+          ],
+          "frame": "((In the contemporary world,)) there is growing concern that the rapid development of the internet has {{left many older people behind}}. ((Although)) the internet has brought real benefits, from remote contact to online services, these benefits {{need to be more accessible to older users}}, which means {{lowering the barriers to adoption}}."
+        },
+        {
+          "n": 2,
+          "label": "主体一 · 好处：只写好处，一条线走到底",
+          "steps": [
+            "主题句：好处首先是保持联系",
+            "很多老人和子女分开住，日常见面变少",
+            "视频通话让定期联系变得容易",
+            "行动不便的人不用再为办事出门",
+            "在线银行和公共服务把事搬到家里办",
+            "这一段的缺点一句都不写，留给下一段开头"
+          ],
+          "frame": "((When it comes to the benefits,)) digital tools definitely help older people {{connect easily with their family members}}. Many older people live apart from their children, ((which)) reduces everyday face-to-face contact, ((while)) video calls {{keep them in regular touch with relatives}}. ((For those with limited mobility,)) tasks that once required a journey can now {{be completed safely at home}}."
+        },
+        {
+          "n": 3,
+          "label": "主体二 · 怎么鼓励：先一句障碍，再两条措施",
+          "steps": [
+            "先承认障碍：不会操作，练习机会少（承接上一段没收的缺点）",
+            "措施一：适老设计，大字体、步骤少、提示清楚",
+            "措施二：家人一对一教，社区课程提供练习和求助的地方",
+            "落点：培训加简化设计一起，才把可能的好处变成用得上的好处"
+          ],
+          "frame": "((Yet convenience brings problems of its own.)) ((The main barrier for them is)) operating these devices, ((because)) they often have fewer opportunities to {{master complex skills}}. ((Therefore,)) patient instruction works best when it is {{paired with age-friendly design}}. Software designers should provide larger text, fewer steps and clear prompts, ((which)) reduces the chance of error, ((while)) family members and community classes can {{offer one-to-one guidance and regular practice}}."
+        },
+        {
+          "n": 4,
+          "label": "结论 · 两问各收一句，短句落点",
+          "steps": [
+            "前提：享受便利时别忽视老人的需求",
+            "好处：定期联系 + 更方便的服务",
+            "条件：两者都取决于能不能扫除实际障碍",
+            "落点：培训加简化设计，只有技术可用不够"
+          ],
+          "frame": "((To sum up,)) while we enjoy the convenience the internet has brought us, we should not {{overlook the needs of older people}}. The main benefits depend on {{removing practical barriers}}, and training and simpler design are ((therefore)) the key to wider use, ((since)) they turn a possible benefit into one that older people can {{actually use}}. ((Without them,)) availability alone changes little."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 1,
+          "tag": "基础硬伤",
+          "old": "In contemporary world",
+          "new": "In the contemporary world",
+          "note": "world 是可数单数，前面要加 the；也可写 In today's world。"
+        },
+        {
+          "p": 1,
+          "tag": "中式",
+          "old": "generated a large number of using problems for old generation",
+          "new": "created a range of difficulties for the older generation",
+          "note": "using problems 是「使用问题」的直译，英语里没有这个搭配；说困难用 difficulties 或 challenges；the older generation 要加 the，称呼人也可用 older people。"
+        },
+        {
+          "p": 1,
+          "tag": "中式",
+          "old": "leaving them behind the tide of times",
+          "new": "leaving many of them behind as services move online",
+          "note": "behind the tide of times 是「落在时代潮流后面」的直译，母语者不用 tide of times；把抽象说法换成具体画面 as services move online，分数更高。"
+        },
+        {
+          "p": 1,
+          "tag": "基础硬伤",
+          "old": "Even though the internet brought benefits from the remote contact and online survice.However,the benefits",
+          "new": "Although the internet has brought real benefits, from remote contact to online services, these benefits",
+          "note": "Even though 引导的是从句，后面必须有主句，原句只有从句就断了；下一句再用 However 又转了一次，逻辑打结。把两句并成一句 Although…, these benefits…；survice 拼写是 services；benefits 后面的 from 去掉。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "However,the benefits need to be more available for old people",
+          "new": "these benefits need to be more accessible to older people",
+          "note": "前面已经用过 Even though，不能再 However 转第二次，这里直接接主句；available for sb 不地道，「对某人可用、可及」用 accessible to sb；正式写作里 old people 写 older people。"
+        },
+        {
+          "p": 1,
+          "tag": "搭配",
+          "old": "which should lower the barrier to the adoption for elderly users",
+          "new": "which means lowering the barriers to adoption for older users",
+          "note": "which 指前面整件事，后面用 means lowering 更顺；barrier to sth 是固定搭配，不用 to the adoption for；泛指障碍用复数 barriers；称呼和前面统一成 older users。"
+        },
+        {
+          "p": 2,
+          "tag": "基础硬伤",
+          "old": "When it comes to the benefits,it definetely help old people to easily connect with their familiy members",
+          "new": "When it comes to the benefits, digital tools definitely help older people connect easily with their family members",
+          "note": "definetely 拼写是 definitely；主语 it 是第三人称单数，help 要加 s；familiy 拼写是 family；it 指代不清，直接说 digital tools；older people 更得体。"
+        },
+        {
+          "p": 2,
+          "tag": "逻辑",
+          "old": "Many live apart from their children,and reduce the everyday contact with their family members,while video calls maintain regular contact with relatives with a mobile phone",
+          "new": "Many older people live apart from their children, which reduces everyday face-to-face contact, while video calls keep them in regular touch with relatives",
+          "note": "原句主语是 Many，也就是老人，读起来变成「老人减少了联系」，逻辑反了；减少见面的是分居这件事，用 which 指前面整件事；regular contact 和 with relatives with a mobile phone 两个 with 缠在一起，去掉后一个；日常见面说 face-to-face contact 更准。"
+        },
+        {
+          "p": 2,
+          "tag": "任务",
+          "old": "However,issues happend as much as convenience.For instance,",
+          "new": "Yet convenience brings problems of its own. For instance,",
+          "note": "happend 拼写是 happens；「便利有多少，问题就有多少」英语说 convenience brings problems of its own。更关键的是这句把缺点写进了好处段，应该整句挪到措施段开头当理由，好处段只留好处。"
+        },
+        {
+          "p": 2,
+          "tag": "基础硬伤",
+          "old": "but it results in relying too much online",
+          "new": "but they also make older users rely too heavily on the internet",
+          "note": "it 指代不明，前面主语是 online banking and public services，复数用 they；results in 后面要接名词或动名词，relying too much online 缺主语也缺宾语；「过度依赖网络」说 rely too heavily on the internet。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "while old people can't master the basic skill to operate their mobile phone and use so many softwares",
+          "new": "and many have not mastered the basic skills needed to use a smartphone or manage so many different apps",
+          "note": "can't 太口语，书面用 cannot 或 have not mastered；skill 表能力常用复数 basic skills；operate a phone 生硬，用 use a smartphone；software 不可数，不加 s，日常说 apps 更自然。"
+        },
+        {
+          "p": 3,
+          "tag": "基础硬伤",
+          "old": "The main problems for them is operation",
+          "new": "The main barrier for them is operating these devices",
+          "note": "主语 problems 是复数，谓语 is 是单数，主谓不一致；operation 是「手术、运转」，说不会用手机要用 operating these devices 或 digital skills；主语改成单数 barrier 更准。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "because older users then face fewer oppotunities to master complicated skills",
+          "new": "because they often have fewer opportunities to master complex skills",
+          "note": "then 在这里既不表时间也不表因果，改成 often；oppotunities 拼写是 opportunities；complicated 带「复杂到难懂」的贬义，说技能用 complex skills。"
+        },
+        {
+          "p": 3,
+          "tag": "基础硬伤",
+          "old": "For softerware designers, they should provide the settings of large text, fewer steps and clear prompts reduce the chance of error",
+          "new": "Software designers should provide larger text, fewer steps and clear prompts, which reduces the chance of error",
+          "note": "softerware 拼写是 software；For designers, they should 主语重复，直接 Software designers should；provide 和 reduce 两个动词连用，中间加 which 变成从句；the settings of large text 绕，直接 larger text。"
+        },
+        {
+          "p": 4,
+          "tag": "基础硬伤",
+          "old": "when we enjoy the conveience that internet brought to us",
+          "new": "while we enjoy the convenience that the internet has brought us",
+          "note": "conveience 拼写是 convenience；internet 前加 the；brought 改成 has brought，和 enjoy 的现在时对齐；To sum up 后面用 while 从句比 when 更顺，也避免和开头重复。"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "we shouldn't oversee the demands for old people",
+          "new": "we should not overlook the needs of older people",
+          "note": "oversee 是「监督、管理」，overlook 才是「忽视」，差一个字母意思全反；demands for 是「对……的要求」，老人的需求说 the needs of older people；书面语用 should not。"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "The main rewards are",
+          "new": "The main benefits are",
+          "note": "reward 是「回报、奖赏」，指做好事得到的东西；论述某事的益处用 benefits，和第一段呼应。"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "one that older people can actually reach",
+          "new": "one that older people can actually use",
+          "note": "reach 搭配的是目标或地点（reach a goal / reach a place），说好处「真正用得上」用 use 或 access。"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "老年人（称呼统一）",
+          "bad": "old people / old generation / elderly users 混着用",
+          "good": [
+            "older people",
+            "the older generation",
+            "older users"
+          ]
+        },
+        {
+          "cn": "困难、问题",
+          "bad": "using problems / issues",
+          "good": [
+            "difficulties",
+            "challenges",
+            "problems of its own",
+            "practical barriers"
+          ]
+        },
+        {
+          "cn": "好处",
+          "bad": "rewards",
+          "good": [
+            "benefits",
+            "advantages",
+            "the main benefit is that…"
+          ]
+        },
+        {
+          "cn": "不会用",
+          "bad": "can't master the basic skill",
+          "good": [
+            "have not mastered the basic skills",
+            "find the devices difficult to operate",
+            "lack the digital skills"
+          ]
+        },
+        {
+          "cn": "忽视",
+          "bad": "oversee",
+          "good": [
+            "overlook the needs of",
+            "leave behind",
+            "fail to take into account"
+          ]
+        },
+        {
+          "cn": "降低门槛",
+          "bad": "lower the barrier to the adoption for",
+          "good": [
+            "lower the barriers to adoption",
+            "make services easier to access",
+            "reduce the barrier to entry"
+          ]
+        },
+        {
+          "cn": "落到实际",
+          "bad": "be more available for",
+          "good": [
+            "be more accessible to",
+            "be within reach of",
+            "be easy to use for"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "Although the internet has brought real benefits, from remote contact to online services, these benefits need to be more accessible to older people.",
+          "zh": "让步加转折合在一句，开头最稳，两问式都适用。"
+        },
+        {
+          "en": "Many older people live apart from their children, which reduces everyday face-to-face contact, while video calls keep them in regular touch with relatives.",
+          "zh": "分居→少见面→视频补上，一条因果链，which 指前面整件事。"
+        },
+        {
+          "en": "Patient instruction works best when it is paired with age-friendly design.",
+          "zh": "措施段主题句，培训加设计两条腿，换个话题也能套：X works best when it is paired with Y。"
+        },
+        {
+          "en": "Software designers should provide larger text, fewer steps and clear prompts, which reduces the chance of error.",
+          "zh": "适老设计三个具体做法加 which 从句收结果，措施段最好用的一句。"
+        },
+        {
+          "en": "Training and simpler design are therefore the key to wider use, since they turn a possible benefit into one that older people can actually use.",
+          "zh": "结论收束句，therefore 回扣，since 给理由。"
+        },
+        {
+          "en": "Without them, availability alone changes little.",
+          "zh": "短句收尾，一句顶一段，写完停在这里最有力。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "((In the contemporary world,)) there is growing concern that the rapid development of the internet has {{created a range of difficulties for the older generation}}, leaving many of them behind as services move online. ((Although)) the internet has brought real benefits, from remote contact to online services, these benefits {{need to be more accessible to older people}}, which means {{lowering the barriers to adoption for older users}}.\n\n((When it comes to the benefits,)) digital tools definitely help older people {{connect easily with their family members}}. Many older people live apart from their children, ((which)) reduces everyday face-to-face contact, ((while)) video calls {{keep them in regular touch with relatives}}. ((For those with limited mobility,)) tasks that once required a journey can now {{be completed safely at home}}, from paying bills to seeing a doctor.\n\n((Yet convenience brings problems of its own. For instance,)) online banking and public services remove the need to go out, ((but)) they also make older users {{rely too heavily on the internet}}, and many have not mastered the basic skills needed to {{use a smartphone or manage so many different apps}}. ((The main barrier for them is)) operating these devices, ((because)) they often have fewer opportunities to {{master complex skills}}. ((Therefore,)) patient instruction works best when it is {{paired with age-friendly design}}. Software designers should provide larger text, fewer steps and clear prompts, ((which)) reduces the chance of error, ((while)) family members can {{offer one-to-one guidance}} and community classes can provide practice and {{somewhere to ask for help}}.\n\n((To sum up,)) while we enjoy the convenience that the internet has brought us, we should not {{overlook the needs of older people}}. The main benefits are regular contact with relatives and easier access to services, and both depend on {{removing practical barriers}}. Training and simpler design are ((therefore)) the key to wider use, ((since)) they turn a possible benefit into one that older people can {{actually use}}. ((Without them,)) availability alone changes little.",
+      "origin": "In contemporary world, there is growing concern that the fast-paced development of the internet has generated a large number of using problems for old generation, leaving them behind the tide of times.Even though the internet brought benefits from the remote contact and online survice.However,the benefits need to be more available for old people, which should lower the barrier to the adoption for elderly users.\n\nWhen it comes to the benefits,it definetely help old people to easily connect with their familiy members.For old people with limited mobility, digital tools can turn tasks that once required a journey into activities that can be completed safely at home.Many live apart from their children,and reduce the everyday contact with their family members,while video calls maintain regular contact with relatives with a mobile phone.However,issues happend as much as convenience.For instance, online banking and public services remove the need to go out,but it results in relying too much online,while old people can't master the basic skill to operate their mobile phone and use so many softwares.\n\nThe main problems for them is operation, because older users then face fewer oppotunities to master complicated skills.Therefore, patient instruction is most effective when it is paired with age-friendly design.For softerware designers, they should provide the settings of large text, fewer steps and clear prompts reduce the chance of error.Family members can offer patient one-to-one guidance,while community classes provide practice and somewhere to ask for help.\n\nTo sum up, when we enjoy the conveience that internet brought to us, we shouldn't oversee the demands for old people.The main rewards are regular contact with relatives and easier access to services,and both depend on removing the practical barriers.Training and simpler design are therefore the key to wider use, since they turn a possible benefit into one that older people can actually reach.Without them, availability alone changes little."
+    },
+    {
       "id": "sydney-trains",
       "date": "2026-12-17",
       "no": "T1 · 双线图",
