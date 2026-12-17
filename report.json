@@ -2,6 +2,347 @@
   "note": "批改报告集中存放处。每篇按「结论 → 评分视角 → 逻辑链 → 修改表达 → 重复词替换 → 可背句 → 范文（下划线=过渡词，绿色=可学表达）」排列。护眼色：[[旧]] 红色删除线，{{新}} 绿色加粗，((词)) 下划线。",
   "reports": [
     {
+      "id": "sydney-trains",
+      "date": "2026-12-17",
+      "no": "T1 · 双线图",
+      "title": "悉尼火车乘客数与准点率",
+      "topic": "小作文 · 折线图 · 交通",
+      "prompt": "The line graphs below show the number of train passengers in Sydney and the percentage of trains running on time compared with a 95% target between 2000 and 2009.",
+      "wordcnt": "原文四段 · 193 词（开头 28 / 总述 50 / 主体 54·61）",
+      "verdict": [
+        "四段分工和两条主线的写法是对的，这篇丢分不在结构，在[[读图取数]]和[[语法硬伤]]。乘客数峰值写成了 50（图上约 48）、起点写成 35（约 37），末段说 falling continuously 但 2009 年正好回升到 43；加上 [[was fluctuated]]、[[While … , but]] 整句没主句、[[between 2000 to 2009]]，TA 和 GRA 一起被拖住。",
+        "最短提分路径：先把三个数看准（起点 37、峰值 48、2009 回升 43），再修三处硬伤（[[was fluctuated]]→{{fluctuated}}，删 While 让 It 当主语，between 2000 to 2009→{{between 2000 and 2009}}），最后把 [[volume]]、[[overtook the target]]、[[maintained the best level]] 换成图表题的说法。总述写两句、乘客数写峰谷、准点率以 95% 目标线分界，TA 就能从 6 回到 7。"
+      ],
+      "score": {
+        "note": "评分视角 · 每处修改挂回小作文标准，先看哪一档卡住，再按性价比动手。分数只作诊断，别纠结零点几分。",
+        "dims": [
+          {
+            "k": "TA",
+            "n": "任务完成",
+            "band": "约 6 档",
+            "why": "读图取数错了几处：峰值写成 50、起点写成 35；写 falling continuously 却漏了 2009 年回升到 43；总述只给范围，没点出两条线的首尾变化",
+            "up": "落笔前先核对圆点位置，拿不准就用 about / around；总述写两句各给一个关键点；乘客数只写峰谷，准点率以 95% 目标线分段"
+          },
+          {
+            "k": "CC",
+            "n": "连贯与衔接",
+            "band": "约 6.5 档",
+            "why": "四段分工清楚，但第二段 While…but 没主句、第三段 It 大写加逗号拼句，衔接主要靠 Noticebly / In stark constract 这类词撑",
+            "up": "衔接交给结构：Overall 总述、After that / In contrast 转段、before + -ing 收末句；一个逗号不能连两个完整句"
+          },
+          {
+            "k": "LR",
+            "n": "词汇资源",
+            "band": "约 6 档",
+            "why": "volume 修饰乘客数不成立，overtake 用于人或公司，fluctuated from…to… 搭配错，拼写错得密（Noticebly / continously / Trunnning / tarins / constract）",
+            "up": "the number of passengers；fluctuate between A and B；exceed / be above the target；meet the target；a high of 48 million / a low of 92%；留两分钟专查拼写"
+          },
+          {
+            "k": "GRA",
+            "n": "语法多样与准确",
+            "band": "约 5.5–6 档",
+            "why": "was fluctuated 被动误用；While 从句后只接 but，全句无主句；between 2000 to 2009；compared the target 缺 with；逗号连接两个独立句",
+            "up": "波动用主动 fluctuated；删 While 让 It 当主语；between A and B；compared with；逗号不能连两个完整句"
+          }
+        ],
+        "jump": [
+          {
+            "n": 1,
+            "t": "先对图上圆点",
+            "d": "起点约 37、2005 峰值约 48、2009 回升到 43；纵轴端点不是数据，写 continuous decline 前先看最后一个点"
+          },
+          {
+            "n": 2,
+            "t": "修三处硬伤",
+            "d": "was fluctuated→fluctuated；删 While 让 It 当主语；between 2000 to 2009→between 2000 and 2009"
+          },
+          {
+            "n": 3,
+            "t": "总述写两句",
+            "d": "both measures fluctuated over the decade, but both ended higher than they began + 各给一个峰或谷"
+          },
+          {
+            "n": 4,
+            "t": "主体按线写",
+            "d": "乘客数写峰谷五个点，准点率以 95% 目标线分低于、达到、高于三段，不逐年报数"
+          }
+        ]
+      },
+      "chain": [
+        {
+          "n": 1,
+          "label": "开头 · 改写题目，不下结论",
+          "steps": [
+            "两张图各写什么指标：乘客人数、准点率",
+            "准点率对照 95% 目标",
+            "时间范围 2000–2009",
+            "只换词改写，不加观点"
+          ],
+          "frame": "((The line graphs show)) the {{number of train passengers}} in Sydney and the {{percentage of trains running on time}} ((against a 95% target)) between 2000 and 2009."
+        },
+        {
+          "n": 2,
+          "label": "总述 · 两句话把两条线都交代",
+          "steps": [
+            "两项指标十年间都在波动",
+            "但首尾相比都更高",
+            "乘客数 2005 年见顶，之后回落",
+            "准点率 2006 年最低，2008–2009 回到 97%"
+          ],
+          "frame": "((Overall,)) both measures {{fluctuated over the decade}}, ((but)) both {{ended higher than they began}}. Passenger numbers {{peaked in 2005}} before falling back, ((while)) punctuality {{fell to its lowest point in 2006}} and then rose to 97% in 2008 and 2009."
+        },
+        {
+          "n": 3,
+          "label": "主体一 · 乘客数只写峰谷",
+          "steps": [
+            "2000 年 37 million 起步",
+            "2002 年升到 43 million",
+            "2003 年回落到 38 million，接近起点",
+            "2005 年冲到峰值 48 million",
+            "之后逐年降，2008 年到 40 million",
+            "2009 年回升到 43 million"
+          ],
+          "frame": "Passenger numbers {{rose from 37 million in 2000 to 43 million in 2002}}, {{dipped to 38 million in 2003}} and then {{climbed to a high of 48 million in 2005}}. ((After that,)) the figure {{declined each year to 40 million in 2008 before recovering to 43 million in 2009}}."
+        },
+        {
+          "n": 4,
+          "label": "主体二 · 准点率以目标线分界",
+          "steps": [
+            "2000–2001 低于目标，起点 92%",
+            "2002–2003 达到 95% 目标",
+            "2004 超过目标，96%",
+            "2005–2006 回落，2006 年低谷 92%",
+            "2007 回到 95%，2008–2009 停在 97%",
+            "最后三年都在目标之上"
+          ],
+          "frame": "Punctuality {{started below the target at 92%}} in 2000 ((but)) {{met the 95% target in 2002 and 2003}}. It {{exceeded the target at 96% in 2004}}, then {{dropped to 94% in 2005 and a low of 92% in 2006}}."
+        }
+      ],
+      "fixes": [
+        {
+          "p": 2,
+          "tag": "任务",
+          "old": "from 35 million to 50 million",
+          "new": "between 37 million and 48 million",
+          "note": "35 和 50 是纵轴端点，不是数据。读图先确认圆点位置，起点约 37、峰值约 48；拿不准就写 about 37 million。"
+        },
+        {
+          "p": 3,
+          "tag": "任务",
+          "old": "dropped back to the initial low",
+          "new": "fell back to 38 million, close to its starting level",
+          "note": "initial low 没有数值，也没说哪一年，读者不知道回落了多少。补上 38 million 和 close to its starting level，幅度才看得出来。"
+        },
+        {
+          "p": 3,
+          "tag": "任务",
+          "old": "falling continuously to about 40 million at last",
+          "new": "falling steadily to 40 million in 2008 before recovering to 43 million in 2009",
+          "note": "写「连续下降」前先看最后一个点：2009 年正好反弹到 43，所以只能说 2004–2008 逐年下降，再补 before recovering。"
+        },
+        {
+          "p": 2,
+          "tag": "基础硬伤",
+          "old": "was fluctuated",
+          "new": "fluctuated",
+          "note": "fluctuate 是不及物动词，没有被动语态。was fluctuated 是「被波动」的直译。"
+        },
+        {
+          "p": 2,
+          "tag": "基础硬伤",
+          "old": "While percentage of trains running on time fluctuated considerably compared the target over the period, but ended the period higher than it began",
+          "new": "It fluctuated considerably, but ended the period higher than it began",
+          "note": "While 引导的从句后面必须有主句。这句只接了一个 but，整个句子仍没有主句；最省事的改法是删掉 While，让 It 当主语。"
+        },
+        {
+          "p": 1,
+          "tag": "基础硬伤",
+          "old": "between 2000 to 2009",
+          "new": "between 2000 and 2009",
+          "note": "between 后面配 and，from 后面才配 to。between 2000 and 2009 或 from 2000 to 2009，两套不能混用。"
+        },
+        {
+          "p": 2,
+          "tag": "基础硬伤",
+          "old": "compared the target",
+          "new": "compared with the target",
+          "note": "compare 表「与……相比」要带 with；漏掉 with，target 就成了宾语，意思变成「比较了目标」。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "the volume of train passengers",
+          "new": "the number of train passengers",
+          "note": "volume 指体积或总量，修饰可数的人要用 the number of passengers；图表题里人数就是 number。"
+        },
+        {
+          "p": 3,
+          "tag": "中式",
+          "old": "went through increasing time before 2002",
+          "new": "rose steadily until 2002",
+          "note": "increasing time 是「越来越多的时间」，不是「人数上升」；时间点用 until 2002 比 before 2002 更贴合图上走进 2002 年峰值的写法。"
+        },
+        {
+          "p": 2,
+          "tag": "搭配",
+          "old": "fluctuated from 37 million to 48 million",
+          "new": "fluctuated between 37 million and 48 million",
+          "note": "fluctuate 表「在区间内上下波动」只接 between A and B；from…to… 是单向变化，和 fluctuate 的来回摆动冲突。"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "overtook the target to 96%",
+          "new": "exceeded the target, reaching 96%",
+          "note": "overtake 用于超过人、车辆或公司；数值超过目标用 exceed / surpass / be above the target。"
+        },
+        {
+          "p": 4,
+          "tag": "中式",
+          "old": "climbed up to its target from 92% to targeted rate at 95%",
+          "new": "rose from 92% in 2000 to meet the 95% target in 2002",
+          "note": "climb up to its target 把「达到目标」写成了「爬上去」，targeted rate 也不是现成说法。直接写 meet the 95% target，动词用 rose。"
+        },
+        {
+          "p": 4,
+          "tag": "搭配",
+          "old": "maintained the best level at 97% after 2008",
+          "new": "remained at its highest level of 97% in 2008 and 2009",
+          "note": "best level 是「最好水平」，图里说的是「最高水平」highest；after 2008 也和图表只画到 2009 不符，直接写 in 2008 and 2009。"
+        },
+        {
+          "p": 3,
+          "tag": "拼写",
+          "old": "Noticebly",
+          "new": "Noticeably",
+          "note": "notice + ably，中间保留 a：Noticeably。"
+        },
+        {
+          "p": 3,
+          "tag": "拼写",
+          "old": "continously",
+          "new": "continuously",
+          "note": "continuous 的 u 不能丢，漏了 u 就不成词。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "Trunnning",
+          "new": "Turning",
+          "note": "Turning to 是「接下来看」，拼成 Trunnning 多了一个 n 还错了一个元音。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "tarins",
+          "new": "trains",
+          "note": "字母顺序颠倒，trains。"
+        },
+        {
+          "p": 4,
+          "tag": "拼写",
+          "old": "constract",
+          "new": "contrast",
+          "note": "in stark contrast 是固定搭配，英语里没有 constract 这个词。"
+        },
+        {
+          "p": 3,
+          "tag": "基础硬伤",
+          "old": "regarding the number of train passengers from 2000 to 2009, It",
+          "new": "regarding the number of train passengers from 2000 to 2009, it",
+          "note": "逗号后的 It 不是句首，要小写；前面 To begin with 不是完整句，逗号后和前面仍属同一句。"
+        },
+        {
+          "p": 3,
+          "tag": "搭配",
+          "old": "at last",
+          "new": "eventually",
+          "note": "at last 带「终于」的语气，多用于讲人的经历；描述数据用 eventually 或 finally。"
+        }
+      ],
+      "replace": [
+        {
+          "cn": "波动",
+          "bad": "was fluctuated / fluctuated from…to…",
+          "good": [
+            "fluctuated between A and B",
+            "experienced ups and downs",
+            "rose and fell over the period"
+          ]
+        },
+        {
+          "cn": "下降",
+          "bad": "dropped back / falling continuously to",
+          "good": [
+            "dipped to 38 million in 2003",
+            "fell steadily to 40 million in 2008",
+            "declined each year to 40 million"
+          ]
+        },
+        {
+          "cn": "上升",
+          "bad": "went through increasing / climbed up to its target",
+          "good": [
+            "rose steadily from 37 million to 43 million",
+            "climbed to a high of 48 million",
+            "recovered to 43 million in 2009"
+          ]
+        },
+        {
+          "cn": "超过目标",
+          "bad": "overtook the target to 96%",
+          "good": [
+            "exceeded the target at 96%",
+            "rose above the 95% target",
+            "met the 95% target in 2002 and 2003"
+          ]
+        },
+        {
+          "cn": "保持高位",
+          "bad": "maintained the best level at 97%",
+          "good": [
+            "remained at its highest level of 97%",
+            "stood at 97% in both 2008 and 2009",
+            "remained above the target for the final three years"
+          ]
+        },
+        {
+          "cn": "低谷",
+          "bad": "to about 40 million at last",
+          "good": [
+            "a low of 92% in 2006",
+            "fell to its lowest point in 2006",
+            "a peak of 48 million in 2005 / a low of 92% in 2006"
+          ]
+        }
+      ],
+      "backup": [
+        {
+          "en": "Overall, both measures fluctuated over the decade, but both ended higher than they began.",
+          "zh": "总述直接套这句，多指标图都适用。"
+        },
+        {
+          "en": "Passenger numbers rose from A to B in [year], dipped to C in [year] and then climbed to a high of D in [year].",
+          "zh": "把「上升—回落—再上升」串成一句，避免写成流水账。"
+        },
+        {
+          "en": "After that, the figure declined each year to E, before recovering to F in [year].",
+          "zh": "before + -ing 收束末段转折，不用另起一句。"
+        },
+        {
+          "en": "Punctuality started below the target at 92% in 2000 but met the 95% target in 2002 and 2003.",
+          "zh": "start below / meet / exceed / remain above the target，四个动词配 target 就够了。"
+        },
+        {
+          "en": "It recovered to 95% in 2007 and remained at 97% in both 2008 and 2009, above the target for the final three years.",
+          "zh": "有 a high of 就一定有 a low of；收尾再点一次和目标线的位置关系。"
+        }
+      ],
+      "rewriteLegend": "下划线 = 过渡衔接词（句子怎么接）　·　绿色 = 你原文没做到、可以学过来的表达",
+      "rewrite": "((The line graphs show)) the {{number of train passengers}} in Sydney and the {{percentage of trains running on time}} ((against a 95% target)) between 2000 and 2009.\n\n((Overall,)) both measures {{fluctuated over the decade}}, ((but)) both {{ended higher than they began}}. Passenger numbers {{peaked in 2005}} before falling back, ((while)) punctuality {{fell to its lowest point in 2006}} and then {{rose to 97% in 2008 and 2009}}.\n\nPassenger numbers {{rose from 37 million in 2000 to 43 million in 2002}}, {{dipped to 38 million in 2003}} and then {{climbed to a high of 48 million in 2005}}. ((After that,)) the figure {{declined each year to 40 million in 2008 before recovering to 43 million in 2009}}.\n\nPunctuality {{started below the target at 92%}} in 2000 ((but)) {{met the 95% target in 2002 and 2003}}. It {{exceeded the target at 96% in 2004}}, then {{dropped to 94% in 2005 and a low of 92% in 2006}}. It {{recovered to 95% in 2007}} and {{remained at 97% in both 2008 and 2009}}, {{above the target for the final three years}}.",
+      "origin": "The line graphs below show the figures for train passengers in Sydney and the proportion of trains running on time compared with the target between 2000 to 2009.\n\nOverall, the volume of train passengers was fluctuated from 35 million to 50 million, experiencing ups and downs from 2000 to 2009. While percentage of trains running on time fluctuated considerably compared the target over the period, but ended the period higher than it began, which was stable after 2008.\n\nTo begin with, regarding the number of train passengers from 2000 to 2009, It went through increasing time before 2002, and dropped back to the initial low. Noticebly, the number then rose from near 40 million to a peak of near 50 million in 2005 before falling continously to about 40 million at last.\n\nTrunnning to the rate of tarins running on time, it climbed up to its target from 92% in 2000 to targeted rate at 95% in 2002, and overtook the target to 96% in 2004 before it declined sharply to 92% in 2006. In stark constract, it recovered quickly in the next year, and maintained the best level at 97% after 2008."
+    },
+    {
       "id": "child-obesity",
       "date": "2026-12-16",
       "no": "T02 · 儿童肥胖",
