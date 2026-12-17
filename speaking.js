@@ -9,6 +9,7 @@
   var TOTAL = 189;
   var DATA = null, ST = null;
   var UNIV = null, UM_FILTER = ''; // P3 万能思路（universal.json）
+  var MOTIF = null; // P3 母题串题（motifs.json）
   var CUR = null; // { part, group, k, card, backFn }
   var EDIT = null; // 正在编辑的示范草稿 [{ r, t }]
   var PLAYING = false; // ▶听 是否播放中
@@ -383,6 +384,81 @@
     wireQids(renderMap);
   }
 
+  /* ---------------- P3 母题串题（五条串题线） ---------------- */
+  async function ensureMotif() {
+    if (MOTIF) return true;
+    try {
+      var r = await fetch('motifs.json?t=' + Date.now());
+      if (!r.ok) throw new Error(r.status);
+      MOTIF = await r.json();
+      return true;
+    } catch (e) {
+      toast('母题串题没加载上，检查网络再试');
+      return false;
+    }
+  }
+  function accNames(codes) {
+    return (codes || []).map(function (c) { return SHORT[c] || c; }).join('、');
+  }
+  function renderMotifs() {
+    stopSpeak();
+    var ms = MOTIF.motifs;
+    var how = MOTIF.how.map(function (x, i) {
+      return '<div class="spu-grow"><span class="spu-gn">' + (i + 1) + '</span><div><b>' + esc(x.k) + '</b>：' + esc(x.v) + '</div></div>';
+    }).join('');
+    var rows = ms.map(function (m, i) {
+      return '<button class="sp-blk spu-tb" data-motif="' + i + '">' +
+        '<div class="spu-no">' + esc(m.no.replace('母题', '')) + '</div>' +
+        '<div class="sp-blk-main"><div class="sp-blk-t">' + esc(m.name) + '</div>' +
+        '<div class="sp-blk-s">串：' + esc(m.sub) + '</div></div>' +
+        '<div class="spu-side"><b>' + m.n + '</b> 题<br><span>' + m.groups.length + ' 组</span></div></button>';
+    }).join('');
+    appEl().innerHTML = top('P3 母题串题', ms.length + ' 条') +
+      '<div class="spu-lead">' + esc(MOTIF.lead) + '</div>' +
+      '<div class="spu-box" style="margin-bottom:12px">' + how + '</div>' +
+      rows +
+      '<div class="sp-tip">' + esc(MOTIF.source) + '</div>';
+    bindBack(renderHub);
+    $$('[data-motif]').forEach(function (b) {
+      b.onclick = function () { renderMotif(+b.getAttribute('data-motif')); };
+    });
+  }
+  function renderMotif(i) {
+    stopSpeak();
+    var m = MOTIF.motifs[i];
+    if (!m) return renderMotifs();
+    var back = function () { renderMotif(i); };
+    var logic = m.logic.map(function (x) {
+      return '<div class="spu-k"><span class="spu-kl">' + esc(x.k) + '</span><span class="spu-kv">' + esc(x.v) + '</span></div>';
+    }).join('');
+    var groups = m.groups.map(function (g) {
+      var items = g.items.map(function (it) {
+        return '<div class="sp-mot-q"><span class="spu-mid">' + esc(it.no) + '</span><span class="sp-mot-cn">' + esc(it.cn) + '</span>' +
+          (it.card ? '<button class="spu-qid" data-card="' + esc(it.card) + '">' + esc(it.card) + '</button>' : '') + '</div>';
+      }).join('');
+      return '<div class="spu-expr"><div class="spu-elbl">' + esc(g.topic) + '<span class="spu-tag">' + esc(g.qs) + '</span></div>' +
+        '<div class="sp-mot-its">' + items + '</div></div>';
+    }).join('');
+    var sents = m.sentences.map(function (s) {
+      return '<div class="spu-expr"><div class="spu-main">' + fmt(s.en) + '</div>' +
+        '<div class="spu-ecn sp-mot-scn">' + esc(s.cn) + '</div></div>';
+    }).join('');
+    appEl().innerHTML = top(m.no + ' · ' + m.name, '串 ' + m.n + ' 题') +
+      '<div class="sp-meta"><span class="sp-chip">' + esc(m.sub) + '</span>' +
+      (m.acc && m.acc.length ? '<span class="sp-chip">对应万能思路：' + esc(accNames(m.acc)) + '</span>' : '') + '</div>' +
+      '<div class="spu-when"><b>核心一句</b>' + esc(m.core) + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">共用逻辑 · 整组题都能用</div><div class="spu-box">' + logic + '</div></div>' +
+      '<div class="sp-sec"><div class="spu-h">对应题目（' + m.groups.length + ' 组 · ' + m.n + ' 题）· 带 P3 号的可点回原卡</div>' + groups + '</div>' +
+      '<div class="sp-sec"><div class="spu-h">万能短句（' + m.sentences.length + ' 句）· 换关键词就能用</div>' + sents + '</div>' +
+      '<div class="sp-nav spu-nav2">' +
+      '<button class="sp-navbtn" id="motPrev"' + (i <= 0 ? ' disabled' : '') + '>‹ 上一条母题</button>' +
+      '<button class="sp-navbtn" id="motNext"' + (i >= MOTIF.motifs.length - 1 ? ' disabled' : '') + '>下一条母题 ›</button></div>';
+    bindBack(renderMotifs);
+    wireQids(back);
+    document.getElementById('motPrev').onclick = function () { if (i > 0) renderMotif(i - 1); };
+    document.getElementById('motNext').onclick = function () { if (i < MOTIF.motifs.length - 1) renderMotif(i + 1); };
+  }
+
   /* ---------------- chrome ---------------- */
   function top(title, right) {
     return '<div class="sp-top">' +
@@ -399,6 +475,12 @@
     var ok = await ensureData();
     if (!ok) return;
     var hs = String(hash || '');
+    if (hs.indexOf('motif') >= 0) {
+      if (!(await ensureMotif())) return;
+      var mm = hs.match(/motif\/(\d+)/);
+      if (mm && MOTIF.motifs[+mm[1]]) { renderMotif(+mm[1]); return; }
+      renderMotifs(); return;
+    }
     if (hs.indexOf('universal') >= 0) {
       if (!(await ensureUniv())) return;
       var um = hs.match(/universal\/(\d+)/);
@@ -444,6 +526,8 @@
       '<div class="spu-sec-t">P3 工具</div>' +
       '<button class="sp-blk" id="spUniv"><div class="sp-blk-main"><div class="sp-blk-t">万能思路 · 八本账</div>' +
       '<div class="sp-blk-s">100 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
+      '<button class="sp-blk" id="spMotif"><div class="sp-blk-main"><div class="sp-blk-t">母题串题 · 五条串题线</div>' +
+      '<div class="sp-blk-s">礼物 / 家庭朋友 / 聚会 / 技能 / 决定 / 嘈杂地 · 共用逻辑 + 万能短句</div></div><div class="sp-blk-r">›</div></button>' +
       '<div class="sp-tip">已背 ' + markedCount() + ' / ' + TOTAL + '。进度只存在这台设备，不占背单词配额。</div>';
 
     bindBack(function () { if (window.__ieltsHome) window.__ieltsHome(); });
@@ -453,6 +537,9 @@
     document.getElementById('spAll').onclick = function () { openLinear(DATA.cards[0].id); };
     document.getElementById('spUniv').onclick = async function () {
       if (await ensureUniv()) renderUniversal();
+    };
+    document.getElementById('spMotif').onclick = async function () {
+      if (await ensureMotif()) renderMotifs();
     };
   }
 
@@ -835,7 +922,13 @@
       '.spu-mid{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.03em}',
       '.spu-mtag{font-size:10.5px;color:var(--dim)}',
       '.spu-mq{font-size:13.5px;line-height:1.55;font-weight:600;margin-top:2px}',
-      '.spu-nav2{grid-template-columns:1fr 1fr}'
+      '.spu-nav2{grid-template-columns:1fr 1fr}',
+      '.sp-mot-its{margin-top:7px}',
+      '.sp-mot-q{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;font-size:13px;line-height:1.65;padding:4px 0;border-bottom:1px dashed var(--line)}',
+      '.sp-mot-q:last-child{border-bottom:0}',
+      '.sp-mot-q .spu-mid{flex:0 0 auto;min-width:34px}',
+      '.sp-mot-cn{flex:1;min-width:0;color:var(--fg)}',
+      '.sp-mot-scn{margin-top:6px;font-size:12.5px;color:var(--dim)}'
     ].join('\n');
     var st = document.createElement('style');
     st.id = 'sp-style';
