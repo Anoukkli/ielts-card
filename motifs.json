@@ -1,0 +1,465 @@
+{
+ "updated": "2026-12-17",
+ "title": "P3 母题串题",
+ "lead": "新题看着散，其实是五条线：人际关系、传统文化、教育技能、个人决定、公共秩序。同一组题共用一个理由和几句话——先把母题认出来，再换题里的关键词。",
+ "source": "按新题题组整理：礼物 / 家庭朋友 / 聚会 / 技能 / 决定 / 嘈杂地。题号是题组内的序号（Q1、Q2…），不是 App 里的 P3 编号；对得上现有卡的标了 P3 号，可点回原卡看示范。",
+ "how": [
+  {
+   "k": "认母题",
+   "v": "先看这道题在问哪条线：关系 / 文化 / 学习 / 选择 / 秩序。"
+  },
+  {
+   "k": "说共用逻辑",
+   "v": "一组题共用 3–4 条理由，中文记主线，英文只记关键词。"
+  },
+  {
+   "k": "换短句里的词",
+   "v": "万能短句只换主语和名词（礼物、聚会、技能、决定、噪音），其余照搬。"
+  }
+ ],
+ "motifs": [
+  {
+   "no": "母题一",
+   "name": "人际关系与情感需求",
+   "sub": "礼物 + 家庭朋友 + 聚会偏好",
+   "acc": [
+    "社"
+   ],
+   "core": "人需要 social connection / sense of belonging（社交连接、归属感）。",
+   "n": 10,
+   "logic": [
+    {
+     "k": "年轻人",
+     "v": "喜欢小聚：轻松、能聊共同兴趣。"
+    },
+    {
+     "k": "老年人",
+     "v": "重视大家庭、传统团圆。"
+    },
+    {
+     "k": "礼物",
+     "v": "贵不贵不重要：thoughtfulness / memory / usefulness 更重要。"
+    }
+   ],
+   "groups": [
+    {
+     "topic": "礼物",
+     "qs": "Q1 / Q2 / Q3 / Q5",
+     "items": [
+      {
+       "no": "Q1",
+       "cn": "什么时候送礼物",
+       "card": null
+      },
+      {
+       "no": "Q2",
+       "cn": "选礼物难不难",
+       "card": "P3-87"
+      },
+      {
+       "no": "Q3",
+       "cn": "收到贵礼物开不开心",
+       "card": "P3-84"
+      },
+      {
+       "no": "Q5",
+       "cn": "买礼物时会考虑什么",
+       "card": null
+      }
+     ]
+    },
+    {
+     "topic": "家庭朋友",
+     "qs": "Q1 / Q2 / Q4 / Q5 / Q6",
+     "items": [
+      {
+       "no": "Q1",
+       "cn": "大家庭里的人怎么相处",
+       "card": "P3-70"
+      },
+      {
+       "no": "Q2",
+       "cn": "怎么让家人关系更近",
+       "card": "P3-72"
+      },
+      {
+       "no": "Q4",
+       "cn": "老人更愿意陪家人还是朋友",
+       "card": "P3-73"
+      },
+      {
+       "no": "Q5 / Q6",
+       "cn": "为什么人们需要朋友",
+       "card": "P3-16"
+      }
+     ]
+    },
+    {
+     "topic": "聚会",
+     "qs": "Q2",
+     "items": [
+      {
+       "no": "Q2",
+       "cn": "大聚会还是小聚",
+       "card": null
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "People need friends and family for **emotional support**.",
+     "cn": "人们需要朋友和家人来获得情感支持。"
+    },
+    {
+     "en": "**Small gatherings** are more relaxing than **big parties**.",
+     "cn": "小聚比大派对更让人放松。"
+    },
+    {
+     "en": "A gift doesn’t need to be expensive; **thoughtfulness** matters more.",
+     "cn": "礼物不必贵，有心意更重要。"
+    },
+    {
+     "en": "**Sharing daily life** helps family members **stay close**.",
+     "cn": "分享日常能让家人保持亲密。"
+    }
+   ]
+  },
+  {
+   "no": "母题二",
+   "name": "传统文化与节庆",
+   "sub": "礼物 + 聚会（节日、庆祝）",
+   "acc": [
+    "文",
+    "社"
+   ],
+   "core": "传统节日讲究 good wishes / family reunion（美好祝愿、家庭团圆）。",
+   "n": 6,
+   "logic": [
+    {
+     "k": "红包 vs 礼物",
+     "v": "红包方便、实用；实物礼物更有心意。"
+    },
+    {
+     "k": "禁忌礼物",
+     "v": "clocks, umbrellas, sharp objects（钟、伞、刀剪，谐音不好）。"
+    },
+    {
+     "k": "政府庆祝",
+     "v": "不是浪费，因为能增强 cultural identity / national unity（文化认同、国家凝聚力）。"
+    }
+   ],
+   "groups": [
+    {
+     "topic": "礼物",
+     "qs": "Q4 / Q6",
+     "items": [
+      {
+       "no": "Q4",
+       "cn": "传统节日送红包还是别的礼物",
+       "card": "P3-86"
+      },
+      {
+       "no": "Q6",
+       "cn": "哪些东西不能当礼物",
+       "card": "P3-85"
+      }
+     ]
+    },
+    {
+     "topic": "聚会",
+     "qs": "Q3 / Q4 / Q5 / Q6",
+     "items": [
+      {
+       "no": "Q3",
+       "cn": "年轻人和老人怎么庆祝节日",
+       "card": null
+      },
+      {
+       "no": "Q4",
+       "cn": "国家有哪些节日或特殊活动",
+       "card": null
+      },
+      {
+       "no": "Q5 / Q6",
+       "cn": "政府花钱办国庆庆祝值不值",
+       "card": null
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "**Red envelopes** are practical and carry **good wishes**.",
+     "cn": "红包实用，还带着美好祝愿。"
+    },
+    {
+     "en": "**Clocks and umbrellas** are often avoided as gifts.",
+     "cn": "钟和伞常被避开，不当礼物送。"
+    },
+    {
+     "en": "National celebrations help build a **shared sense of identity**.",
+     "cn": "国家庆典有助于建立共同的认同感。"
+    },
+    {
+     "en": "Young people prefer **casual parties**; older people prefer **family dinners**.",
+     "cn": "年轻人喜欢随意的小聚，老年人更喜欢家庭聚餐。"
+    }
+   ]
+  },
+  {
+   "no": "母题三",
+   "name": "教育与技能学习",
+   "sub": "技能 Q1–Q6",
+   "acc": [
+    "成"
+   ],
+   "core": "孩子：精力多、模仿强，适合 learn through games / stories / imitation。",
+   "n": 6,
+   "logic": [
+    {
+     "k": "成人",
+     "v": "自律但时间少，更偏向 self-study / goal-driven。"
+    },
+    {
+     "k": "小组 vs 自学",
+     "v": "小组有互动和动力；自学安静、高效。"
+    },
+    {
+     "k": "专业技能",
+     "v": "重要，因为能提高 job competitiveness（求职竞争力）。"
+    }
+   ],
+   "groups": [
+    {
+     "topic": "技能",
+     "qs": "Q1–Q6",
+     "items": [
+      {
+       "no": "Q1",
+       "cn": "上学前该学什么技能",
+       "card": null
+      },
+      {
+       "no": "Q2",
+       "cn": "小组学还是自己学",
+       "card": null
+      },
+      {
+       "no": "Q3",
+       "cn": "成人和儿童的学习方式",
+       "card": null
+      },
+      {
+       "no": "Q4",
+       "cn": "儿童是不是更容易学新技能",
+       "card": null
+      },
+      {
+       "no": "Q5",
+       "cn": "孩子能不能向另一个孩子学",
+       "card": null
+      },
+      {
+       "no": "Q6",
+       "cn": "是不是每个人都需要专业技能",
+       "card": null
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Children learn best through **games and imitation**.",
+     "cn": "孩子通过游戏和模仿学得最好。"
+    },
+    {
+     "en": "Adults usually learn with a **clear goal**.",
+     "cn": "成人学习通常带着明确目标。"
+    },
+    {
+     "en": "Group learning builds **motivation**; **self-study** is more focused.",
+     "cn": "小组学习带来动力，自学更专注。"
+    },
+    {
+     "en": "A **specialized skill** makes people more competitive in the **job market**.",
+     "cn": "一门专业技能让人在就业市场更有竞争力。"
+    }
+   ]
+  },
+  {
+   "no": "母题四",
+   "name": "个人决定与选择",
+   "sub": "决定 Q1–Q6",
+   "acc": [
+    "成",
+    "社"
+   ],
+   "core": "重要决定：影响大、不可逆，要慢想；小决定：吃什么、穿什么，快决定即可。",
+   "n": 6,
+   "logic": [
+    {
+     "k": "20 多岁",
+     "v": "毕业、工作、独立，关键转折期，做的决定最多。"
+    },
+    {
+     "k": "团队分歧",
+     "v": "listen first, compromise, vote（先听、再妥协、必要时投票）。"
+    },
+    {
+     "k": "快慢原则",
+     "v": "small decisions quickly, big decisions slowly。"
+    }
+   ],
+   "groups": [
+    {
+     "topic": "决定",
+     "qs": "Q1–Q6",
+     "items": [
+      {
+       "no": "Q1",
+       "cn": "重要决定还是容易的决定",
+       "card": null
+      },
+      {
+       "no": "Q2",
+       "cn": "每天做很多小决定好不好",
+       "card": null
+      },
+      {
+       "no": "Q3",
+       "cn": "日常生活里有哪些小决定",
+       "card": null
+      },
+      {
+       "no": "Q4",
+       "cn": "团队意见不同怎么办",
+       "card": null
+      },
+      {
+       "no": "Q5",
+       "cn": "20 多岁是不是做最多决定的年纪",
+       "card": null
+      },
+      {
+       "no": "Q6",
+       "cn": "快决定还是慢决定",
+       "card": null
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "**Important decisions** have big **long-term effects**.",
+     "cn": "重要决定会影响长远。"
+    },
+    {
+     "en": "Small decisions include **what to eat or what to wear**.",
+     "cn": "小决定包括吃什么、穿什么。"
+    },
+    {
+     "en": "In a group, people should **listen first** and then **compromise**.",
+     "cn": "在团队里，先倾听，再妥协。"
+    },
+    {
+     "en": "Most big life changes happen in people’s **twenties**.",
+     "cn": "人生的大变化大多发生在二十多岁。"
+    },
+    {
+     "en": "**Small choices** can be made quickly; **big ones** need time.",
+     "cn": "小选择可以快，大决定要时间。"
+    }
+   ]
+  },
+  {
+   "no": "母题五",
+   "name": "公共秩序与环境噪音",
+   "sub": "嘈杂地 Q1–Q6",
+   "acc": [
+    "规",
+    "健"
+   ],
+   "core": "孩子适度吵闹是正常的：能释放精力；但不能无限制，规则仍要有。",
+   "n": 6,
+   "logic": [
+    {
+     "k": "噪音来源",
+     "v": "交通、施工、音乐、人群（traffic, construction, music, crowds）。"
+    },
+    {
+     "k": "城市 vs 农村",
+     "v": "城市比农村吵得多（much noisier）。"
+    },
+    {
+     "k": "怎么应对",
+     "v": "戴耳机、忍耐、必要时向管理方投诉（wear headphones / complain to management）。"
+    },
+    {
+     "k": "公共聊天",
+     "v": "lower voice / no loudspeaker / check surroundings（放低音量、不用外放、看周围）。"
+    }
+   ],
+   "groups": [
+    {
+     "topic": "嘈杂地",
+     "qs": "Q1–Q6",
+     "items": [
+      {
+       "no": "Q1",
+       "cn": "孩子制造噪音好不好",
+       "card": null
+      },
+      {
+       "no": "Q2",
+       "cn": "是不是任何情况都不许孩子吵",
+       "card": null
+      },
+      {
+       "no": "Q3",
+       "cn": "生活中有哪些噪音",
+       "card": null
+      },
+      {
+       "no": "Q4",
+       "cn": "城市还是农村更吵",
+       "card": null
+      },
+      {
+       "no": "Q5",
+       "cn": "人们通常怎么应对噪音",
+       "card": null
+      },
+      {
+       "no": "Q6",
+       "cn": "公共场合聊天怎么顾及他人",
+       "card": null
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Children need some noise to **release energy**, but **rules** are still needed.",
+     "cn": "孩子需要一点吵闹来释放精力，但规则仍不可少。"
+    },
+    {
+     "en": "The city is **much noisier** than the countryside.",
+     "cn": "城市比农村吵得多。"
+    },
+    {
+     "en": "**Traffic and construction** are the main **noise sources**.",
+     "cn": "交通和施工是主要噪音来源。"
+    },
+    {
+     "en": "People often **wear headphones** or **complain to management**.",
+     "cn": "人们通常戴耳机，或向管理方投诉。"
+    },
+    {
+     "en": "In public, people should **lower their voices** and **respect others**.",
+     "cn": "在公共场合，人们应该放低音量、尊重他人。"
+    }
+   ]
+  }
+ ]
+}
