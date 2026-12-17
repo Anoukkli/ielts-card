@@ -172,18 +172,23 @@
      "items": [
       {
        "no": "Q3",
-       "cn": "年轻人和老人怎么庆祝节日",
-       "card": null
+       "cn": "年轻人和老人庆祝聚会的方式有什么不同",
+       "card": "P3-101"
       },
       {
        "no": "Q4",
-       "cn": "国家有哪些节日或特殊活动",
-       "card": null
+       "cn": "国家有哪些特别的活动或节日",
+       "card": "P3-102"
       },
       {
-       "no": "Q5 / Q6",
-       "cn": "政府花钱办国庆庆祝值不值",
-       "card": null
+       "no": "Q5",
+       "cn": "政府花钱庆祝国家活动是浪费钱吗",
+       "card": "P3-103"
+      },
+      {
+       "no": "Q6",
+       "cn": "国家最重要的节日是什么",
+       "card": "P3-104"
       }
      ]
     }
@@ -204,6 +209,50 @@
     {
      "en": "Young people prefer **casual parties**; older people prefer **family dinners**.",
      "cn": "年轻人喜欢随意的小聚，老年人更喜欢家庭聚餐。"
+    }
+   ],
+   "answers": [
+    {
+     "no": "礼物 Q4",
+     "zh": "传统节日送红包还是别的礼物？",
+     "card": "P3-86",
+     "q": "Which do people give on traditional festivals, red envelopes or other kinds of gifts?",
+     "text": "It depends on the relationship, but **red envelopes** are more common for close family. Red envelopes are **practical** and carry **good wishes**. People can use the money to buy what they really need. For friends or colleagues, people often give real gifts like fruit, tea, or festive snacks, because they show **thoughtfulness**. So red envelopes suit family, while physical gifts suit social relationships."
+    },
+    {
+     "no": "礼物 Q6",
+     "zh": "有哪些不吉利、不适合当礼物买的东西？",
+     "card": "P3-85",
+     "q": "Are there any unlucky things that people should not buy as gifts in your country?",
+     "text": "Yes, there are a few common **taboos**. **Clocks and umbrellas** are often avoided as gifts, because their Chinese pronunciations sound like \"the end\" or \"separation.\" Sharp objects like **knives or scissors** are also not ideal. They may imply **cutting ties**. So even if these things are useful, people usually choose something safer."
+    },
+    {
+     "no": "聚会 Q3",
+     "zh": "年轻人和老年人办聚会庆祝活动有什么不同？",
+     "card": "P3-101",
+     "q": "Are there any differences between how young people and older people celebrate events with parties?",
+     "text": "Yes, their styles are quite different. Young people prefer **casual parties**, like going to a bar, singing, or having a small gathering with close friends. Older people, on the other hand, prefer **family dinners** or **tea gatherings**. They value **reunion and tradition** more. So the main difference is that the young want **fun**, while the old want **closeness**."
+    },
+    {
+     "no": "聚会 Q4",
+     "zh": "你们国家有哪些特别的活动或节日？",
+     "card": "P3-102",
+     "q": "What special events are celebrated in your country?",
+     "text": "Yes, in China we celebrate both traditional and modern events. The biggest ones are the **Spring Festival** and the **Mid-Autumn Festival**, which focus on **family reunion**. We also celebrate **National Day** with public holidays and ceremonies, and the **Dragon Boat Festival** with dragon boat races. So overall, these events mix **family traditions** with **national identity**."
+    },
+    {
+     "no": "聚会 Q5",
+     "zh": "你认为政府花钱庆祝国家活动是浪费钱吗？",
+     "card": "P3-103",
+     "q": "Do you think it's a waste of money for governments to celebrate national events?",
+     "text": "Not really, as long as the spending is **reasonable**. National celebrations are not just for fun. They help build a **shared sense of identity** and **national unity**. For example, **parades and public ceremonies** can bring people together and remind them of history. So overall, **moderate spending** is worthwhile, but it should never be **too extravagant**."
+    },
+    {
+     "no": "聚会 Q6",
+     "zh": "你们国家最重要的节日是什么？",
+     "card": "P3-104",
+     "q": "What festivals are the most important for people in your country?",
+     "text": "Definitely, the **Spring Festival** is the most important one in my country. It is a time for **family reunion**, and people travel home no matter how far they are. Families have a big dinner, give **red envelopes**, and share **good wishes** for the new year. So overall, it matters not just as a holiday, but as a strong **emotional bond**."
     }
    ]
   },
@@ -408,32 +457,32 @@
       {
        "no": "Q1",
        "cn": "孩子制造噪音好不好",
-       "card": null
+       "card": "P3-105"
       },
       {
        "no": "Q2",
        "cn": "是不是任何情况都不许孩子吵",
-       "card": null
+       "card": "P3-106"
       },
       {
        "no": "Q3",
        "cn": "生活中有哪些噪音",
-       "card": null
+       "card": "P3-107"
       },
       {
        "no": "Q4",
        "cn": "城市还是农村更吵",
-       "card": null
+       "card": "P3-108"
       },
       {
        "no": "Q5",
        "cn": "人们通常怎么应对噪音",
-       "card": null
+       "card": "P3-109"
       },
       {
        "no": "Q6",
        "cn": "公共场合聊天怎么顾及他人",
-       "card": null
+       "card": "P3-110"
       }
      ]
     }

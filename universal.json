@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "source": "依据 P3 100 题示范整理；句子全部出自原卡，题号可回卡看整段。P1、P2 是个人题，不用套这套。",
+ "updated": "2026-12-17",
+ "source": "依据 P3 110 题示范整理；句子全部出自原卡，题号可回卡看整段。P1、P2 是个人题，不用套这套。",
  "lead": "P3 新题千变万化，但人做决定的理由就那几本账。听到题，先问一句：这道题在满足 / 消耗哪一本账？",
  "guide": {
   "howTitle": "一题怎么用（主 + 搭 + 例 + 收）",
@@ -501,7 +501,8 @@
     "P3-81",
     "P3-86",
     "P3-87",
-    "P3-90"
+    "P3-90",
+    "P3-103"
    ]
   },
   {
@@ -660,7 +661,8 @@
     "P3-19",
     "P3-27",
     "P3-50",
-    "P3-51"
+    "P3-51",
+    "P3-107"
    ],
    "secondary": [
     "P3-01",
@@ -675,7 +677,8 @@
     "P3-73",
     "P3-89",
     "P3-96",
-    "P3-97"
+    "P3-97",
+    "P3-108"
    ]
   },
   {
@@ -854,7 +857,9 @@
     "P3-68",
     "P3-89",
     "P3-93",
-    "P3-94"
+    "P3-94",
+    "P3-108",
+    "P3-109"
    ],
    "secondary": [
     "P3-16",
@@ -864,7 +869,9 @@
     "P3-56",
     "P3-71",
     "P3-91",
-    "P3-92"
+    "P3-92",
+    "P3-105",
+    "P3-107"
    ]
   },
   {
@@ -1096,7 +1103,8 @@
     "P3-82",
     "P3-83",
     "P3-98",
-    "P3-99"
+    "P3-99",
+    "P3-105"
    ],
    "secondary": [
     "P3-04",
@@ -1125,7 +1133,8 @@
     "P3-78",
     "P3-79",
     "P3-95",
-    "P3-100"
+    "P3-100",
+    "P3-106"
    ]
   },
   {
@@ -1363,7 +1372,9 @@
     "P3-88",
     "P3-95",
     "P3-96",
-    "P3-100"
+    "P3-100",
+    "P3-101",
+    "P3-110"
    ],
    "secondary": [
     "P3-14",
@@ -1381,7 +1392,10 @@
     "P3-83",
     "P3-85",
     "P3-93",
-    "P3-99"
+    "P3-99",
+    "P3-102",
+    "P3-104",
+    "P3-109"
    ]
   },
   {
@@ -1540,12 +1554,14 @@
     "P3-30",
     "P3-31",
     "P3-36",
-    "P3-37"
+    "P3-37",
+    "P3-106"
    ],
    "secondary": [
     "P3-08",
     "P3-88",
-    "P3-94"
+    "P3-94",
+    "P3-110"
    ]
   },
   {
@@ -1704,12 +1720,16 @@
     "P3-64",
     "P3-66",
     "P3-85",
-    "P3-86"
+    "P3-86",
+    "P3-102",
+    "P3-103",
+    "P3-104"
    ],
    "secondary": [
     "P3-17",
     "P3-52",
-    "P3-67"
+    "P3-67",
+    "P3-101"
    ]
   }
  ],
@@ -2413,6 +2433,76 @@
    "topic": "代际聊天无聊",
    "m": "社",
    "s": "成"
+  },
+  {
+   "id": "P3-101",
+   "q": "Are there any differences between how young people and older people celebrate events with parties?",
+   "topic": "庆祝方式",
+   "m": "社",
+   "s": "文"
+  },
+  {
+   "id": "P3-102",
+   "q": "What special events are celebrated in your country?",
+   "topic": "国家节日",
+   "m": "文",
+   "s": "社"
+  },
+  {
+   "id": "P3-103",
+   "q": "Do you think it's a waste of money for governments to celebrate national events?",
+   "topic": "国庆花费",
+   "m": "文",
+   "s": "钱"
+  },
+  {
+   "id": "P3-104",
+   "q": "What festivals are the most important for people in your country?",
+   "topic": "重要节日",
+   "m": "文",
+   "s": "社"
+  },
+  {
+   "id": "P3-105",
+   "q": "Do you think it is good for children to make noise?",
+   "topic": "孩子噪音",
+   "m": "成",
+   "s": "健"
+  },
+  {
+   "id": "P3-106",
+   "q": "Should children not be allowed to make noise under any circumstances?",
+   "topic": "噪音规则",
+   "m": "规",
+   "s": "成"
+  },
+  {
+   "id": "P3-107",
+   "q": "What kinds of noises are there in our life?",
+   "topic": "噪音来源",
+   "m": "便",
+   "s": "健"
+  },
+  {
+   "id": "P3-108",
+   "q": "Which area is exposed to noise more, the city or the countryside?",
+   "topic": "城乡噪音",
+   "m": "健",
+   "s": "便"
+  },
+  {
+   "id": "P3-109",
+   "q": "How would people usually respond to noises in your country?",
+   "topic": "应对噪音",
+   "m": "健",
+   "s": "社"
+  },
+  {
+   "id": "P3-110",
+   "q": "How can people consider others' feelings when chatting in public?",
+   "topic": "公共音量",
+   "m": "社",
+   "s": "规"
   }
  ]
 }

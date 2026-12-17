@@ -6,7 +6,7 @@
   'use strict';
 
   var KEY = 'ielts.speak.v1';
-  var TOTAL = 189;
+  var TOTAL = 200;
   var DATA = null, ST = null;
   var UNIV = null, UM_FILTER = ''; // P3 万能思路（universal.json）
   var MOTIF = null; // P3 母题串题（motifs.json）
@@ -258,7 +258,7 @@
       rows +
       '<button class="sp-blk" id="spuGuide"><div class="sp-blk-main"><div class="sp-blk-t">先理清：怎么套进任何一道题</div>' +
       '<div class="sp-blk-s">主 + 搭 + 例 + 收 · 三种问法 · 题干信号表 · 段首骨架</div></div><div class="sp-blk-r">›</div></button>' +
-      '<button class="sp-blk" id="spuMap"><div class="sp-blk-main"><div class="sp-blk-t">100 题：主思路 / 搭思路对照</div>' +
+      '<button class="sp-blk" id="spuMap"><div class="sp-blk-main"><div class="sp-blk-t">' + UNIV.map.length + ' 题：主思路 / 搭思路对照</div>' +
       '<div class="sp-blk-s">每道题先走哪本账、拿哪本搭 · 可按思路筛</div></div><div class="sp-blk-r">' + UNIV.map.length + '</div></button>' +
       '<div class="sp-tip">表达卡 = 中文提示 + 1 句主句 + 最多 3 个换词；点题号可回原卡看整段示范。</div>';
     bindBack(renderHub);
@@ -304,7 +304,7 @@
       '<div class="spu-egs">' + egs + '</div></div></div>' +
       '<div class="sp-sec"><div class="spu-h">卡里现成的段首骨架</div><div class="spu-box">' + skel + '</div></div>' +
       '<div class="sp-sec"><div class="spu-h">怎么背（别背整篇）</div><div class="spu-box">' + memo + '</div></div>' +
-      '<div class="sp-tip">依据 P3 100 题示范整理；题号可点进原卡看整段。</div>';
+      '<div class="sp-tip">依据 P3 ' + UNIV.map.length + ' 题示范整理；题号可点进原卡看整段。</div>';
     bindBack(renderUniversal);
     wireQids(renderGuide);
   }
@@ -443,6 +443,14 @@
       return '<div class="spu-expr"><div class="spu-main">' + fmt(s.en) + '</div>' +
         '<div class="spu-ecn sp-mot-scn">' + esc(s.cn) + '</div></div>';
     }).join('');
+    var answers = (m.answers && m.answers.length) ? ('<div class="sp-sec"><div class="spu-h">母题示范（' + m.answers.length + ' 题）· 短句版 P-R-E-C</div>' +
+      m.answers.map(function (a) {
+        return '<div class="spu-expr sp-mot-ans"><div class="spu-elbl">' + esc(a.no) + '<span class="spu-tag">' + esc(a.zh) + '</span>' +
+          (a.card ? '<button class="spu-qid" data-card="' + esc(a.card) + '">' + esc(a.card) + '</button>' : '') + '</div>' +
+          '<div class="spu-ecn">' + esc(a.q) + '</div>' +
+          '<div class="spu-main">' + fmt(a.text) + '</div></div>';
+      }).join('') +
+      '<div class="sp-tip">短句版示范：观点 → 理由 → 展开 → 收尾；点 P3 号回原卡听示范。</div></div>') : '';
     appEl().innerHTML = top(m.no + ' · ' + m.name, '串 ' + m.n + ' 题') +
       '<div class="sp-meta"><span class="sp-chip">' + esc(m.sub) + '</span>' +
       (m.acc && m.acc.length ? '<span class="sp-chip">对应万能思路：' + esc(accNames(m.acc)) + '</span>' : '') + '</div>' +
@@ -450,6 +458,7 @@
       '<div class="sp-sec"><div class="spu-h">共用逻辑 · 整组题都能用</div><div class="spu-box">' + logic + '</div></div>' +
       '<div class="sp-sec"><div class="spu-h">对应题目（' + m.groups.length + ' 组 · ' + m.n + ' 题）· 带 P3 号的可点回原卡</div>' + groups + '</div>' +
       '<div class="sp-sec"><div class="spu-h">万能短句（' + m.sentences.length + ' 句）· 换关键词就能用</div>' + sents + '</div>' +
+      answers +
       '<div class="sp-nav spu-nav2">' +
       '<button class="sp-navbtn" id="motPrev"' + (i <= 0 ? ' disabled' : '') + '>‹ 上一条母题</button>' +
       '<button class="sp-navbtn" id="motNext"' + (i >= MOTIF.motifs.length - 1 ? ' disabled' : '') + '>下一条母题 ›</button></div>';
@@ -525,7 +534,7 @@
       '<div class="sp-blk-s">按 P1 → P2 → P3 顺序过一遍</div></div><div class="sp-blk-r">' + TOTAL + '</div></button>' +
       '<div class="spu-sec-t">P3 工具</div>' +
       '<button class="sp-blk" id="spUniv"><div class="sp-blk-main"><div class="sp-blk-t">万能思路 · 八本账</div>' +
-      '<div class="sp-blk-s">100 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
+      '<div class="sp-blk-s">110 题按 8 条思路归位 · 表达卡 + 主 / 搭对照</div></div><div class="sp-blk-r">›</div></button>' +
       '<button class="sp-blk" id="spMotif"><div class="sp-blk-main"><div class="sp-blk-t">母题串题 · 五条串题线</div>' +
       '<div class="sp-blk-s">礼物 / 家庭朋友 / 聚会 / 技能 / 决定 / 嘈杂地 · 共用逻辑 + 万能短句</div></div><div class="sp-blk-r">›</div></button>' +
       '<div class="sp-tip">已背 ' + markedCount() + ' / ' + TOTAL + '。进度只存在这台设备，不占背单词配额。</div>';
@@ -782,7 +791,7 @@
   function summaryText() {
     load();
     var n = markedCount();
-    return '189 张 · 已背 ' + n;
+    return '200 张 · 已背 ' + n;
   }
 
   /* ---------------- css ---------------- */
@@ -928,7 +937,8 @@
       '.sp-mot-q:last-child{border-bottom:0}',
       '.sp-mot-q .spu-mid{flex:0 0 auto;min-width:34px}',
       '.sp-mot-cn{flex:1;min-width:0;color:var(--fg)}',
-      '.sp-mot-scn{margin-top:6px;font-size:12.5px;color:var(--dim)}'
+      '.sp-mot-scn{margin-top:6px;font-size:12.5px;color:var(--dim)}',
+      '.spu-expr .spu-elbl .spu-qid{margin-left:6px}'
     ].join('\n');
     var st = document.createElement('style');
     st.id = 'sp-style';
